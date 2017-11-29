@@ -1,0 +1,16 @@
+# Local GameMaker state and generated output
+*.yyp.local
+*.yydebug
+/cache/
+/build/
+/output/
+
+# Android exports and signing credentials
+*.apk
+*.aab
+*.jks
+*.keystore
+
+# Local environment files
+.env
+.env.*
