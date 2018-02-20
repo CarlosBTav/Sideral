@@ -188,7 +188,7 @@
         <isnot>0</isnot>
       </action>
     </event>
-    <event eventtype="4" ename="obj_roca">
+    <event eventtype="4" ename="obj_roca_0">
       <action>
         <libid>1</libid>
         <id>605</id>
@@ -224,7 +224,7 @@
         <isnot>0</isnot>
       </action>
     </event>
-    <event eventtype="4" ename="obj_roca_peque">
+    <event eventtype="4" ename="obj_nave">
       <action>
         <libid>1</libid>
         <id>605</id>

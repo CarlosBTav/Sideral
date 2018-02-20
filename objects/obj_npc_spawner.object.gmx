@@ -3,7 +3,7 @@
   <spriteName>&lt;undefined&gt;</spriteName>
   <solid>0</solid>
   <visible>-1</visible>
-  <depth>0</depth>
+  <depth>-10</depth>
   <persistent>0</persistent>
   <parentName>&lt;undefined&gt;</parentName>
   <maskName>&lt;undefined&gt;</maskName>
@@ -25,9 +25,11 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>respawn = 1;
-tiempoRespawn = 3;
+            <string>respawn = 0;
+tiempoRespawn = 4;
 alarm[0] = 2;
+naves = 0;
+navesmax = 5;
 </string>
           </argument>
         </arguments>
@@ -50,8 +52,9 @@ alarm[0] = 2;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>respawn = 1;
+            <string>respawn = 1; //Hay que dejar un poco de tiempo para que el codigo compruebe si debe borrar el spawner para que no aparezcan enemigos antes de la cuenta
 attached = instance_nearest(x, y, obj_planeta);
+offsetDist = 650 * attached.image_xscale
 if (attached.enemigo = false) instance_destroy();  //Si después de haberse hecho el planeta este se pone como no enemigo,se elimina el spawner
 </string>
           </argument>
@@ -75,11 +78,39 @@ if (attached.enemigo = false) instance_destroy();  //Si después de haberse hech
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if (respawn = 1) {
-    instance_create(choose(x+400,x-400),choose(y+400,y-400),obj_npc_enemigo);
-    alarm[0] = room_speed * tiempoRespawn;
-    respawn = 0;
-    }
+            <string>if (respawn = 1 and naves &lt; navesmax) {
+ ang = random (360);
+ npc = instance_create(x+lengthdir_x (offsetDist,ang),y+ lengthdir_y (offsetDist,ang),obj_npc_enemigo);
+ npc.attached = attached;
+ //npc.
+ npc.spawn_padre = id;
+ alarm[0] = room_speed * tiempoRespawn;
+ respawn = 0;
+ naves ++;
+ }
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="8" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>draw_text_transformed(x,y,naves,4,4,0);
 </string>
           </argument>
         </arguments>

@@ -25,35 +25,20 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string></string>
-          </argument>
-        </arguments>
-      </action>
-    </event>
-    <event eventtype="2" enumb="4">
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>img = 0;
+            <string>///Setting the movement variables and the alarm to change them
+direction = random(360)
+speed = choose(4,8,12)
+alarm[0] = irandom(90)+60;
+slim = 0;
+color = 0;
+//Creating the grid of the trail effect
+trail_init();
 </string>
           </argument>
         </arguments>
       </action>
     </event>
-    <event eventtype="2" enumb="3">
+    <event eventtype="1" enumb="0">
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -70,56 +55,7 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>img=1;
-alarm[4] = 50;
-</string>
-          </argument>
-        </arguments>
-      </action>
-    </event>
-    <event eventtype="2" enumb="2">
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>img=0;
-alarm[3] = 14;
-</string>
-          </argument>
-        </arguments>
-      </action>
-    </event>
-    <event eventtype="2" enumb="1">
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>img=1;
-alarm[2] = 14;
+            <string>trail_destroy();
 </string>
           </argument>
         </arguments>
@@ -142,14 +78,16 @@ alarm[2] = 14;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>img=0;
-alarm[1] = 60;
+            <string>///Changing the movement variables and restarting the alarm
+direction = random(360);
+speed = choose(4,8,12);
+alarm[0] = irandom(90)+60;
 </string>
           </argument>
         </arguments>
       </action>
     </event>
-    <event eventtype="3" enumb="0">
+    <event eventtype="3" enumb="2">
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -166,43 +104,13 @@ alarm[1] = 60;
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///indicador planetas
-scr_indicador_planeta();
-</string>
-          </argument>
-        </arguments>
-      </action>
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>///gravedad
-scr_gravedad(obj_luna);
-scr_gravedad(obj_nave);
-scr_gravedad(obj_nave_blanca);
-
-//ATENCIÓN: La gravedad funciona incorrectamente si hay varios objetos del mismo tipo.
-//Ejemplo:Con una bala funciona bien,pero si hay varias se confunde cogiendo las pocisiones de la primera
-//y se aplica una gravedad muy mala.
-//La solución será aplicar la gravedad desde cada instancia
+            <string>trail_calculate(16);
 </string>
           </argument>
         </arguments>
       </action>
     </event>
-    <event eventtype="4" ename="obj_nave">
+    <event eventtype="7" enumb="0">
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -219,16 +127,9 @@ scr_gravedad(obj_nave_blanca);
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///Recarga Oxígeno y Combustible
-var tiempo_recarga_combustible = 1;
-var tiempo_recarga_oxigeno = 1;
-if (instance_exists(obj_nave)){
-if (global.oxigeno &lt;6)global.oxigeno += 1/(room_speed*tiempo_recarga_oxigeno);
-if (global.combustible &lt;6){
-    global.combustible += 1/(room_speed*tiempo_recarga_combustible);
-    if (!audio_is_playing(snd_repostando)) audio_play_sound(snd_repostando,10,0);
-    }
-}
+            <string>///Preventing the object to move outside the room
+if (x &lt; 0) || (x &gt; room_width) hspeed = -hspeed;
+if (y &lt; 0) || (y &gt; room_height) vspeed = -vspeed;
 </string>
           </argument>
         </arguments>
@@ -251,16 +152,18 @@ if (global.combustible &lt;6){
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///atmosfera
-draw_sprite_ext(spr_atmosfera,0,x,y,image_xscale,image_yscale,0,c_white,1);
-draw_self();
+            <string>///Drawing the trail
+draw_trail_ext(16,color,-1,slim,1);
+
+//also drawing a little circle as the body of the object
+draw_circle(x,y,8,0);
 </string>
           </argument>
         </arguments>
       </action>
     </event>
   </events>
-  <PhysicsObject>-1</PhysicsObject>
+  <PhysicsObject>0</PhysicsObject>
   <PhysicsObjectSensor>0</PhysicsObjectSensor>
   <PhysicsObjectShape>0</PhysicsObjectShape>
   <PhysicsObjectDensity>0.5</PhysicsObjectDensity>
@@ -271,5 +174,8 @@ draw_self();
   <PhysicsObjectFriction>0.200000002980232</PhysicsObjectFriction>
   <PhysicsObjectAwake>-1</PhysicsObjectAwake>
   <PhysicsObjectKinematic>0</PhysicsObjectKinematic>
-  <PhysicsShapePoints/>
+  <PhysicsShapePoints>
+    <point>8,13</point>
+    <point>36,36</point>
+  </PhysicsShapePoints>
 </object>

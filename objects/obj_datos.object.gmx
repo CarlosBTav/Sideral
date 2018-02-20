@@ -39,6 +39,11 @@ else corazones = 1;
 }
 
 //Combustible
+if (global.combustible &lt;1)image_blend = make_colour_rgb(255,100,100);
+else if (global.combustible &lt;2)image_blend = make_colour_rgb(255,200,180);
+else if (global.combustible &lt;3)image_blend = make_colour_rgb(255,220,200);
+
+
 draw_set_halign(fa_left);
 if (global.combustible &gt;5)barra_comb=5;
 else if (global.combustible &gt;4)barra_comb=4;
@@ -48,8 +53,12 @@ else if (global.combustible &gt;1)barra_comb=1;
 else barra_comb = 0;
 draw_sprite_ext(spr_barra,barra_comb,10,10,image_xscale,image_yscale,0,image_blend,image_alpha);
 draw_text_transformed(10,35,"Combustible",0.9,0.9,0);
-
+image_blend = c_white;
 //Oxigeno
+if (global.oxigeno &lt;1)image_blend = make_colour_rgb(255,100,100);
+else if (global.oxigeno &lt;2)image_blend = make_colour_rgb(255,200,180);
+else if (global.oxigeno &lt;3)image_blend = make_colour_rgb(255,220,200);
+
 if (global.oxigeno &gt;5)barra_oxi=5;
 else if (global.oxigeno &gt;4)barra_oxi=4;
 else if (global.oxigeno &gt;3)barra_oxi=3;

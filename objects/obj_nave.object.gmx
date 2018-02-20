@@ -26,6 +26,9 @@
           <argument>
             <kind>1</kind>
             <string>///nave propiedades
+
+//physics_world_create(1/17)
+
 /*
 hp = 20
 combustible max = 5
@@ -40,11 +43,14 @@ tiempo_consumo_combustible = 6;
 global.oxigeno = 5;
 tiempo_consumo_oxigeno = 15;
 humo = 0;
-typ = false                      //Para textos (typing)
+fuerza_ajuste_giro = 15;
 
 estado=scr_nave_mov;
 
 view_zoom = 1;
+viewlejos = .39;
+viewcerca = .57;  //- = alejar; + = acercar
+
 
 view_w = view_wview;
 view_h = view_hview;
@@ -166,6 +172,68 @@ application_surface_enable(false);
 physics_world_update_speed (60);
 stick_planeta = false;
 angulo_nuevo = true;
+scr_lista_textos();
+
+texSol = false;
+texEnemy = false;
+
+sumergido = false;
+activado = true; //Se usa dentro del step: si está cerca de planeta
+
+pickup_number = 0;
+alpha_pickup = 0;
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///deactivate alarm
+alarm[4] = 10;
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Escala background
+//Escala del fondo
+bgscale = 3;
+background_xscale[0] = bgscale;
+background_yscale[0] = bgscale;
+background_xscale[1] = bgscale;
+background_yscale[1] = bgscale;
+background_xscale[2] = bgscale;
+background_yscale[2] = bgscale;
+
 </string>
           </argument>
         </arguments>
@@ -198,6 +266,87 @@ part_emitter_stream(partPower_sys,partPower_emit,partPower,0);  //detener partic
           </argument>
         </arguments>
       </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>//Desactivar particulas
+part_emitter_destroy_all (partPower_sys);
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="2" enumb="5">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///hacer daño si sumergido
+if (sumergido){
+    hp -= .5;
+    scr_red_hit();
+}
+activado = true;
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="2" enumb="4">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///deactivate
+
+alarm[4] = 10;
+d = 4000;
+instance_activate_all();
+instance_deactivate_region(view_xview[0] - d, view_yview - d, view_wview[0] + d*2, view_hview + d*2, false, false);
+instance_activate_region(0,0,1280,720,true);
+//if (distance_to_object(instance_nearest(x,y,obj_sol))&lt;10000) instance_activate_object(instance_nearest(x,y,obj_sol));
+instance_activate_object(instance_nearest(x,y,obj_sol));
+</string>
+          </argument>
+        </arguments>
+      </action>
     </event>
     <event eventtype="2" enumb="3">
       <action>
@@ -218,7 +367,7 @@ part_emitter_stream(partPower_sys,partPower_emit,partPower,0);  //detener partic
             <kind>1</kind>
             <string>///destruir texto
 with(obj_text)instance_destroy();
-typ = false;
+global.typ = false;
 </string>
           </argument>
         </arguments>
@@ -312,9 +461,12 @@ image_blend =(c_white);
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///ejecutar estado
+            <string>///Ejecutar estado
 script_execute(estado);
 scr_tinte_vida();
+
+phy_linear_damping = 0; //lo fijamos al principio pero luego algunos eventos lo pueden cambiar.
+//esta linea de codigo es mejorable
 </string>
           </argument>
         </arguments>
@@ -336,24 +488,6 @@ scr_tinte_vida();
           <argument>
             <kind>1</kind>
             <string>///Vista
-//Escala del fondo
-bgscale = 3;
-background_xscale[0] = bgscale;
-background_yscale[0] = bgscale;
-background_xscale[1] = bgscale;
-background_yscale[1] = bgscale;
-background_xscale[2] = bgscale;
-background_yscale[2] = bgscale;
-
-//Parallax movimiento
-background_x[0]=x*.9;
-background_y[0]=y*.9;
-
-background_x[1]=x*.99;
-background_y[1]=y*.99;
-
-background_x[2]=x*.99;
-background_y[2]=y*.99;
 
 //control del zoom en el pc con la rueda
 if mouse_wheel_up() wheel=1;
@@ -362,25 +496,43 @@ else wheel = 0;
 view_zoom += wheel*.05;
 
 //acercar cerca de planetas o sol
-nearest = instance_nearest(x,y,obj_padre_planetas);
-dist = point_distance(x,y,nearest.x,nearest.y);
 
-if (dist &lt; 1600*nearest.image_xscale)view_zoom +=.001;
-else view_zoom -=.002;
-
-if (instance_exists(obj_sol) and distance_to_object(obj_sol)&lt;2000) viewlejos = .33;  
-else viewlejos = .39;
-viewcerca = .57;  //- = alejar; + = acercar
+nearest = instance_nearest(x,y,obj_planeta);
+if (instance_exists(obj_planeta) and point_distance(x,y,nearest.x,nearest.y) &lt; 1600*nearest.image_xscale){
+view_zoom +=.001;
+}
+else if (instance_exists(obj_sol) and distance_to_object(obj_sol)&lt;2000) {
+    viewlejos = .34;  
+    view_zoom -=.002;
+    }
+else if (viewlejos &lt; .39) viewlejos +=.001;
+else view_zoom -=.002;//- = alejar; + = acercar
 
 view_zoom= clamp(view_zoom,viewlejos,viewcerca);
 view_wview=view_w/sqr(view_zoom);
 view_hview=view_h/sqr(view_zoom);
 
 //Coordenadas cámara
-view_xview=x-view_wview/2;
-view_yview=y-view_hview/1.89;  //Vista ligeramente adelantada a la nave (debido a que nos interesa ver hacia delante)
+view_xview= x-view_wview/2;
+view_xview= clamp (view_xview,0,room_width-view_wview)
+view_yview= y-view_hview/1.89;  //Vista ligeramente adelantada a la nave (debido a que nos interesa ver hacia delante)
+view_yview= clamp (view_yview,0,room_height-view_hview)
 
 global.hv = view_h/view_zoom;
+
+//Fondo movimiento de estrellas basado en pocision de cámara
+
+//Parallax movimiento
+if (view_xview &gt; 0 and view_xview &lt; room_width-view_wview){
+background_x[0]=x*.9;
+background_x[1]=x*.9;
+background_x[2]=x*.99;
+}
+if (view_yview &gt; 0 and view_yview &lt; room_height-view_hview){
+background_y[0]=y*.9;
+background_y[1]=y*.9
+background_y[2]=y*.99;
+}
 </string>
           </argument>
         </arguments>
@@ -430,13 +582,12 @@ instance_destroy();
 
 global.oxigeno -= 1/(room_speed * tiempo_consumo_oxigeno);
 
-if (global.oxigeno &lt; 1 and typ = false){
+if (global.oxigeno &lt; 1 and global.typ = false){
     texto[1] = "No..puedo....respirar."
     texto[2] = "Necesito oxígeno...No ruedo fensar clatament..." 
     textp[3] = "Me muero mamona"
     texto[4] = "Oxígeno agotándose!"
     scr_text(texto[irandom_range(1,4)],10,1280/2,35);
-    typ = true;
     alarm [3] = room_speed * 10;  //Borrar texto
 }
 
@@ -484,19 +635,10 @@ if (W &amp;&amp; global.combustible &gt;0){
 part_emitter_region(fuego,fuego_emitter,x+lengthdir_x(radio,image_angle-180),x+lengthdir_x(radio,image_angle-180),y+lengthdir_y(radio,image_angle-180),y+lengthdir_y(radio,image_angle-180),ps_shape_ellipse,ps_distr_linear);
 part_emitter_burst(fuego,fuego_emitter,fuego,1)
 
-//humo
-if (humo = 1){        //Humo = 1 al acercarse al planeta.Lo define el planeta
-dist_humo = random_range(55,150);   //La distancia del origen del humo a la nave
-part_emitter_region(partPower_sys,partPower_emit,x+lengthdir_x(dist_humo,image_angle-180+random_range(+25,-25)),x+lengthdir_x(dist_humo,image_angle-180+random_range(+25,-25)),y+lengthdir_y(dist_humo,image_angle-180+random_range(+25,-25)),y+lengthdir_y(dist_humo,image_angle-180+random_range(+25,-25)),ps_shape_ellipse,ps_distr_gaussian);
-if (s=1){
-    part_emitter_stream(partPower_sys,partPower_emit,partPower,1);
-    s = 0;
-    alarm [1] = 7.5;
-    }
-}
+scr_humo(random_range(55,150));
 }
 
-if (humo = 0) part_emitter_stream(partPower_sys,partPower_emit,partPower,0);  //Para detener las particulas (Hay una copia de esta linea en el evento de morir para que no se quede el sistema de particulas emitiendo.
+if (sumergido)scr_humo(0);
 </string>
           </argument>
         </arguments>
@@ -519,11 +661,19 @@ if (humo = 0) part_emitter_stream(partPower_sys,partPower_emit,partPower,0);  //
             <kind>1</kind>
             <string>///Textos
 
-if (distance_to_object(obj_npc_enemigo) &lt; 500 and typ = false ){
-    texto = "¡Naves alienígenas! CUIDADO";
+if (distance_to_object(obj_npc_enemigo) &lt; 500 and global.typ = false and texEnemy = false){
+    texto = "Civilización alienigena,mejor no molestarles";
     scr_text(texto,30,1280/2,35);
     alarm [3] = room_speed * 5;  //Borrar texto
-    typ = true;
+    texEnemy = true;
+}
+
+if (distance_to_object(obj_sol) &lt; 3000 and global.typ = false and texSol = false){
+    tex1 = "Demasiado calor...";
+    tex2 = "Una estrella ardiente.La nave no aguantará el calor"
+    scr_text(choose(tex1,tex2),30,1280/2,35);
+    alarm [3] = room_speed * 5;  //Borrar texto
+    texSol = true;
 }
 </string>
           </argument>
@@ -547,6 +697,7 @@ if (distance_to_object(obj_npc_enemigo) &lt; 500 and typ = false ){
             <kind>1</kind>
             <string>///Si está cerca de planeta:
 
+if (instance_exists(obj_planeta)){
 attached = instance_nearest(x, y, obj_planeta);
 dif = point_direction(x,y,attached.x,attached.y)
 
@@ -558,16 +709,16 @@ if (distance_to_point(attached.x,attached.y) &lt; 1300 * attached.image_xscale){
    phy_rotation = 180 - dif;
    angle2 = phy_rotation;
    diferencia = angle - angle2;
-   while (diferencia * sign (diferencia)&gt; 360 or diferencia * sign (diferencia) &lt;0)diferencia += (-360*sign (diferencia));
+   while (abs(diferencia)&gt; 360 or abs(diferencia) &lt;0)diferencia += (-360*sign (diferencia));
    phy_rotation = angle;
-       if (diferencia * sign (diferencia) &lt; 358 and diferencia * sign (diferencia) &gt; 2){  //si no está bien orientado corregir agulo
+       if (abs(diferencia) &lt; 358 and abs(diferencia) &gt; 2){  //si no está bien orientado corregir agulo
              if (sign (diferencia) = -1){
-                if (diferencia * sign (diferencia) &gt;180)phy_angular_velocity -= 7;
-                else phy_angular_velocity += 7;
+                if (diferencia * sign (diferencia) &gt;180)phy_angular_velocity -= fuerza_ajuste_giro;
+                else phy_angular_velocity += fuerza_ajuste_giro;
                 }
              else {
-                if (diferencia * sign (diferencia) &gt;180)phy_angular_velocity += 7;
-                else phy_angular_velocity -= 7;
+                if (abs(diferencia) &gt;180)phy_angular_velocity += fuerza_ajuste_giro;
+                else phy_angular_velocity -= fuerza_ajuste_giro;
                 }
       }
       else  phy_angular_velocity *= 0.5;            //Si sí está bien orientado frenar giro                
@@ -584,6 +735,20 @@ else {
      with(obj_boton_colonizar) {
         image_alpha = 0;
     }
+}
+}
+
+//DAÑO SI TOCA EL AGUA
+if (attached.planeta_liquido or attached.planeta_lava){
+if (distance_to_point(attached.x,attached.y) &lt; 710 * attached.image_xscale){
+    sumergido = true;
+    phy_linear_damping = 2.5
+    if(activado){
+        alarm[5] = 5;
+        activado = false;
+    }
+}
+else sumergido = false;
 }
 </string>
           </argument>
@@ -611,16 +776,14 @@ audio_listener_position(x, y, 0);
           </argument>
         </arguments>
       </action>
-    </event>
-    <event eventtype="4" ename="obj_padre_planetas">
       <action>
         <libid>1</libid>
-        <id>605</id>
-        <kind>0</kind>
+        <id>603</id>
+        <kind>7</kind>
         <userelative>0</userelative>
         <isquestion>0</isquestion>
-        <useapplyto>0</useapplyto>
-        <exetype>0</exetype>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
         <functionname></functionname>
         <codestring></codestring>
         <whoName>self</whoName>
@@ -629,9 +792,37 @@ audio_listener_position(x, y, 0);
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>sda</string>
+            <string>///Consumir 02 por Combustible
+if (global.combustible &lt;= 0){
+    global.oxigeno -= 0.25;
+    global.combustible +=0.25;
+    if (dialogo[1] = false and global.typ = false){
+        texto = "Tendré que sacrificar O2 por combustible";
+        scr_text(texto,20,1280/2,35);
+        global.typ = true;
+        dialogo[1] = true;
+        alarm [3] = room_speed * 5;  //Borrar texto
+    }
+}
+</string>
           </argument>
         </arguments>
+      </action>
+    </event>
+    <event eventtype="4" ename="obj_npc_enemigo">
+      <action>
+        <libid>1</libid>
+        <id>203</id>
+        <kind>0</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>1</exetype>
+        <functionname>action_kill_object</functionname>
+        <codestring></codestring>
+        <whoName>other</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
       </action>
       <action>
         <libid>1</libid>
@@ -649,10 +840,32 @@ audio_listener_position(x, y, 0);
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///Landing
-humo = 1;
-alarm[2] = 40;
-scr_landing();
+            <string>///reacción npc
+with (obj_npc_enemigo)estado = states.ataque
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="4" ename="obj_volcan">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///rebote
+scr_rebote();
 </string>
           </argument>
         </arguments>
@@ -675,7 +888,34 @@ scr_landing();
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>scr_rebote();
+            <string>///rebote
+scr_rebote();
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="4" ename="obj_planeta">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>humo = 1;
+alarm[2] = 40;
+scr_landing();
+
 </string>
           </argument>
         </arguments>
@@ -719,49 +959,7 @@ scr_red_hit();
         <isnot>0</isnot>
       </action>
     </event>
-    <event eventtype="4" ename="obj_roca">
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>///agitar pantalla
-hp -=2;
-audio_play_sound (snd_explosion,2,0);
-instance_create (x,y,obj_shake);
-scr_red_hit();
-
-</string>
-          </argument>
-        </arguments>
-      </action>
-      <action>
-        <libid>1</libid>
-        <id>203</id>
-        <kind>0</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>1</exetype>
-        <functionname>action_kill_object</functionname>
-        <codestring></codestring>
-        <whoName>other</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-      </action>
-    </event>
-    <event eventtype="4" ename="obj_roca_peque">
+    <event eventtype="4" ename="obj_nave">
       <action>
         <libid>1</libid>
         <id>605</id>
@@ -803,16 +1001,44 @@ scr_red_hit();
             <string>///Textos Ayuda
 
 draw_self();
+
+if (instance_exists(obj_sol)){
 ori = point_direction (x,y,x+vx,y+vy);
 vpn = point_direction(obj_planeta.x,obj_planeta.y,x,y)
-attached = instance_nearest(x, y, obj_planeta);
+attached = instance_nearest(x, y, obj_sol);
 sew = point_distance(attached.x,attached.y,x,y)
 ss = distance_to_point(attached.x,attached.y);
-//draw_text_transformed(x, y +180, "vida=" + string(hp),3,3,0);
-//draw_text_transformed(x, y -180, phy_speed,3,3,0);
-
-
-
+//draw_text_transformed(x, y -180,"surmergido=" + string(sumergido),3,3,0);
+}
+//draw_text_transformed(x, y -180,phy_speed,3,3,0);
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Contador Objetos recogidos
+draw_set_alpha(alpha_pickup)
+draw_text_transformed(x+100, y -100,"+" + string(pickup_number),4,4,0);
+if (alpha_pickup &gt; 0.9)alpha_pickup -= 0.05;
+else if (alpha_pickup &gt; 0.3)alpha_pickup -= 0.01
+else alpha_pickup -= 0.05
+if (alpha_pickup &lt;= 0) pickup_number = 0;
+draw_set_alpha(1)
 </string>
           </argument>
         </arguments>
@@ -868,33 +1094,10 @@ if (attached.colonizado = false and distance_to_object(attached) &lt; 1){
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///crear bala
-bala = instance_create(x,y-40,obj_bala);
-
+            <string>///Crear disparo
+bala = instance_create(x+lengthdir_x(sprite_width/2.5,image_angle),y+lengthdir_y(sprite_width/2.5,image_angle),obj_bala);
+bala.spd = phy_speed
 audio_play_sound (sn_disparo,2,0);
-</string>
-          </argument>
-        </arguments>
-      </action>
-    </event>
-    <event eventtype="9" enumb="17">
-      <action>
-        <libid>1</libid>
-        <id>603</id>
-        <kind>7</kind>
-        <userelative>0</userelative>
-        <isquestion>0</isquestion>
-        <useapplyto>-1</useapplyto>
-        <exetype>2</exetype>
-        <functionname></functionname>
-        <codestring></codestring>
-        <whoName>self</whoName>
-        <relative>0</relative>
-        <isnot>0</isnot>
-        <arguments>
-          <argument>
-            <kind>1</kind>
-            <string>scr_red_hit();
 </string>
           </argument>
         </arguments>
@@ -917,7 +1120,8 @@ audio_play_sound (sn_disparo,2,0);
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>audio_stop_sound(snd_propulsion);
+            <string>///Parar audio propulsion al soltar W
+audio_stop_sound(snd_propulsion);
 </string>
           </argument>
         </arguments>
@@ -930,16 +1134,15 @@ audio_play_sound (sn_disparo,2,0);
   <PhysicsObjectDensity>0.400000005960464</PhysicsObjectDensity>
   <PhysicsObjectRestitution>0</PhysicsObjectRestitution>
   <PhysicsObjectGroup>0</PhysicsObjectGroup>
-  <PhysicsObjectLinearDamping>0.100000001490116</PhysicsObjectLinearDamping>
-  <PhysicsObjectAngularDamping>4</PhysicsObjectAngularDamping>
+  <PhysicsObjectLinearDamping>0</PhysicsObjectLinearDamping>
+  <PhysicsObjectAngularDamping>1.5</PhysicsObjectAngularDamping>
   <PhysicsObjectFriction>0.400000005960464</PhysicsObjectFriction>
   <PhysicsObjectAwake>-1</PhysicsObjectAwake>
   <PhysicsObjectKinematic>0</PhysicsObjectKinematic>
   <PhysicsShapePoints>
-    <point>96,48</point>
-    <point>72,80</point>
-    <point>0,88</point>
-    <point>0,16</point>
-    <point>72,24</point>
+    <point>-0.25,0</point>
+    <point>92,36</point>
+    <point>92,60</point>
+    <point>0,96</point>
   </PhysicsShapePoints>
 </object>

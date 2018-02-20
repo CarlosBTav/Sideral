@@ -17,15 +17,15 @@
   </ranges>
   <glyphs>
     <glyph character="145" x="168" y="133" w="9" h="14" shift="9" offset="0"/>
-    <glyph character="174" x="24" y="175" w="8" h="13" shift="10" offset="1"/>
     <glyph character="215" x="40" y="112" w="8" h="16" shift="10" offset="1"/>
     <glyph character="108" x="42" y="93" w="8" h="17" shift="10" offset="1"/>
+    <glyph character="174" x="24" y="175" w="8" h="13" shift="10" offset="1"/>
     <glyph character="179" x="129" y="175" w="6" h="12" shift="10" offset="2"/>
-    <glyph character="207" x="69" y="153" w="7" h="17" shift="10" offset="1"/>
-    <glyph character="170" x="74" y="175" w="6" h="15" shift="10" offset="2"/>
     <glyph character="122" x="62" y="93" w="8" h="17" shift="10" offset="1"/>
-    <glyph character="142" x="190" y="133" w="9" h="14" shift="9" offset="0"/>
     <glyph character="166" x="196" y="175" w="2" h="21" shift="10" offset="4"/>
+    <glyph character="207" x="69" y="153" w="7" h="17" shift="10" offset="1"/>
+    <glyph character="142" x="190" y="133" w="9" h="14" shift="9" offset="0"/>
+    <glyph character="170" x="74" y="175" w="6" h="15" shift="10" offset="2"/>
     <glyph character="197" x="150" y="2" w="10" h="17" shift="10" offset="0"/>
     <glyph character="154" x="2" y="153" w="9" h="14" shift="9" offset="0"/>
     <glyph character="246" x="140" y="25" w="9" h="18" shift="10" offset="1"/>

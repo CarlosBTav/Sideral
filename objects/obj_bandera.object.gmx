@@ -34,13 +34,7 @@ image_yscale =3;
 attached = instance_nearest(x, y, obj_planeta);
 angulo = point_direction (attached.x,attached.y,x,y) - attached.image_angle + 20;  //El +20 es para q la bandera aparezca un poco a nuestro lado,y no justo encima nuestra
 
-//Cambiar la distancia de la bandera según el radio del planeta
-//if (attached = obj_planeta) offsetDist = 120;
-//else offsetDist = 420;
-
-offsetDist = 640;
-
-alarm[0] = 30;
+offsetDist = 660;
 </string>
           </argument>
         </arguments>
@@ -68,7 +62,6 @@ alarm[0] = 30;
 x = attached.x + lengthdir_x(offsetDist*attached.image_xscale,angulo + attached.image_angle);
 y = attached.y + lengthdir_y(offsetDist*attached.image_xscale,angulo + attached.image_angle);
 image_angle = attached.image_angle + angulo - 90;
-
 </string>
           </argument>
         </arguments>
@@ -91,7 +84,7 @@ image_angle = attached.image_angle + angulo - 90;
             <kind>1</kind>
             <string>///Cambiar a la animación normal de bandera
 if (image_index &gt; 15){
-    sprite_index = spr_colonizacion;
+    sprite_index = spr_palo_bandera;
     image_speed = 0.1;
 }
 </string>

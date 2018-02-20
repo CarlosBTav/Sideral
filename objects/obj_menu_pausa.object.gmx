@@ -26,9 +26,47 @@
           <argument>
             <kind>1</kind>
             <string>///alarma 0
+global.modoHardcore = "Aventura";
 activado = 0;
 mute = "nada";
-alarm [0] = room_speed * 2; //No se puede activar la pausa hasta el par de segundos de haber empezado el juego
+alarm [0] = room_speed//No se puede activar la pausa hasta un segundo de haber empezado el juego
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///variables minimap
+x_minimap = 420;
+y_minimap = 150;
+
+x_minimap_original = 420;
+y_minimap_original = 150;
+
+separacion = 20; //separacion de la flecha indicadora de la pocision de la nave
+signo = 1;
+
+mouse_xinicial = 0;
+mouse_yinicial = 0;
+x_previous = 0;
+y_previous = 0
+len = 0;
+dir = 0;
+pulsando = false;
 </string>
           </argument>
         </arguments>
@@ -51,7 +89,215 @@ alarm [0] = room_speed * 2; //No se puede activar la pausa hasta el par de segun
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>activado = 1;
+            <string>///activado = 1
+activado = 1;
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///minimap
+///Guardar datos de pocision planetas
+
+instance_activate_all();  //Importante activar todo antes de usar el codigo
+global.lista_planetas = ds_list_create();
+with (obj_planeta)ds_list_add(global.lista_planetas,id);
+    for (i = 0; i &lt; ds_list_size(global.lista_planetas); i++){
+        planeta_x[i] = ds_list_find_value(global.lista_planetas,i).x;
+        planeta_y[i] = ds_list_find_value(global.lista_planetas,i).y;
+        planeta_w[i] = ds_list_find_value(global.lista_planetas,i).sprite_width;  
+        planeta_col[i] = ds_list_find_value(global.lista_planetas,i).col;  
+}
+global.lista_lunas = ds_list_create();
+with (obj_luna)ds_list_add(global.lista_lunas,id);
+    for (i = 0; i &lt; ds_list_size(global.lista_lunas); i++){
+        luna_x[i] = ds_list_find_value(global.lista_lunas,i).x;
+        luna_y[i] = ds_list_find_value(global.lista_lunas,i).y;
+        luna_w[i] = ds_list_find_value(global.lista_lunas,i).sprite_width;  
+        luna_col[i] = ds_list_find_value(global.lista_lunas,i).col;  
+}
+
+global.lista_soles = ds_list_create();
+with (obj_sol)ds_list_add(global.lista_soles,id);
+    for (i = 0; i &lt; ds_list_size(global.lista_soles); i++){
+        sol_x[i] = ds_list_find_value(global.lista_soles,i).x;
+        sol_y[i] = ds_list_find_value(global.lista_soles,i).y;
+        sol_w[i] = ds_list_find_value(global.lista_soles,i).sprite_width;
+}
+
+/*
+Lo que hacemos es guardar una lista con las coordenadas y escalas de los planetas
+para poder dibujarlos luego en el menú de pausa usando la lista.
+*/
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="3" enumb="2">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Comprobar si pulsando = true;
+/*
+if (keyboard_check_pressed(ord('Z')))pulsando =true;
+if (keyboard_check_released(ord('Z')))pulsando =false; 
+*/
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="3" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///mover fondo lentamente
+background_x[0]+=0.2;
+background_y[0]+=0.2;
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///mover minimap
+
+if (room = rm_pause){ 
+   
+    if (mouse_check_button_pressed(mb_left)){
+    mouse_xinicial = mouse_x -x_minimap;
+    mouse_yinicial = mouse_y -y_minimap;
+    pulsando = true;
+    }
+       
+    if (mouse_check_button(mb_left) and pulsando = true){
+       // x_minimap = mouse_x - mouse_xinicial;
+        y_minimap = mouse_y - mouse_yinicial;
+    }
+    else if (len &gt; 0)
+    {
+     //   x_minimap += lengthdir_x (len,dir)
+        y_minimap += lengthdir_y (len,dir) 
+    }
+        
+    //Clamp        
+    if (y_minimap &lt; y_minimap_original - space_room_height/escala + (room_height - y_minimap_original)  or y_minimap &gt; y_minimap_original){
+        y_minimap = clamp (y_minimap , y_minimap_original - space_room_height/escala + (room_height - y_minimap_original) , y_minimap_original);
+        mouse_yinicial = mouse_y -y_minimap;
+    }
+    
+    if (mouse_check_button_released(mb_left)){
+        //dir = point_direction(x_previous,y_previous,x_minimap,y_minimap);
+        //len = point_distance(x_previous,y_previous,x_minimap,y_minimap)*100;
+        len = 1;
+        pulsando = false;
+    }
+}
+
+else pulsando = false;
+
+
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Botones:
+if (keyboard_check_released(ord('Z')))pulsando =false; 
+if (pulsando = false){  //Para evitar pulsar botones arrastrando el dedo
+//restart (R)
+    if (keyboard_check(ord('R'))){
+    with (obj_nave){
+        part_emitter_destroy_all (partPower_sys);
+        part_emitter_destroy_all (fuego);
+        }
+        game_restart();
+    }
+  
+//Salir de room y continuar
+    if (keyboard_check(ord('M')) and room = rm_pause){
+        room_goto (global.roomAnterior);
+        if global.roomAnterior != -1{
+        global.roomAnterior = -1;
+        // sprite_delete (global.pauseScreenshot);
+        } 
+    }
+}
+
+///Comprobar si pulsando = true;
+if (keyboard_check_pressed(ord('Z')))pulsando =true;
+
 </string>
           </argument>
         </arguments>
@@ -74,28 +320,14 @@ alarm [0] = room_speed * 2; //No se puede activar la pausa hasta el par de segun
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>if (room = rm_pause){
-//Dibujar fondo a partir de la captura
-//draw_sprite (global.pauseScreenshot,-1,0,0);
-//Oscurecer fondo
-draw_set_color (c_black);
-draw_set_alpha (0.2);
-draw_rectangle(0,0,view_wview,view_hview,0);
-//Texto "pausa"
-draw_set_color (c_white);
-draw_set_alpha (1);
-draw_text(room_width/2,room_height/5,"Juego Pausado");
-draw_text(room_width/3.4,room_height/2,"Retomar");
-draw_text(room_width/1.5,room_height/2,"Reiniciar");
-draw_text(room_width/2,room_height/1.2,"Mute = " + string(mute));
+            <string>///cuadricula
+if (room = rm_pause){
+    draw_sprite_ext(spr_cuadricula_larga,0,420,130,1,1,0,c_white,1);
 }
-
 </string>
           </argument>
         </arguments>
       </action>
-    </event>
-    <event eventtype="9" enumb="82">
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -112,8 +344,131 @@ draw_text(room_width/2,room_height/1.2,"Mute = " + string(mute));
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///restart
-game_restart();
+            <string>///minimap
+
+if (room = rm_pause){
+
+//Dibujar Planetas
+for (i = 0; i &lt; ds_list_size(global.lista_planetas); i++){
+    scr_minimap(x_minimap,y_minimap,escala,planeta_x,planeta_y,planeta_w,planeta_col);
+}
+//Dibujar Lunas
+for (i = 0; i &lt; ds_list_size(global.lista_lunas); i++){
+    scr_minimap(x_minimap,y_minimap,escala,luna_x,luna_y,luna_w,luna_col);
+}
+//Dibujar Soles
+for (i = 0; i &lt; ds_list_size(global.lista_soles); i++){
+    draw_sprite_ext(spr_sol,0,x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]/655/escala,sol_w[i]/655/escala,0,c_white,1);
+}
+
+//Dibujar nave
+draw_sprite_ext(referencia_nave,0,x_minimap+nave_x/escala,y_minimap+nave_y/escala,3/escala,3/escala,nave_rot,c_white,1);
+draw_set_colour(c_red);
+//draw_circle(x_minimap+nave_x/escala,y_minimap+nave_y/escala,200/escala,true);
+draw_sprite_ext(spr_indicador_planetas,0,x_minimap+nave_x/escala + lengthdir_x (separacion,nave_rot),y_minimap+nave_y/escala + lengthdir_y (separacion,nave_rot),0.5,0.5,nave_rot-90,c_red,.55);
+
+//Flecha en movimiento nave
+if (separacion &lt;24)signo = .7;
+if (separacion &gt;34)signo = -.7;
+separacion += signo;
+}
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///recuadro
+if (room = rm_pause){
+col = make_color_rgb (150,150,150);
+col1= make_color_rgb (200,200,250);
+draw_set_alpha(0.25);
+//if (keyboard_check (vk_up)){
+    draw_rectangle_colour (0,0,416,720,col,col,col,col,false)
+    draw_rectangle_colour (416,0,420,720,col1,col1,col1,col1,false)   
+draw_set_alpha(1);
+}
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Dibujar letras
+
+if (room = rm_pause){
+//Dibujar fondo a partir de la captura
+    //draw_sprite (global.pauseScreenshot,-1,0,0);
+
+    //Oscurecer fondo
+//    draw_set_color (c_black);
+//    draw_set_alpha (0.2);
+//    draw_rectangle(0,0,view_wview,view_hview,0);
+
+draw_set_halign(fa_left); 
+draw_set_font(fnt_pixel);
+
+//Textos
+draw_set_alpha (1);
+draw_set_color (c_ltgray);
+draw_text_transformed(room_width/23,room_height/12.5,"#Level 1",1,1,0);
+draw_set_alpha (.75);
+draw_text_transformed(room_width/1.3,room_height/22,"Objetivos",1.4,1.45,0);
+draw_set_alpha (1);
+draw_set_color (c_white);
+draw_text_transformed(room_width/23,room_height/20,"Universe",1.4,1.4,0);
+draw_text_transformed(room_width/11.8,room_height/1.84,"Inicio",1,1,0);
+
+draw_text_transformed(room_width/1.6,room_height/22,"Mapa",1.4,1.45,0);
+
+draw_text_transformed(room_width/11.8,room_height/1.53,"Settings",1,1,0);
+draw_text_transformed(room_width/11.8,room_height/1.31,"Restart",1,1,0);
+draw_text_transformed(room_width/11.8,room_height/1.15,"Continue",1,1,0);
+//draw_text_transformed(room_width/1.11,room_height/1.14,"Difficulty:",0.75,0.75,0);
+//draw_text_transformed(room_width/1.11,room_height/1.08,(global.modoHardcore),0.75,0.75,0);
+
+
+//Simbolos
+draw_triangle(room_width/15.61,room_height/1.1,room_width/25,room_height/1.13,room_width/25,room_height/1.07,false);
+draw_set_halign(fa_center); 
+draw_sprite_ext(spr_home,0,room_width/19,room_height/1.73,0.4,0.4,0,c_white,1);
+draw_sprite_ext(spr_settings,0,room_width/19,room_height/1.45,0.4,0.4,0,c_white,1);
+draw_sprite_ext(spr_replay,0,room_width/19,room_height/1.255,0.24,0.24,0,c_white,1);
+
+//ayuda
+//draw_text_transformed(room_width/2,room_height/2,x_previous,0.75,0.75,0);
+//draw_text_transformed(room_width/2,room_height/1.5,x_minimap,0.75,0.75,0);
+draw_text_transformed(room_width/2,room_height/1.2,pulsando,1,1,0);
+
+}
 </string>
           </argument>
         </arguments>
@@ -137,29 +492,28 @@ game_restart();
           <argument>
             <kind>1</kind>
             <string>///Pausar room e ir a pausa
-if (activado = 1){
-if (room != rm_pause){
-
-var width = surface_get_width(application_surface),
+if (room != rm_pause and activado = 1){
+    /*
+    var width = surface_get_width(application_surface),
     height = surface_get_height(application_surface);
     
-global.pauseScreenshot = sprite_create_from_surface(application_surface,0,0,width,height,false,false,0,0);
+    global.pauseScreenshot = sprite_create_from_surface(application_surface,0,0,width,height,false,false,0,0);
+    */
 
-room_persistent = true;
-global.roomAnterior = room;
-room_goto (rm_pause);
-with (obj_gui_vk){
-vk_keys_set = false;
-}
-}
-
-else{
-    room_goto (global.roomAnterior);
-    if global.roomAnterior != -1{
-            global.roomAnterior = -1;
-            sprite_delete (global.pauseScreenshot);
+    room_persistent = true;
+    global.roomAnterior = room;
+    //declarar variables de la room actual antes de pasar a la room pausa
+    space_room_height = room_height;
+    nave_x = obj_nave.x;
+    nave_y = obj_nave.y;
+    nave_rot = obj_nave.image_angle;
+    escala = room_width/860; //800 representa el valor horizontal que queremos que ocupe el mapa en el menú pausa
+    
+    //pulsando = true;
+    room_goto (rm_pause);
+    with (obj_gui_vk){
+    vk_keys_set = false;
     }
-}
 }
 </string>
           </argument>
@@ -220,6 +574,31 @@ audio_master_gain(1);
             <kind>1</kind>
             <string>///sonido click
 audio_play_sound(snd_hit,1,0);
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="9" enumb="74">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///modo hardcore
+if (global.modoHardcore = "Desafio") global.modoHardcore = "Aventura";
+else global.modoHardcore = "Desafio";
 </string>
           </argument>
         </arguments>

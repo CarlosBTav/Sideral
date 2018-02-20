@@ -1,7 +1,6 @@
 ///scr_landing
 //variables:
 margen_aterrizaje = 20;
-rebote = 250;
 angle = phy_rotation;
 phy_rotation = 180 - dif;
 angle2 = phy_rotation;
@@ -16,7 +15,7 @@ if (diferencia * sign (diferencia) < 360 - margen_aterrizaje and diferencia * si
 }
 //Si aterriza bien
 else {
-    if (phy_speed < 12){
+    if (phy_speed < 24){
         if (W != 1){
             if (angulo_nuevo = true){        //La función de hacer un angulo nuevo es que solo se actualice cada vez que nos posamos en el planeta y no todo el rato porque esto da errores
                 angulo = point_direction (attached.x,attached.y,x,y) - attached.image_angle;

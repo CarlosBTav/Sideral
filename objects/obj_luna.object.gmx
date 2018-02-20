@@ -27,16 +27,19 @@
             <kind>1</kind>
             <string>///Variables
 orbitando = true;  //Mientras la nave no toque a la luna está estará orbitando
-attached = instance_nearest(x, y, obj_planeta);
-angulo = point_direction (attached.x,attached.y,x,y);
-
-image_xscale = 1.9;
-image_yscale = 1.9;
-
-if (image_xscale &gt; 1) offsetDist = random_range ( 1000,1200) * image_xscale;
-else offsetDist = random_range ( 650,800) * image_xscale;
-vtraslacion = random_range ( 2,6);
+angulo = 0; //provisional hasta que se inicie la alarma 0
+alarm[0] = 1;
+ss = random_range(1,2);
+image_xscale = ss;
+image_yscale = ss;
 vrotacion = random_range (5,20);
+luna1 = 0; //Si luna1 deja de ser 0 será porque estamos en la luna 2 y usaremos este dato para comprobar que no colisionan las lunas
+
+fix = physics_fixture_create()
+physics_fixture_set_circle_shape(fix, sprite_width/2)
+physics_fixture_set_density(fix, 0.5)
+physics_fixture_bind(fix, id)
+physics_fixture_delete(fix)
 </string>
           </argument>
         </arguments>
@@ -60,9 +63,40 @@ vrotacion = random_range (5,20);
           <argument>
             <kind>1</kind>
             <string>///crear mini rocas
-miniroca = instance_create (x,y,obj_roca_peque);
-miniroca1 = instance_create (x,y,obj_roca_peque);
-
+miniroca = instance_create (x,y,obj_roca_pickup);
+miniroca1 = instance_create (x,y,obj_roca_pickup);
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="2" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Declarar variables que dependian del planeta una vez pasado un fotograma
+angulo = point_direction (attached.x,attached.y,x,y);
+offsetDist = random_range (1100,3800) * attached.image_xscale;
+if (luna1 != 0){
+    while(abs(offsetDist-luna1.offsetDist) &lt; (sprite_width+luna1.sprite_width)){
+            offsetDist += 10;
+    }
+}
+vtraslacion = 10000/offsetDist;
+image_blend = col;
 </string>
           </argument>
         </arguments>
@@ -203,7 +237,7 @@ audio_play_sound (snd_explosion,2,0);
       </action>
     </event>
   </events>
-  <PhysicsObject>-1</PhysicsObject>
+  <PhysicsObject>0</PhysicsObject>
   <PhysicsObjectSensor>0</PhysicsObjectSensor>
   <PhysicsObjectShape>0</PhysicsObjectShape>
   <PhysicsObjectDensity>0.5</PhysicsObjectDensity>
@@ -214,8 +248,5 @@ audio_play_sound (snd_explosion,2,0);
   <PhysicsObjectFriction>0.5</PhysicsObjectFriction>
   <PhysicsObjectAwake>-1</PhysicsObjectAwake>
   <PhysicsObjectKinematic>0</PhysicsObjectKinematic>
-  <PhysicsShapePoints>
-    <point>35,35</point>
-    <point>38,32</point>
-  </PhysicsShapePoints>
+  <PhysicsShapePoints/>
 </object>

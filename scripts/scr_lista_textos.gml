@@ -1,0 +1,1 @@
+dialogo[1] = false;

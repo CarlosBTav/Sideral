@@ -25,8 +25,8 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>cantidad_shake = 15;
-tiempo_shake = 5;
+            <string>cantidad_shake = 50;
+tiempo_shake =0.25;
 
 
 alarm[0] = room_speed*tiempo_shake;
@@ -77,7 +77,6 @@ instance_destroy();
           <argument>
             <kind>1</kind>
             <string>///agitar vista
-cantidad_shake = clamp (cantidad_shake - 1/(room_speed*5),0,1);
 
 view_xview += random_range (-cantidad_shake,+cantidad_shake);
 view_yview += random_range (-cantidad_shake,+cantidad_shake);

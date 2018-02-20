@@ -2,11 +2,14 @@
 if (instance_exists(obj_nave)){
 disPlaneta = point_distance(x,y,obj_nave.x,obj_nave.y);
 alcancev = 8000;
+
 ////////////////
 if (disPlaneta < alcancev && indicadorExists = 0){
     indicador = instance_create(x,y,obj_indicador_planetas);
-    indicador.image_alpha = 0.7;
+    indicador.image_alpha = .5;
     indicadorExists = 1;
+    if (enemigo = true) indicador.image_blend = c_red;
+    else indicador.image_blend = c_white;
 }
 //eliminar indicador cuando se vea el planeta o cuando esté muy lejos
 if ((x>=view_xview && x < view_xview+view_wview && y >= view_yview && y < view_yview+view_hview && indicadorExists) or (disPlaneta > alcancev && indicadorExists)){

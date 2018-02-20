@@ -26,10 +26,14 @@
           <argument>
             <kind>1</kind>
             <string>//application_surface_enable(false);   //Mejorar rendimiento(?) pero no se puede usar la foto del menú de pausa
-
+//yA ESTÁ LLAMADA ESa función desde la nave pero no se si habrá que activarla al principio del todo ummm
 xx = room_width/2;
 yy = room_height/2;
 creditos = false;
+
+arrMenu[0] = "Play"
+arrMenu[1] = "Opciones"
+arrMenu[2] = "Creditos"
 </string>
           </argument>
         </arguments>
@@ -76,12 +80,14 @@ creditos = false;
           <argument>
             <kind>1</kind>
             <string>///dibujar texto
-draw_set_color (c_white);
-draw_set_halign(fa_left);
-draw_set_font (fnt_barras);
-draw_text_transformed (50,room_height/2+60,"Play",3,3,0);
-draw_text_transformed (50,room_height/2+180,"Configuración",2,2,0);
-draw_text_transformed (50,room_height/2+260,"Creditos",2,2,0);
+for (i = 0; i &lt; array_length_1d(arrMenu); i++)
+{
+    draw_set_halign(fa_center);
+    draw_set_color (c_black)
+    draw_text_transformed (220, room_height/2 + i* 120,arrMenu[i],3,3,0)
+    draw_set_color (c_white)
+    draw_text_transformed (220, room_height/2 + i* 120,arrMenu[i],3,3,0)
+}
 draw_sprite (spr_titulo,0,70,40);
 
 if (creditos = true){

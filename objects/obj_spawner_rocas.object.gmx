@@ -25,7 +25,60 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>global.i = 1;
+            <string>///global.i = 1;
+global.i = 1;
+</string>
+          </argument>
+        </arguments>
+      </action>
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///spawn cometas
+tiempo_spawn_cometa = 1;
+alarm[0] = room_speed * tiempo_spawn_cometa;
+</string>
+          </argument>
+        </arguments>
+      </action>
+    </event>
+    <event eventtype="2" enumb="0">
+      <action>
+        <libid>1</libid>
+        <id>603</id>
+        <kind>7</kind>
+        <userelative>0</userelative>
+        <isquestion>0</isquestion>
+        <useapplyto>-1</useapplyto>
+        <exetype>2</exetype>
+        <functionname></functionname>
+        <codestring></codestring>
+        <whoName>self</whoName>
+        <relative>0</relative>
+        <isnot>0</isnot>
+        <arguments>
+          <argument>
+            <kind>1</kind>
+            <string>///Spawn cometa
+if (global.modoHardcore = "ON") tiempo_spawn_cometa = 1;
+else tiempo_spawn_cometa = 20;
+if (instance_exists(obj_nave)){  
+alarm[0] = room_speed * tiempo_spawn_cometa;
+if (irandom (1) = 1) instance_create(view_xview[0]+random(view_wview),obj_nave.y-4000,obj_cometa);
+}
 </string>
           </argument>
         </arguments>
@@ -48,13 +101,13 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string>///steps creación rocas
-if (instance_exists(obj_nave)){      //Ejecutar solo si existe nave(Este comando evita errores)
+            <string>///Spawn rocas
+if (instance_exists(obj_nave)){
 
 //nearest = instance_nearest(obj_nave.x,obj_nave.y,obj_roca);
 if (!instance_exists(obj_roca)){
     while (global.i&lt;10){
-        instance_create(random(view_wview),random(view_hview),obj_roca);
+        instance_create(random(view_wview),random(view_hview),ds_list_find_value(global.lista_aster,random(ds_list_size(global.lista_aster)-1)));
         global.i++;
     }
     global.i = 1;
@@ -63,7 +116,7 @@ if (!instance_exists(obj_roca)){
 else{
       if (!collision_rectangle(view_xview-100,view_yview-100,view_xview+view_wview+100,view_yview+view_hview+100,obj_roca,false,false)) {
         while (global.i&lt;2){
-            instance_create(choose(view_xview-30,(view_xview+view_wview)/2,view_xview+view_wview+30),choose(view_yview - 30,view_yview - 20),obj_roca);
+            instance_create(choose(view_xview-30,(view_xview+view_wview)/2,view_xview+view_wview+30),choose(view_yview - 30,view_yview - 20),ds_list_find_value(global.lista_aster,random(ds_list_size(global.lista_aster)-1)));
             global.i++;
         }
         global.i = 1;

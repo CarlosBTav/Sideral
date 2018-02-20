@@ -1,6 +1,8 @@
 //scr_text("Text",speed,x,y);
 
 txt = instance_create(argument2,argument3,obj_text);
+if (argument2 = 0) argument2 = 1280/2;
+if (argument3 = 0) argument3 = 35;
 with (txt)
 {
     padding = 16;

@@ -27,9 +27,7 @@
             <kind>1</kind>
             <string>xx = room_width/2;
 yy = room_height/2;
-
 texto = "El cosmos entero me espera para que lo explore...";
-
 alarm [0] = room_speed * 1;  //Detener audio
 scr_text(texto,30,1280/2,35);
 
@@ -37,6 +35,8 @@ global.soltado = 0;
 textoFinalizado = 0;
 
 alarm[1] = room_speed * 5;
+
+
 </string>
           </argument>
         </arguments>
@@ -61,8 +61,6 @@ alarm[1] = room_speed * 5;
             <kind>1</kind>
             <string>///Destruir texto
 with (obj_text) instance_destroy();
-
-//alarm[2] = room_speed * 5;
 </string>
           </argument>
         </arguments>
@@ -87,8 +85,6 @@ with (obj_text) instance_destroy();
             <kind>1</kind>
             <string>///Sustituir nuevo texto
 
-if (instance_exists(obj_nave) = true){
-
 with (obj_text) instance_destroy();
 
 texto = "Misión: Aterriza en un planeta y colonizalo";
@@ -97,7 +93,6 @@ alarm [0] = room_speed * 1;  //Detener audio
 scr_text(texto,30,1280/2,35);
 
 alarm[2] = room_speed * 5;
-}
 </string>
           </argument>
         </arguments>
