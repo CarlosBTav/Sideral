@@ -3,7 +3,7 @@
   <spriteName>&lt;undefined&gt;</spriteName>
   <solid>0</solid>
   <visible>-1</visible>
-  <depth>-10</depth>
+  <depth>-100</depth>
   <persistent>0</persistent>
   <parentName>&lt;undefined&gt;</parentName>
   <maskName>&lt;undefined&gt;</maskName>
@@ -55,7 +55,6 @@ navesmax = 5;
             <string>respawn = 1; //Hay que dejar un poco de tiempo para que el codigo compruebe si debe borrar el spawner para que no aparezcan enemigos antes de la cuenta
 attached = instance_nearest(x, y, obj_planeta);
 offsetDist = 650 * attached.image_xscale
-if (attached.enemigo = false) instance_destroy();  //Si después de haberse hecho el planeta este se pone como no enemigo,se elimina el spawner
 </string>
           </argument>
         </arguments>

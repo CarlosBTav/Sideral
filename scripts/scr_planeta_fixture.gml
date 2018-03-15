@@ -1,0 +1,7 @@
+fix = physics_fixture_create()
+physics_fixture_set_circle_shape(fix,radioDist)
+physics_fixture_set_density(fix,0)
+//physics_fixture_set_awake(fix,true)
+physics_fixture_set_kinematic(fix)
+physics_fixture_bind(fix, id)
+physics_fixture_delete(fix)

@@ -84,7 +84,7 @@ image_angle = attached.image_angle + angulo - 90;
             <kind>1</kind>
             <string>///Cambiar a la animación normal de bandera
 if (image_index &gt; 15){
-    sprite_index = spr_palo_bandera;
+    sprite_index = spr_colonizacion;
     image_speed = 0.1;
 }
 </string>

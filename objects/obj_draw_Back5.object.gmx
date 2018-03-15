@@ -27,6 +27,7 @@
             <kind>1</kind>
             <string>montes = 0;
 liq_offset = 0;
+activado = false;
 alarm[0] = 1;  //explicación en el evento alarma
 draw_set_circle_precision(128);
 </string>
@@ -60,13 +61,13 @@ orientation[i] = choose (1,-1);
 }
 activado = true; 
 
-if (attached.planeta_lava){
+if (attached.tipo_planeta = "lava"){
 attached.col_r = 255
 attached.col_g = 89
 attached.col_b = 10
 liq_offset = 50;
 }
-else if (attached.planeta_liquido)liq_offset = 30;
+else if (attached.tipo_planeta = "liquido")liq_offset = 30;
 
 /*
 Tenemos que usar una alarma porque los datos de las variables no le llegan al
@@ -109,7 +110,7 @@ draw_circle_colour(x,y,(725+liq_offset)*attached.image_xscale,make_colour_rgb(25
 draw_circle_colour(x,y,(715+liq_offset)*attached.image_xscale,make_colour_rgb(255 - (255-attached.col_r)*.2,255 - (255-attached.col_g)*.2,255 - (255-attached.col_b)*.2),c_black,false);
 draw_set_blend_mode(bm_normal);
 
-if (attached.planeta_liquido or attached.planeta_lava)draw_circle_colour (x,y,720*attached.image_xscale,attached.col1,attached.col2,false); //Dibujamos el mar de fondo y por arriba el semitransparente para evitar que se vea el fondo de estrellas y no sea del todo transparente el agua
+if (attached.tipo_planeta = "liquido" or attached.tipo_planeta = "lava")draw_circle_colour (x,y,720*attached.image_xscale,attached.col1,attached.col2,false); //Dibujamos el mar de fondo y por arriba el semitransparente para evitar que se vea el fondo de estrellas y no sea del todo transparente el agua
 </string>
           </argument>
         </arguments>
@@ -131,7 +132,7 @@ if (attached.planeta_liquido or attached.planeta_lava)draw_circle_colour (x,y,72
           <argument>
             <kind>1</kind>
             <string>///montes background
-if (montes != 0){
+if (montes != 0 and activado = true){
 for (i=0; i &lt; montes;i+=1){
 monte_x = x + lengthdir_x(attached.offsetDist,pos_angular[i]+attached.image_angle);
 monte_y = y + lengthdir_y(attached.offsetDist,pos_angular[i]+attached.image_angle);

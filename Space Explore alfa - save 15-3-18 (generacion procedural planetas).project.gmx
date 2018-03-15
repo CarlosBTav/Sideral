@@ -41,6 +41,7 @@
     </sprites>
     <sprites name="Rocas">
       <sprite>sprites\spr_rocas</sprite>
+      <sprite>sprites\sprite48</sprite>
       <sprite>sprites\spr_roca_grande</sprite>
       <sprite>sprites\spr_roca_pick_up</sprite>
       <sprite>sprites\spr_luna</sprite>
@@ -136,6 +137,11 @@
     <script>scripts\scr_minimap.gml</script>
     <script>scripts\pos_x.gml</script>
     <script>scripts\pos_y.gml</script>
+    <scripts name="planeta">
+      <script>scripts\scr_propiedades_planeta.gml</script>
+      <script>scripts\scr_attached_planeta.gml</script>
+      <script>scripts\scr_planeta_fixture.gml</script>
+    </scripts>
   </scripts>
   <fonts name="fonts">
     <font>fonts\fnt_barras</font>
@@ -165,7 +171,9 @@
       </objects>
       <object>objects\obj_roca_pickup</object>
       <object>objects\obj_luna</object>
+      <object>objects\obj_padre_rocas</object>
       <object>objects\obj_roca</object>
+      <object>objects\obj_roca_grande</object>
     </objects>
     <objects name="Objetos_escenario">
       <object>objects\obj_nave_blanca</object>
@@ -227,6 +235,7 @@
     </objects>
   </objects>
   <rooms name="rooms">
+    <room>rooms\prueba_procedural</room>
     <room>rooms\rm_space</room>
     <room>rooms\Test_obj</room>
     <room>rooms\pruebas_space</room>

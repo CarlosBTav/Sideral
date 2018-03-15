@@ -8,7 +8,7 @@
   <parentName>obj_GUI</parentName>
   <maskName>&lt;undefined&gt;</maskName>
   <events>
-    <event eventtype="3" enumb="0">
+    <event eventtype="8" enumb="64">
       <action>
         <libid>1</libid>
         <id>603</id>
@@ -25,7 +25,8 @@
         <arguments>
           <argument>
             <kind>1</kind>
-            <string></string>
+            <string>draw_sprite_ext(sprite_index,0,x,y,image_xscale,image_yscale,image_index,image_blend,image_alpha);
+</string>
           </argument>
         </arguments>
       </action>

@@ -8,7 +8,7 @@ if (disPlaneta < alcancev && indicadorExists = 0){
     indicador = instance_create(x,y,obj_indicador_planetas);
     indicador.image_alpha = .5;
     indicadorExists = 1;
-    if (enemigo = true) indicador.image_blend = c_red;
+    if (tipo_planeta = "enemigo") indicador.image_blend = c_red;
     else indicador.image_blend = c_white;
 }
 //eliminar indicador cuando se vea el planeta o cuando esté muy lejos

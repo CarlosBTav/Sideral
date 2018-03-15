@@ -350,6 +350,11 @@ if (room = rm_pause){
 
 //Dibujar Planetas
 for (i = 0; i &lt; ds_list_size(global.lista_planetas); i++){
+    draw_set_blend_mode(bm_add);
+    draw_circle_colour(x_minimap+planeta_x[i]/escala,y_minimap+planeta_y[i]/escala,planeta_w[i]*.9/escala,merge_colour(merge_colour(c_white,planeta_col[i],0.8),c_black,0.5),c_black,false);
+    draw_circle_colour(x_minimap+planeta_x[i]/escala,y_minimap+planeta_y[i]/escala,planeta_w[i]*.77/escala,merge_colour(merge_colour(c_white,planeta_col[i],0.8),c_black,0.5),c_black,false);
+    draw_set_blend_mode(bm_normal);
+    
     scr_minimap(x_minimap,y_minimap,escala,planeta_x,planeta_y,planeta_w,planeta_col);
 }
 //Dibujar Lunas
@@ -358,6 +363,13 @@ for (i = 0; i &lt; ds_list_size(global.lista_lunas); i++){
 }
 //Dibujar Soles
 for (i = 0; i &lt; ds_list_size(global.lista_soles); i++){
+    draw_set_blend_mode(bm_add);
+    draw_circle_colour(x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]*1.9/escala,merge_colour(merge_colour(c_white,c_orange,0.8),c_black,0),c_black,false);
+    draw_circle_colour(x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]*1.5/escala,merge_colour(merge_colour(c_white,c_orange,0.8),c_black,0),c_black,false);
+    draw_circle_colour(x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]*1.3/escala,merge_colour(c_white,c_orange,0.8),c_black,false);
+    draw_circle_colour(x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]*1.15/escala,merge_colour(c_white,c_orange,0.8),c_black,false);
+    draw_set_blend_mode(bm_normal);
+    
     draw_sprite_ext(spr_sol,0,x_minimap+sol_x[i]/escala,y_minimap+sol_y[i]/escala,sol_w[i]/655/escala,sol_w[i]/655/escala,0,c_white,1);
 }
 
@@ -441,13 +453,13 @@ draw_set_alpha (1);
 draw_set_color (c_ltgray);
 draw_text_transformed(room_width/23,room_height/12.5,"#Level 1",1,1,0);
 draw_set_alpha (.75);
-draw_text_transformed(room_width/1.3,room_height/22,"Objetivos",1.4,1.45,0);
+draw_text_transformed(room_width/1.3,room_height/22,"Objectives",1.4,1.45,0);
 draw_set_alpha (1);
 draw_set_color (c_white);
 draw_text_transformed(room_width/23,room_height/20,"Universe",1.4,1.4,0);
-draw_text_transformed(room_width/11.8,room_height/1.84,"Inicio",1,1,0);
+draw_text_transformed(room_width/11.8,room_height/1.84,"Home",1,1,0);
 
-draw_text_transformed(room_width/1.6,room_height/22,"Mapa",1.4,1.45,0);
+draw_text_transformed(room_width/1.6,room_height/22,"Map",1.4,1.45,0);
 
 draw_text_transformed(room_width/11.8,room_height/1.53,"Settings",1,1,0);
 draw_text_transformed(room_width/11.8,room_height/1.31,"Restart",1,1,0);
@@ -466,7 +478,7 @@ draw_sprite_ext(spr_replay,0,room_width/19,room_height/1.255,0.24,0.24,0,c_white
 //ayuda
 //draw_text_transformed(room_width/2,room_height/2,x_previous,0.75,0.75,0);
 //draw_text_transformed(room_width/2,room_height/1.5,x_minimap,0.75,0.75,0);
-draw_text_transformed(room_width/2,room_height/1.2,pulsando,1,1,0);
+//draw_text_transformed(room_width/2,room_height/1.2,pulsando,1,1,0);
 
 }
 </string>

@@ -30,6 +30,8 @@
 image_alpha = .5;
 display_set_gui_size(1280, 720);
 // display_get_height()
+
+alpha = 0.5;
 </string>
           </argument>
         </arguments>
@@ -53,7 +55,7 @@ display_set_gui_size(1280, 720);
           <argument>
             <kind>1</kind>
             <string>///Dibujamos los controles
-draw_sprite_ext(sprite_index,0,x,y,image_xscale,image_yscale,image_index,image_blend,.5);
+draw_sprite_ext(sprite_index,0,x,y,image_xscale,image_yscale,image_index,image_blend,alpha);
 
 </string>
           </argument>

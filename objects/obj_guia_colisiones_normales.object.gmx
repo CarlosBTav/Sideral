@@ -52,7 +52,7 @@
         </arguments>
       </action>
     </event>
-    <event eventtype="4" ename="obj_roca">
+    <event eventtype="4" ename="obj_padre_rocas">
       <action>
         <libid>1</libid>
         <id>605</id>

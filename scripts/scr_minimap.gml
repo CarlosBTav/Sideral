@@ -9,5 +9,6 @@ obj_y = argument4
 obj_w = argument5
 obj_col = argument6
 
-//draw_circle_colour(_x+obj_x[i]/scale,_y+obj_y[i]/scale,obj_w[i]/(1.8*scale),make_colour_rgb(obj_col[i]-20,obj_col[i]-20,obj_col[i]-20),obj_col[i],false);
+//if (attached.planeta_liquido or attached.planeta_lava)draw_circle_colour (x,y,720*attached.image_xscale,attached.col1,attached.col2,false);
+
 draw_sprite_ext(spr_luna,0,_x+obj_x[i]/scale,_y+obj_y[i]/scale,obj_w[i]/70/scale,obj_w[i]/70/scale,0,obj_col[i],1);
