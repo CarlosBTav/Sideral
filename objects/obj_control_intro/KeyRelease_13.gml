@@ -1,0 +1,2 @@
+global.soltado = 1;
+

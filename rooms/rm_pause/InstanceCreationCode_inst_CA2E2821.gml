@@ -1,0 +1,1 @@
+boton = botones.left_tab;

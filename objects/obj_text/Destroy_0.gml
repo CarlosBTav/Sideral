@@ -1,0 +1,2 @@
+global.typ = false;
+

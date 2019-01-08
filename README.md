@@ -1,10 +1,10 @@
 # Sideral
 
-Juego de exploración y supervivencia espacial en 2D para Android, hecho con GameMaker: Studio 1.4.
+Juego de exploración y supervivencia espacial en 2D para Android, hecho con GameMaker Studio 2.
 
 ## Abrir el proyecto
 
-Abre [`Space Explore alfa - save 15-3-18 (generacion procedural planetas).project.gmx`](<Space Explore alfa - save 15-3-18 (generacion procedural planetas).project.gmx>) con **GameMaker: Studio 1.4**.
+Abre [`Sideral pre-alfa(GM2) - 8-1-19.yyp`](<Sideral pre-alfa(GM2) - 8-1-19.yyp>) con **GameMaker Studio 2**.
 
 ## Licencia
 

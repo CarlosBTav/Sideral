@@ -1,0 +1,56 @@
+/// @description Set up Camera
+cam = view_camera[0];
+foco = noone;
+
+//alarm[0]=2;
+
+#region view/cameras
+view_w = camera_get_view_width(cam);
+view_h = camera_get_view_height(cam);
+view_w_half = camera_get_view_width(cam)/2;
+view_h_half = camera_get_view_height(cam)/2;
+
+orig_xview_size = 1280*5.5;
+orig_yview_size = 720*5.5;
+zoom = 1;
+target_zoom = 1;
+zoom_spd = 0.013;
+zoom_smoothness = 1;
+cam_suavidad = 3;
+
+if (instance_exists(foco)){
+	x = foco.x;
+	y = foco.y;
+}
+else{
+	x = room_width/2;
+	y = room_height/2;
+}
+
+xTo = x;
+yTo = y;
+  
+v_angle = 0;
+cam_angle_suavidad = 5;
+
+//zoom (- = alejar; + = acercar)
+zoom_max = .41;
+zoom_min = .57;
+viewcerca_player = .4;
+#endregion
+
+//Screenshake*
+shake_length = 0;
+shake_magnitude = 0;
+shake_remain = 0;
+//buff = 32; //De "buffer"*
+screenshake_list = ds_list_create();
+
+//Notas*
+/*
+-Para el zoom he usado este tutorial: https://youtu.be/t8D5WAECKAI
+ Y para el manejo de la cámara en general este de Shaun Spalding: https://youtu.be/YbppozAV1Q8
+ 
+-(Es un espacio extra que se deja en los bordes de la room en vez de pegarse a ellos para que cuando haya un shake en los bordes de la pantalla
+ no se vea fuera de la room, pero para mi juego de momento no es necesario)
+*/

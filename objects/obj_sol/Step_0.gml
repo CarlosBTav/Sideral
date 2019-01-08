@@ -1,0 +1,1 @@
+scr_gravedad(obj_nave);

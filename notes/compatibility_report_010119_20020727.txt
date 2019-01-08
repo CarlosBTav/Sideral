@@ -1,0 +1,834 @@
+Converting GML script: ${project_dir}\scripts\scr_input\scr_input.gml
+Converted description /// @description scr_input
+Converted string - line 3: 'A' -> "A"
+Converted string - line 4: 'W' -> "W"
+Converted string - line 5: 'S' -> "S"
+Converted string - line 6: 'D' -> "D"
+
+Converting GML script: ${project_dir}\scripts\scr_nave_mov_joystick\scr_nave_mov_joystick.gml
+Converted description /// @description scr_nave_mov
+
+Converting GML script: ${project_dir}\scripts\scr_nave_mov_botones\scr_nave_mov_botones.gml
+Converted description /// @description scr_nave_mov
+
+Converting GML script: ${project_dir}\scripts\scr_nave_mov_battle\scr_nave_mov_battle.gml
+Converted description /// @description scr_nave_mov_battle()
+
+Converting GML script: ${project_dir}\scripts\scr_red_hit\scr_red_hit.gml
+Converted description /// @description scr_red_hit
+
+Converting GML script: ${project_dir}\scripts\scr_rebote\scr_rebote.gml
+Converted description /// @description usar dentro de landing
+
+Converting GML script: ${project_dir}\scripts\scr_humo\scr_humo.gml
+Converted description /// @description scr_humo(dist_humo)/// @param dist_humo
+
+Converting GML script: ${project_dir}\scripts\scr_landing\scr_landing.gml
+Converted description /// @description scr_landing
+
+Converting GML script: ${project_dir}\scripts\scr_gravedad\scr_gravedad.gml
+Converted description /// @description scr_gravedad
+
+Converting GML script: ${project_dir}\scripts\scr_indicador_planeta\scr_indicador_planeta.gml
+Converted builtin - line 15: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 15: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 36: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 36: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 50: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 51: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 55: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 61: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 62: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 66: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 67: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 71: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 72: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 77: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 15: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 15: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 38: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 39: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 43: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 48: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 48: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 61: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 63: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 66: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 68: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 71: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 73: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 78: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 15: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 36: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 55: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 67: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 77: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 15: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 43: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 48: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 73: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 78: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description scr_indicador_planeta
+
+Converting GML script: ${project_dir}\scripts\scr_fondo_movimiento\scr_fondo_movimiento.gml
+Converted builtin - line 5: background_x[0]=xx*.9 -> __background_set( e__BG.X, 0, xx*.9 )
+Converted builtin - line 8: background_x[1]=xx*.75 -> __background_set( e__BG.X, 1, xx*.75 )
+Converted builtin - line 11: background_x[2]=xx*.25 -> __background_set( e__BG.X, 2, xx*.25 )
+Converted builtin - line 6: background_y[0]=yy*.9 -> __background_set( e__BG.Y, 0, yy*.9 )
+Converted builtin - line 9: background_y[1]=yy*.75 -> __background_set( e__BG.Y, 1, yy*.75 )
+Converted builtin - line 12: background_y[2]=yy*.25 -> __background_set( e__BG.Y, 2, yy*.25 )
+Converted description /// @description scr_fondo_movimiento
+
+Converting GML script: ${project_dir}\scripts\scr_text\scr_text.gml
+Converted builtin - line 9: view_wview -> __view_get( e__VW.WView, 0 )
+Converted description /// @description scr_text("Text",speed,x,y);/// @param "Text"
+/// @param speed
+/// @param x
+/// @param y
+
+Converting GML script: ${project_dir}\scripts\scr_minimap\scr_minimap.gml
+Converted description /// @description scr_minimap (x,y,escala,obj_x,obj_y,obj_w,obj_col)/// @param x
+/// @param y
+/// @param escala
+/// @param obj_x
+/// @param obj_y
+/// @param obj_w
+/// @param obj_col
+
+Converting GML script: ${project_dir}\scripts\room_transition\room_transition.gml
+Converted description /// @description room_transition(target_room,vin,vout)/// @param target_room
+/// @param vin
+/// @param vout
+
+Converting GML script: ${project_dir}\scripts\tab_izquierda\tab_izquierda.gml
+Converted description /// @description tab_izquierda()  
+
+Converting GML script: ${project_dir}\scripts\tab_derecha\tab_derecha.gml
+Converted description /// @description tab_derecha()
+
+Windows NSIS Installer Script has been set to default due to changes in GameMaker Studio 2
+Converting GML script: ${project_dir}\scripts\draw_trail\draw_trail.gml
+Converted description /// @description draw_trail(length,width,color,sprite,slim,alpha)/// @param length
+/// @param width
+/// @param color
+/// @param sprite
+/// @param slim
+/// @param alpha
+
+Converting GML script: ${project_dir}\scripts\scr_propiedades_planeta\scr_propiedades_planeta.gml
+Converted description /// @description scr_propiedades_planeta(tipo_planeta)/// @param tipo_planeta
+
+Converting GML script: ${project_dir}\scripts\create_attached\create_attached.gml
+Converted description /// @description create_attached(obj,cantidad,scale);/// @param obj
+/// @param cantidad
+/// @param scale
+
+Converting GML script: ${project_dir}\scripts\draw_in_planet\draw_in_planet.gml
+Converted description /// @description draw_in_planet(sprite,sub_img,pos_angular,scale,col(opt,dist(opt)/// @param sprite
+/// @param sub_img
+/// @param pos_angular
+/// @param scale
+/// @param col(opt
+/// @param dist(opt
+
+Converting GML script: ${project_dir}\scripts\attached_step\attached_step.gml
+Converted description /// @description attached_step(obj_attach,colored_bool,distance);/// @param obj_attach
+/// @param colored_bool
+/// @param distance
+
+Converting GML script: ${project_dir}\scripts\attached_step_phy\attached_step_phy.gml
+Converted description /// @description attached_step_phy(obj,pos_ang,col_bool,dist);/// @param obj
+/// @param pos_ang
+/// @param col_bool
+/// @param dist
+
+Converting GML script: ${project_dir}\scripts\draw_circle_curve\draw_circle_curve.gml
+Converted description /// @description draw_circle_curve(x,y,r,bones,ang,angadd,width)/// @param x
+/// @param y
+/// @param r
+/// @param bones
+/// @param ang
+/// @param angadd
+/// @param width
+
+Converting GML script: ${project_dir}\scripts\cycle\cycle.gml
+Converted description /// @description cycle(value)/// @param value
+
+Converting GML script: ${project_dir}\scripts\pos_x\pos_x.gml
+Converted description /// @description pos_x(pocision_relativa_en_el_sprite)/// @param pocision_relativa_en_el_sprite
+
+Converting GML script: ${project_dir}\scripts\pos_y\pos_y.gml
+Converted description /// @description pos_y(pocision_relativa_en_el_sprite)/// @param pocision_relativa_en_el_sprite
+
+Converting GML script: ${project_dir}\scripts\collision_line_circle_point\collision_line_circle_point.gml
+Converted description /// @description collision_line_circle_point()
+
+Converting GML script: ${project_dir}\scripts\___historial\___historial.gml
+Converted description /// @description Historial
+
+Font fnt_barras has been converted to font family Consolas (Regular) - Font has been regenerated, small inconsistencies may occur
+Font fnt_pixel has been converted to font family Comic Sans MS (Regular) - Font has been regenerated, small inconsistencies may occur
+Converting GML script: ${project_dir}\objects\obj_glados\Create_0.gml
+Converted builtin - line 4: background_xscale[0] = bgscale -> __background_set( e__BG.XScale, 0, bgscale )
+Converted builtin - line 6: background_xscale[1] = bgscale -> __background_set( e__BG.XScale, 1, bgscale )
+Converted builtin - line 8: background_xscale[2] = bgscale -> __background_set( e__BG.XScale, 2, bgscale )
+Converted builtin - line 15: background_xscale[1] =1.5 -> __background_set( e__BG.XScale, 1, 1.5 )
+Converted builtin - line 19: background_xscale[2] =1.5 -> __background_set( e__BG.XScale, 2, 1.5 )
+Converted builtin - line 5: background_yscale[0] = bgscale -> __background_set( e__BG.YScale, 0, bgscale )
+Converted builtin - line 7: background_yscale[1] = bgscale -> __background_set( e__BG.YScale, 1, bgscale )
+Converted builtin - line 9: background_yscale[2] = bgscale -> __background_set( e__BG.YScale, 2, bgscale )
+Converted builtin - line 16: background_yscale[1] =1.5 -> __background_set( e__BG.YScale, 1, 1.5 )
+Converted builtin - line 20: background_yscale[2] =1.5 -> __background_set( e__BG.YScale, 2, 1.5 )
+Converted builtin - line 14: background_alpha[1] =.5 -> __background_set( e__BG.Alpha, 1, .5 )
+Converted builtin - line 18: background_alpha[2] =.5 -> __background_set( e__BG.Alpha, 2, .5 )
+Converted builtin - line 38: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 39: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Escala background
+
+Converting GML script: ${project_dir}\objects\obj_glados\Step_0.gml
+Converted builtin - line 67: background_x[0]=x*.9 -> __background_set( e__BG.X, 0, x*.9 )
+Converted builtin - line 68: background_x[1]=x*.9 -> __background_set( e__BG.X, 1, x*.9 )
+Converted builtin - line 69: background_x[2]=x*.99 -> __background_set( e__BG.X, 2, x*.99 )
+Converted builtin - line 72: background_y[0]=y*.9 -> __background_set( e__BG.Y, 0, y*.9 )
+Converted builtin - line 73: background_y[1]=y*.9 -> __background_set( e__BG.Y, 1, y*.9 )
+Converted builtin - line 74: background_y[2]=y*.99 -> __background_set( e__BG.Y, 2, y*.99 )
+Converted builtin - line 49: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 66: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 66: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 48: view_xview= x-view_wview/2 -> __view_set( e__VW.XView, 0, x-view_wview/2 )
+Converted builtin - line 52: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 71: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 71: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 50: view_yview= y-view_hview/2 -> __view_set( e__VW.YView, 0, y-view_hview/2 )
+Converted builtin - line 51: view_yview= y-view_hview/2 -> __view_set( e__VW.YView, 0, y-view_hview/2 )
+Converted builtin - line 49: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 66: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 44: view_wview=view_w/sqr(view_zoom) -> __view_set( e__VW.WView, 0, view_w/sqr(view_zoom) )
+Converted builtin - line 52: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 71: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 45: view_hview=view_h/sqr(view_zoom) -> __view_set( e__VW.HView, 0, view_h/sqr(view_zoom) )
+Converted builtin - line 57: view_angle -> __view_get( e__VW.Angle, 0 )
+Converted description /// @description Vista
+Converted builtin - line 49: view_xview= clamp (__view_get( e__VW.XView, 0 ),0,room_width-__view_get( e__VW.WView, 0 )) -> __view_set( e__VW.XView, 0, clamp (__view_get( e__VW.XView, 0 ),0,room_width-__view_get( e__VW.WView, 0 )) )
+Converted builtin - line 52: view_yview= clamp (__view_get( e__VW.YView, 0 ),0,room_height-__view_get( e__VW.HView, 0 )) -> __view_set( e__VW.YView, 0, clamp (__view_get( e__VW.YView, 0 ),0,room_height-__view_get( e__VW.HView, 0 )) )
+Converted builtin - line 48: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 50: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 51: view_hview -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 57: view_angle += (angle_difference(v_angle,__view_get( e__VW.Angle, 0 )))/cam_angle_suavidad -> __view_set( e__VW.Angle, 0, __view_get( e__VW.Angle, 0 ) + ((angle_difference(v_angle,__view_get( e__VW.Angle, 0 )))/cam_angle_suavidad) )
+
+Converting GML script: ${project_dir}\objects\obj_nave\Create_0.gml
+Converted description /// @description nave propiedades
+
+Converting GML script: ${project_dir}\objects\obj_nave\Destroy_0.gml
+Converted description /// @description Explosion y GameOver
+
+Converting GML script: ${project_dir}\objects\obj_nave\Alarm_5.gml
+Converted description /// @description hacer daño si sumergido
+
+Converting GML script: ${project_dir}\objects\obj_nave\Alarm_4.gml
+Converted builtin - line 6: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 6: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 6: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 6: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description deactivate
+
+Converting GML script: ${project_dir}\objects\obj_nave\Alarm_3.gml
+Converted description /// @description destruir texto
+
+Converting GML script: ${project_dir}\objects\obj_nave\Alarm_0.gml
+Converted description /// @description img_blend
+
+Converting GML script: ${project_dir}\objects\obj_nave\Step_1.gml
+Converted description /// @description Impulsando = false;
+
+Converting GML script: ${project_dir}\objects\obj_nave\Step_0.gml
+Converted description /// @description Ejecutar estado
+
+Converting GML script: ${project_dir}\objects\obj_nave\Collision_8ca716a4-085a-4c29-939d-ca460ccf411b.gml
+Converted description /// @description rebote
+
+Converting GML script: ${project_dir}\objects\obj_nave\Collision_02f94b4c-05cd-47ee-b593-2ed271b67da7.gml
+Converted description /// @description rebote
+
+Converting GML script: ${project_dir}\objects\obj_nave\Collision_67b4a588-804c-4bb7-9612-7b3f5f79368b.gml
+Converted description /// @description landing
+
+Converting GML script: ${project_dir}\objects\obj_nave\Collision_84922c45-ab33-44fb-99b8-9d64ea2e729d.gml
+Converted description /// @description recibir daño
+
+Converting GML script: ${project_dir}\objects\obj_nave\Other_5.gml
+Converted description /// @description stop particles
+
+Converting GML script: ${project_dir}\objects\obj_nave\Draw_0.gml
+Converted description /// @description Textos Debug
+
+Converting GML script: ${project_dir}\objects\obj_nave\KeyPress_82.gml
+Converted description /// @description restart
+
+Converting GML script: ${project_dir}\objects\obj_nave\KeyPress_69.gml
+Converted description /// @description Poner bandera
+
+Converting GML script: ${project_dir}\objects\obj_nave\KeyPress_16.gml
+Converted description /// @description code for TRYING to deleting particles
+
+Converting GML script: ${project_dir}\objects\obj_nave\KeyRelease_87.gml
+Converted description /// @description Parar audio propulsion al soltar W
+
+Converting GML script: ${project_dir}\objects\obj_player\Step_1.gml
+Converted description /// @description nearest
+
+Converting GML script: ${project_dir}\objects\obj_player\Step_0.gml
+Converted description /// @description Posición y movimiento
+
+Converting GML script: ${project_dir}\objects\obj_player\Keyboard_68.gml
+Converted description /// @description Andar derecha
+
+Converting GML script: ${project_dir}\objects\obj_player\Keyboard_65.gml
+Converted description /// @description Andar Izquierda
+
+Converting GML script: ${project_dir}\objects\obj_player\Keyboard_32.gml
+Converted description /// @description coger mineral
+
+Converting GML script: ${project_dir}\objects\obj_inicio\Create_0.gml
+Converted description /// @description Randomize y alarma 0 para destruirse
+
+Converting GML script: ${project_dir}\objects\obj_textos_guia\Alarm_2.gml
+Converted description /// @description Destruir texto
+
+Converting GML script: ${project_dir}\objects\obj_textos_guia\Alarm_1.gml
+Converted description /// @description Sustituir nuevo texto
+
+Converting GML script: ${project_dir}\objects\obj_spawner_rocas_y_cometas\Create_0.gml
+Converted description /// @description global.i = 1;
+
+Converting GML script: ${project_dir}\objects\obj_spawner_rocas_y_cometas\Alarm_1.gml
+Converted builtin - line 12: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 17: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 22: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 13: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 18: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 23: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 8: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 17: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 7: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Spawn asteroides
+
+Converting GML script: ${project_dir}\objects\obj_spawner_rocas_y_cometas\Alarm_0.gml
+Converted builtin - line 7: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 7: view_wview -> __view_get( e__VW.WView, 0 )
+Converted description /// @description Spawn cometa
+
+Converting GML script: ${project_dir}\objects\obj_roca_pickup\Create_0.gml
+Converted description /// @description fixed rotation e impulso
+
+Converting GML script: ${project_dir}\objects\obj_roca_pickup\Step_0.gml
+Converted description /// @description Acercar a la nave y pickup
+
+Converting GML script: ${project_dir}\objects\obj_luna\Create_0.gml
+Converted description /// @description Variables
+
+Converting GML script: ${project_dir}\objects\obj_luna\Destroy_0.gml
+Converted description /// @description crear mini rocas
+
+Converting GML script: ${project_dir}\objects\obj_luna\Alarm_0.gml
+Converted description /// @description Declarar variables que dependian del planeta una vez pasado un fotograma
+
+Converting GML script: ${project_dir}\objects\obj_luna\Step_0.gml
+Converted description /// @description orbitar planeta
+
+Converting GML script: ${project_dir}\objects\obj_luna\Collision_5a70c1ca-0d9f-4c73-9f9c-a14efa98bed4.gml
+Converted description /// @description agitar pantalla y sonido
+
+Converting GML script: ${project_dir}\objects\obj_padre_rocas\Collision_0e2a31bf-f2f9-4852-850e-35a0e658f531.gml
+Converted description /// @description agitar pantalla y sonido
+
+Converting GML script: ${project_dir}\objects\obj_padre_rocas\Draw_0.gml
+Converted description /// @description Colorear de rojo meteoritos
+
+Converting GML script: ${project_dir}\objects\obj_roca\Alarm_0.gml
+Converted description /// @description Crear fixture acorde a asteroides
+
+Converting GML script: ${project_dir}\objects\obj_roca\Step_0.gml
+Converted description /// @description Destruir fuera de vista
+
+Converting GML script: ${project_dir}\objects\obj_roca_grande\Alarm_0.gml
+Converted description /// @description Crear fixture acorde a asteroides
+
+Converting GML script: ${project_dir}\objects\obj_roca_grande\Collision_2864d7b1-9ddb-42e2-9414-e5ab6fb14187.gml
+Converted description /// @description crear mini rocas
+
+Converting GML script: ${project_dir}\objects\obj_misil\Step_0.gml
+Converted description /// @description movimiento misil
+
+Converting GML script: ${project_dir}\objects\obj_misil\Collision_c165cee2-4c5d-4dcc-8d47-30a82c6e85bc.gml
+Converted description /// @description Destruir Nave
+
+Converting GML script: ${project_dir}\objects\obj_misil\Collision_25943285-9156-4b13-8315-e7f59a0b195e.gml
+Converted description /// @description recibir daño
+
+Converting GML script: ${project_dir}\objects\obj_misil\Draw_0.gml
+Converted description /// @description cola
+
+Converting GML script: ${project_dir}\objects\obj_bandera\Create_0.gml
+Converted description /// @description Variables
+
+Converting GML script: ${project_dir}\objects\obj_bandera\Step_0.gml
+Converted description /// @description pocisionar bandera
+
+Converting GML script: ${project_dir}\objects\obj_bala\Step_0.gml
+Converted description /// @description Destruir fuera de vista
+
+Converting GML script: ${project_dir}\objects\obj_bala\Other_7.gml
+Converted description /// @description Reproducir primer fotograma solo 1 vez
+
+Converting GML script: ${project_dir}\objects\obj_bala_enemiga\Step_0.gml
+Converted description /// @description Destruir fuera de vista
+
+Converting GML script: ${project_dir}\objects\obj_bala_enemiga\Other_7.gml
+Converted description /// @description Reproducir primer fotograma solo 1 vez
+
+Converting GML script: ${project_dir}\objects\obj_cometa\Destroy_0.gml
+Converted description /// @description sonido explosion
+
+Converting GML script: ${project_dir}\objects\obj_cometa\Step_0.gml
+Converted description /// @description rotación y destruir si fuera de vista
+
+Converting GML script: ${project_dir}\objects\obj_cometa\Other_5.gml
+Converted description /// @description Detener particulas
+
+Converting GML script: ${project_dir}\objects\obj_pato\Destroy_0.gml
+Converted description /// @description Explosion y GameOver
+
+Converting GML script: ${project_dir}\objects\obj_pato\Step_0.gml
+Converted description /// @description Aparece en los alrededores de la nave
+
+Converting GML script: ${project_dir}\objects\obj_pato\Collision_01a37657-5a33-4cc8-9adf-62231bfcf3fa.gml
+Converted description /// @description Obtener un Pato
+
+Converting GML script: ${project_dir}\objects\obj_fade\Create_0.gml
+Converted description /// @description variables
+
+Converting GML script: ${project_dir}\objects\obj_fade\Step_0.gml
+Converted description /// @description Cambiar alfa
+
+Converting GML script: ${project_dir}\objects\obj_fade\Draw_64.gml
+Converted builtin - line 3: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 3: view_hview[0] -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\obj_fade_in\Create_0.gml
+Converted description /// @description variables
+
+Converting GML script: ${project_dir}\objects\obj_fade_in\Draw_64.gml
+Converted builtin - line 5: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 5: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Fade in
+
+Converting GML script: ${project_dir}\objects\obj_shake\Alarm_0.gml
+Converted description /// @description resetear vista sin shake
+
+Converting GML script: ${project_dir}\objects\obj_shake\Step_0.gml
+Converted builtin - line 4: view_xview += random_range (-cantidad_shake,+cantidad_shake) -> __view_set( e__VW.XView, 0, __view_get( e__VW.XView, 0 ) + (random_range (-cantidad_shake,+cantidad_shake)) )
+Converted builtin - line 5: view_yview += random_range (-cantidad_shake,+cantidad_shake) -> __view_set( e__VW.YView, 0, __view_get( e__VW.YView, 0 ) + (random_range (-cantidad_shake,+cantidad_shake)) )
+Converted description /// @description agitar vista
+
+Converting GML script: ${project_dir}\objects\obj_shake_big\Alarm_0.gml
+Converted description /// @description resetear vista sin shake
+
+Converting GML script: ${project_dir}\objects\obj_shake_big\Step_0.gml
+Converted builtin - line 3: view_xview += random_range (-cantidad_shake,+cantidad_shake) -> __view_set( e__VW.XView, 0, __view_get( e__VW.XView, 0 ) + (random_range (-cantidad_shake,+cantidad_shake)) )
+Converted builtin - line 4: view_yview += random_range (-cantidad_shake,+cantidad_shake) -> __view_set( e__VW.YView, 0, __view_get( e__VW.YView, 0 ) + (random_range (-cantidad_shake,+cantidad_shake)) )
+Converted description /// @description agitar vista
+
+Converting GML script: ${project_dir}\objects\obj_GameOver\Create_0.gml
+Converted description /// @description variables
+
+Converting GML script: ${project_dir}\objects\obj_GameOver\Draw_64.gml
+Converted builtin - line 9: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 9: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 11: view_xview -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 9: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 9: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 11: view_yview -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 9: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 11: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 9: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted builtin - line 11: view_hview -> __view_get( e__VW.HView, 0 )
+
+Converting GML script: ${project_dir}\objects\obj_text\Step_0.gml
+Converted description /// @description sonido
+
+Converting GML script: ${project_dir}\objects\obj_text\Draw_64.gml
+Converted description /// @description añadir letras con el tiempo
+
+Converting GML script: ${project_dir}\objects\obj_swipe\Create_0.gml
+Converted description /// @description Swipe Control Variables
+
+Converting GML script: ${project_dir}\objects\obj_swipe\Step_0.gml
+Converted description /// @description Swipe Action Individualy
+
+Converting GML script: ${project_dir}\objects\obj_planeta\Create_0.gml
+Converted description /// @description Ponemos todo a 0 para que no de error mientras se transfieren las variables.
+
+Converting GML script: ${project_dir}\objects\obj_planeta\Step_0.gml
+Converted builtin - line 28: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 28: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 28: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 28: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 28: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 28: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description attacheds pocisionamiento
+
+Converting GML script: ${project_dir}\objects\obj_planeta\Collision_00a6b04d-5714-4e8e-9aa2-7ca06ad02245.gml
+Converted description /// @description Recarga Oxígeno y Combustible
+
+Converting GML script: ${project_dir}\objects\obj_planeta\Draw_0.gml
+Converted description /// @description Dibujar circulo alrededor de planeta
+
+Converting GML script: ${project_dir}\objects\obj_sol\Create_0.gml
+Converted description /// @description Propiedad Planeta
+
+Converting GML script: ${project_dir}\objects\obj_sol\Draw_0.gml
+Converted builtin - line 9: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 9: view_xview[0] -> __view_get( e__VW.XView, 0 )
+Converted builtin - line 9: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 9: view_yview[0] -> __view_get( e__VW.YView, 0 )
+Converted builtin - line 9: view_wview[0] -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 9: view_hview[0] -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Color de fondo
+
+Converting GML script: ${project_dir}\objects\obj_torreta\Create_0.gml
+Converted description /// @description variables
+
+Converting GML script: ${project_dir}\objects\obj_torreta\Step_0.gml
+Converted description /// @description Crear disparo
+
+Converting GML script: ${project_dir}\objects\obj_torreta\Draw_0.gml
+Converted description /// @description Dibujar cañón
+
+Converting GML script: ${project_dir}\objects\obj_draw_Fore5\Draw_0.gml
+Converted description /// @description Dibujar mar con alfa
+
+Converting GML script: ${project_dir}\objects\obj_draw_Back5\Create_0.gml
+Converted description /// @description variables iniciales y alarma
+
+Converting GML script: ${project_dir}\objects\obj_draw_Back5\Alarm_0.gml
+Converted description /// @description montes background y declaracion variables
+
+Converting GML script: ${project_dir}\objects\obj_draw_Back5\Draw_72.gml
+Converted description /// @description Dibujar atmosfera y mar si toca
+
+Converting GML script: ${project_dir}\objects\obj_draw_Back5\Draw_0.gml
+Converted description /// @description montes background
+
+Converting GML script: ${project_dir}\objects\obj_monte\Alarm_0.gml
+Converted description /// @description Crear fixture acorde a la montaña
+
+Converting GML script: ${project_dir}\objects\obj_duna\Alarm_0.gml
+Converted description /// @description Crear fixture acorde a la montaña
+
+Converting GML script: ${project_dir}\objects\obj_volcan\Alarm_0.gml
+Converted description /// @description Crear fixture acorde al volcan
+
+Converting GML script: ${project_dir}\objects\obj_mineral\Create_0.gml
+Converted description /// @description variable iniciales
+
+Converting GML script: ${project_dir}\objects\obj_mineral\Step_1.gml
+Converted description /// @description set mining = false
+
+Converting GML script: ${project_dir}\objects\obj_mineral\Step_0.gml
+Converted description /// @description Destruir si vida <=0
+
+Converting GML script: ${project_dir}\objects\obj_npc_spawner\Create_0.gml
+Converted description /// @description variables inicio
+
+Converting GML script: ${project_dir}\objects\obj_npc_spawner\Alarm_2.gml
+Converted description /// @description reactivar respwan
+
+Converting GML script: ${project_dir}\objects\obj_npc_spawner\Alarm_1.gml
+Converted description /// @description actualizar diplomacia
+
+Converting GML script: ${project_dir}\objects\obj_npc_spawner\Step_0.gml
+Converted description /// @description Escudo planetario enemigo
+
+Converting GML script: ${project_dir}\objects\obj_npc_spawner\Draw_0.gml
+Converted description /// @description Circulo de campo protector enemigo
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Create_0.gml
+Converted description /// @description Variables inicio y estados
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Destroy_0.gml
+Converted description /// @description agitar pantalla y sonido
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Alarm_2.gml
+Converted description /// @description Desactivar invencibilidad despegando
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Alarm_1.gml
+Converted description /// @description Planeta padre
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Alarm_0.gml
+Converted description /// @description cooldown
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Step_0.gml
+Converted description /// @description estado
+
+Converting GML script: ${project_dir}\objects\obj_npc_enemigo\Collision_be056964-3d10-4606-b5b2-2ae4723f280f.gml
+Converted description /// @description Reacción
+
+Converting GML script: ${project_dir}\objects\obj_menu\Create_0.gml
+Converted description /// @description variables iniciales
+
+Converting GML script: ${project_dir}\objects\obj_menu\Step_0.gml
+Converted builtin - line 25: view_xview = x -> __view_set( e__VW.XView, 0, x )
+Converted builtin - line 26: view_yview = y -> __view_set( e__VW.YView, 0, y )
+Converted description /// @description parallax y alpha
+
+Converting GML script: ${project_dir}\objects\obj_menu\Keyboard_82.gml
+Converted description /// @description restart
+
+Converting GML script: ${project_dir}\objects\obj_menu\Other_4.gml
+Converted description /// @description Crear efecto fade in
+
+Converting GML script: ${project_dir}\objects\obj_menu\Draw_0.gml
+Converted description /// @description dibujar texto
+
+Converting GML script: ${project_dir}\objects\obj_menu\KeyPress_66.gml
+Converted description /// @description Ir a Configuración
+
+Converting GML script: ${project_dir}\objects\obj_menu\KeyPress_65.gml
+Converted description /// @description Ir a Créditos
+
+Converting GML script: ${project_dir}\objects\obj_menu\KeyPress_13.gml
+Converted builtin - line 3: view_yview -> __view_get( e__VW.YView, 0 )
+Converted description /// @description Click - Enter
+
+Converting GML script: ${project_dir}\objects\obj_menu_intro\Alarm_0.gml
+Converted description /// @description detener audio
+
+Converting GML script: ${project_dir}\objects\obj_menu_intro\Step_0.gml
+Converted description /// @description fondo
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\Create_0.gml
+Converted description /// @description alarma 0
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\Alarm_0.gml
+Converted description /// @description activado = 1
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\Step_2.gml
+Converted description /// @description Comprobar si pulsando = true;
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\Step_0.gml
+Converted builtin - line 2: background_x[0]+=0.2 -> __background_set( e__BG.X, 0, __background_get( e__BG.X, 0 ) + (0.2) )
+Converted builtin - line 3: background_y[0]+=0.2 -> __background_set( e__BG.Y, 0, __background_get( e__BG.Y, 0 ) + (0.2) )
+Converted description /// @description mover fondo lentamente
+Converted string - line 47: 'Z' -> "Z"
+Converted string - line 51: 'M' -> "M"
+Converted string - line 61: 'Z' -> "Z"
+Converted string - line 66: 'H' -> "H"
+Converted string - line 69: 'J' -> "J"
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\Draw_0.gml
+Converted description /// @description cuadricula
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\KeyPress_81.gml
+Converted description /// @description Volver al inicio
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\KeyPress_79.gml
+Converted description /// @description sonido click
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\KeyPress_77.gml
+Converted description /// @description Pausar room e ir a pausa
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\KeyPress_76.gml
+Converted description /// @description cambiar volumen
+
+Converting GML script: ${project_dir}\objects\obj_menu_pausa\KeyPress_74.gml
+Converted description /// @description modo hardcore
+
+Converting GML script: ${project_dir}\objects\obj_datos\Create_0.gml
+Converted description /// @description Declarar variables iniciales
+
+Converting GML script: ${project_dir}\objects\obj_GUI\Create_0.gml
+Converted description /// @description Usar solo en Android 
+
+Converting GML script: ${project_dir}\objects\obj_GUI\Draw_64.gml
+Converted description /// @description Dibujamos los controles
+
+Converting GML script: ${project_dir}\objects\obj_gui_vk\Create_0.gml
+Converted description /// @description Crear lista de claves para este objeto en el creation code ->vk_keys()
+
+Converting GML script: ${project_dir}\objects\obj_gui_vk\Step_0.gml
+Converted description /// @description  Crear las claves si aun no están
+
+Converting GML script: ${project_dir}\objects\obj_sprite_joystick\Create_0.gml
+Converted description /// @description image speed = 0
+
+Converting GML script: ${project_dir}\objects\obj_bott_control\Create_0.gml
+Converted description /// @description image speed = 0
+
+Converting GML script: ${project_dir}\objects\obj_joystick\Step_0.gml
+Converted builtin - line 12: view_wport[0] -> __view_get( e__VW.WPort, 0 )
+Converted builtin - line 13: view_hport[0] -> __view_get( e__VW.HPort, 0 )
+
+Converting GML script: ${project_dir}\objects\obj_inventario\Create_0.gml
+Converted description /// @description crear variables
+
+Converting GML script: ${project_dir}\objects\obj_inventario\Draw_64.gml
+Converted description /// @description Dibujar inventario
+
+Converting GML script: ${project_dir}\rooms\rm_menu\RoomCreationCode.gml
+Converted builtin - line 2: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 2: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Configuración de la GUI
+
+Converting GML script: instance inst_750CABE8 creation code
+Converted string - line 1: 'B' -> "B"
+
+Converting GML script: instance inst_8C9EC7DC creation code
+Converted string - line 1: 'A' -> "A"
+
+Converting GML script: instance inst_73F4457A creation code
+Converted string - line 1: 'D' -> "D"
+
+Converting GML script: instance inst_521619C9 creation code
+Converted string - line 1: 'A' -> "A"
+
+Converting GML script: instance inst_19770DF9 creation code
+Converted string - line 1: 'W' -> "W"
+
+Converting GML script: instance inst_7029099C creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_7557FDDA creation code
+Converted string - line 1: 'E' -> "E"
+
+Converting GML script: instance inst_CECE3B37 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_7029099C creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_7557FDDA creation code
+Converted string - line 1: 'E' -> "E"
+
+Converting GML script: instance inst_CECE3B37 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_19770DF9 creation code
+Converted string - line 1: 'W' -> "W"
+
+Converting GML script: instance inst_7029099C creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_7557FDDA creation code
+Converted string - line 1: 'E' -> "E"
+
+Converting GML script: instance inst_CECE3B37 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_73F4457A creation code
+Converted string - line 1: 'D' -> "D"
+
+Converting GML script: instance inst_521619C9 creation code
+Converted string - line 1: 'A' -> "A"
+
+Converting GML script: instance inst_19770DF9 creation code
+Converted string - line 1: 'W' -> "W"
+
+Converting GML script: instance inst_7029099C creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_7557FDDA creation code
+Converted string - line 1: 'E' -> "E"
+
+Converting GML script: instance inst_CECE3B37 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_73F4457A creation code
+Converted string - line 1: 'D' -> "D"
+
+Converting GML script: instance inst_521619C9 creation code
+Converted string - line 1: 'A' -> "A"
+
+Converting GML script: instance inst_19770DF9 creation code
+Converted string - line 1: 'W' -> "W"
+
+Converting GML script: instance inst_7029099C creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_7557FDDA creation code
+Converted string - line 1: 'E' -> "E"
+
+Converting GML script: instance inst_CECE3B37 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_367BD295 creation code
+Converted string - line 1: 'M' -> "M"
+
+Converting GML script: instance inst_C601F10E creation code
+Converted string - line 1: 'L' -> "L"
+
+Converting GML script: instance inst_26DB9177 creation code
+Converted string - line 1: 'J' -> "J"
+
+Converting GML script: instance inst_23E5E9D7 creation code
+Converted string - line 1: 'Q' -> "Q"
+
+Converting GML script: instance inst_52AB1677 creation code
+Converted string - line 1: 'J' -> "J"
+
+Converting GML script: instance inst_CA2E2821 creation code
+Converted string - line 1: 'H' -> "H"
+
+Converting GML script: instance inst_EE76EB0B creation code
+Converted string - line 1: 'O' -> "O"
+
+Converting GML script: instance inst_3AFCF6A8 creation code
+Converted string - line 1: 'I' -> "I"
+
+Converting GML script: ${project_dir}\rooms\rm_intro\RoomCreationCode.gml
+Converted builtin - line 2: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 2: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Configuración de la GUI
+
+Converting GML script: ${project_dir}\rooms\rm_tutorial\RoomCreationCode.gml
+Converted builtin - line 2: view_wview -> __view_get( e__VW.WView, 0 )
+Converted builtin - line 2: view_hview -> __view_get( e__VW.HView, 0 )
+Converted description /// @description Configuración de la GUI
+
+Resource name collision 'Draw_Trail' already exists, renamed to 'Draw_Trail_extensions'
+Missing audiogroup for sound: 'snd_click' - setting to default audio group
+Missing audiogroup for sound: 'snd_typing' - setting to default audio group
+Missing audiogroup for sound: 'snd_click_inicio' - setting to default audio group
+Missing audiogroup for sound: 'snd_explosion' - setting to default audio group
+Missing audiogroup for sound: 'sn_disparo' - setting to default audio group
+Missing audiogroup for sound: 'snd_gameover' - setting to default audio group
+Missing audiogroup for sound: 'snd_propulsion' - setting to default audio group
+Missing audiogroup for sound: 'snd_hit' - setting to default audio group
+Missing audiogroup for sound: 'snd_colonizacion' - setting to default audio group
+Missing audiogroup for sound: 'snd_sun' - setting to default audio group
+Missing audiogroup for sound: 'aiad' - setting to default audio group
+Missing audiogroup for sound: 'sn_musica' - setting to default audio group
+Missing audiogroup for sound: 'snd_touchdown' - setting to default audio group
+Missing audiogroup for sound: 'snd_repostando' - setting to default audio group
+Missing audiogroup for sound: 'snd_explosion_fuerte' - setting to default audio group
+Game speed set to 30
+Added compatibility script 'action/action_kill_object.gml'
+Added compatibility script 'action/action_next_room.gml'
+Added compatibility script 'background/__background_get.gml'
+Added compatibility script 'background/__background_get_element.gml'
+Added compatibility script 'background/__background_get_internal.gml'
+Added compatibility script 'background/__background_set.gml'
+Added compatibility script 'background/__background_set_element.gml'
+Added compatibility script 'background/__background_set_internal.gml'
+Added compatibility script 'draw/draw_set_blend_mode.gml'
+Added compatibility script 'instance/instance_create.gml'
+Added compatibility script 'object/object_get_depth.gml'
+Added compatibility script 'texture/texture_set_repeat.gml'
+Added compatibility script 'view/__view_get.gml'
+Added compatibility script 'view/__view_set.gml'
+Added compatibility script 'view/__view_set_internal.gml'
+Added compatibility script 'action/__init_action.gml'
+Added compatibility script 'background/__init_background.gml'
+Added compatibility script 'view/__init_view.gml'
+Added compatibility script '__init_global.gml'
+Added compatibility script '__global_object_depths.gml'

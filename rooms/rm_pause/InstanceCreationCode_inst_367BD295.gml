@@ -1,0 +1,1 @@
+boton = botones.resume;

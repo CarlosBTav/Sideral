@@ -1,0 +1,94 @@
+/// @description Randomize y alarma 0 para destruirse
+alarm[0] = 2; //Eliminar objeto porque ya no es necesario
+var yy,xx;
+randomize();
+
+enum planetas{
+	lava,
+	acuatico,
+	seco,
+	desierto,
+	enemigo,
+	normal,
+	length //Se consulta esta variable para saber la longitud del enum
+}
+
+///generación planetas/mapa
+
+if (room == rm_menu){
+	for (yy = room_height;yy > room_height/1.5;yy -= random_range(400,500)){
+	        xx = random_range (0,room_width)
+			planeta = instance_create (xx,yy,obj_planeta);
+	        with (planeta){
+	            image_xscale = random_range(0.4,0.4);
+	            image_yscale = image_xscale;
+	            offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+	            radioDist = 660 * image_xscale; // Para crear la fixture 
+				//Comprobar que no colisiona con otros planetas
+				if (collision_circle(xx,yy,offsetDist*3,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true)){
+					instance_destroy();
+					break;
+				}
+				//Inicializar planeta
+	            scr_planeta_fixture();
+	            scr_propiedades_planeta();
+	            scr_attached_planeta();
+	        }
+	}
+}
+
+else {
+	//Planetas aleatorios
+	for (yy = 7000;yy < 85000;yy += random_range(500,2000)){
+	        xx = random_range (8000,room_width-8000)
+	        planeta = instance_create (xx,yy,obj_planeta);
+	        with (planeta){
+	            image_xscale = random_range(0.8,1.2);
+	            image_yscale = image_xscale;
+	            offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+	            radioDist = 660 * image_xscale; // Para crear la fixture
+				//Comprobar que no colisiona con otros planetas
+				if (collision_circle(xx,yy,offsetDist*2,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true)){
+					instance_destroy();
+					break;
+				}
+				//Inicializar planeta
+	            scr_planeta_fixture();
+	            scr_propiedades_planeta();
+	            scr_attached_planeta();
+	        }
+	}
+
+	//planeta Inicial
+	planeta = instance_create (27870,88000+(660*2.3),obj_planeta);
+	with (planeta){
+	    image_xscale = 1.6;
+	    image_yscale = image_xscale;
+	    offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+	    radioDist = 660 * image_xscale; // Para crear la fixture            
+	    scr_planeta_fixture();
+	    scr_propiedades_planeta(planetas.normal);
+	    scr_attached_planeta();
+	}
+
+	//planeta Final
+	planeta = instance_create (27870,1200,obj_planeta);
+	with (planeta){
+	    image_xscale = 1.75; 
+	    image_yscale = image_xscale;
+	    offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+	    radioDist = 660 * image_xscale; // Para crear la fixture            
+	    scr_planeta_fixture();
+	    scr_propiedades_planeta(planetas.normal);
+	    scr_attached_planeta();
+	    alpha = 1;
+	}
+
+
+	///generación nebulosas
+
+	for (yy = 0;yy < room_height;yy += random_range(1000,2000)){
+	        xx = random_range (8000,room_width-8000)
+	        nebulosa = instance_create (xx,yy,obj_nebulosa);
+	}
+}
