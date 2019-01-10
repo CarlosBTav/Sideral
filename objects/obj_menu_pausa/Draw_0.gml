@@ -46,66 +46,74 @@ if (room = rm_pause){
 ///Dibujar textos y simbolos
 
 if (room = rm_pause){
-//Dibujar fondo a partir de la captura
-    //draw_sprite (global.pauseScreenshot,-1,0,0);
+	//Dibujar fondo a partir de la captura
+	    //draw_sprite (global.pauseScreenshot,-1,0,0);
 
-    //Oscurecer fondo
-//    draw_set_color (c_black);
-//    draw_set_alpha (0.2);
-//    draw_rectangle(0,0,view_wview,view_hview,0);
+	    //Oscurecer fondo
+	//    draw_set_color (c_black);
+	//    draw_set_alpha (0.2);
+	//    draw_rectangle(0,0,view_wview,view_hview,0);
 
-draw_set_halign(fa_left); 
-draw_set_font(fnt_pixel);
+	draw_set_halign(fa_left); 
+	draw_set_font(fnt_pixel);
 
-//Textos
-draw_set_alpha (1);
-draw_set_color (c_ltgray);
-draw_text_transformed(room_width/23,room_height/8,string_hash_to_newline("Level: " + string(global.level)),1,1,0);
-draw_set_alpha (1);
-draw_set_color (c_white);
-draw_text_transformed(room_width/23,room_height/22,string_hash_to_newline("Universe"),1.4,1.4,0);
-draw_text_transformed(room_width/11.8,room_height/1.53,string_hash_to_newline("Home"),1,1,0);
-draw_text_transformed(room_width/11.8,room_height/1.31,string_hash_to_newline("Settings"),1,1,0);
-//draw_text_transformed(room_width/11.8,room_height/1.31,"Restart",1,1,0);
-draw_text_transformed(room_width/11.8,room_height/1.15,string_hash_to_newline("Continue"),1,1,0);
+	//Textos
+	draw_set_alpha (1);
+	draw_set_color (c_ltgray);
+	draw_text_transformed(room_width/23,room_height/8,string_hash_to_newline("Level: " + string(global.level)),1,1,0);
+	draw_set_alpha (1);
+	draw_set_color (c_white);
+	draw_text_transformed(room_width/23,room_height/22,string_hash_to_newline("Universe"),1.4,1.4,0);
+	draw_text_transformed(room_width/11.8,room_height/1.53,string_hash_to_newline("Home"),1,1,0);
+	draw_text_transformed(room_width/11.8,room_height/1.31,string_hash_to_newline("Settings"),1,1,0);
+	//draw_text_transformed(room_width/11.8,room_height/1.31,"Restart",1,1,0);
+	draw_text_transformed(room_width/11.8,room_height/1.15,string_hash_to_newline("Continue"),1,1,0);
 
-//textos de mapa y objetivo
-draw_set_halign(fa_center); 
-draw_text_transformed_colour(room_width/map_x,room_height/22,string_hash_to_newline("Map"),1.4,1.45,0,c_map,c_map,c_map,c_map,a_map);
-draw_text_transformed_colour(room_width/objectives_x,room_height/22,string_hash_to_newline("Objectives"),1.4,1.45,0,c_objectives,c_objectives,c_objectives,c_objectives,a_objectives);
+	//textos de mapa y objetivo
+	draw_set_halign(fa_center); 
+	draw_text_transformed_colour(room_width/map_x,room_height/22,string_hash_to_newline("Map"),1.4,1.45,0,c_map,c_map,c_map,c_map,a_map);
+	draw_text_transformed_colour(room_width/objectives_x,room_height/22,string_hash_to_newline("Objectives"),1.4,1.45,0,c_objectives,c_objectives,c_objectives,c_objectives,a_objectives);
 
 
-//Simbolos
-draw_set_alpha (1);
-draw_set_color (c_white);
-draw_triangle(room_width/15.61,room_height/1.1,room_width/25,room_height/1.13,room_width/25,room_height/1.07,false);
-draw_set_halign(fa_center); 
-draw_sprite_ext(spr_home,0,room_width/19,room_height/1.46,0.4,0.4,0,c_white,1);
-draw_sprite_ext(spr_settings,0,room_width/19,room_height/1.255,0.4,0.4,0,c_white,1);
-//draw_sprite_ext(spr_replay,0,room_width/19,room_height/1.255,0.24,0.24,0,c_white,1);
+	//Simbolos
+	draw_set_alpha (1);
+	draw_set_color (c_white);
+	draw_triangle(room_width/15.61,room_height/1.1,room_width/25,room_height/1.13,room_width/25,room_height/1.07,false);
+	draw_set_halign(fa_center); 
+	draw_sprite_ext(spr_home,0,room_width/19,room_height/1.46,0.4,0.4,0,c_white,1);
+	draw_sprite_ext(spr_settings,0,room_width/19,room_height/1.255,0.4,0.4,0,c_white,1);
+	//draw_sprite_ext(spr_replay,0,room_width/19,room_height/1.255,0.24,0.24,0,c_white,1);
 }
 
 ///Dibujar textos objetivos
 
 if (room = rm_pause){
-
-draw_set_halign(fa_center); 
-draw_set_font(fnt_barras);
-draw_set_alpha (1);
-draw_set_colour(c_white);
-draw_text_transformed(x_pause + room_width*0.66,room_height/2,string_hash_to_newline("Aterriza en el planeta superior"),1,1,0);
-draw_text_transformed(x_pause + room_width*0.66,room_height/1.72,string_hash_to_newline("Entra al portal"),1,1,0);
+	draw_set_halign(fa_center); 
+	draw_set_font(fnt_barras);
+	draw_set_alpha (1);
+	draw_set_colour(c_white);
+	
+	//Establecer la lista de objetivos
+	var rm;
+	switch (global.roomAnterior){
+		case rm_nivel_1: rm = obj_glados.rm1;break;
+		case rm_nivel_2: rm = obj_glados.rm2;break;
+		case rm_procedural: rm = obj_glados.rmp;break;
+	}
+	
+	draw_text_transformed(x_pause + room_width*0.66,room_height/2,ds_list_find_value(rm,0),1,1,0);
+	draw_text_transformed(x_pause + room_width*0.66,room_height/1.72,ds_list_find_value(rm,1),1,1,0);
 }
 
 ///recuadro
 if (room = rm_pause){
-col = make_color_rgb (150,150,150);
-col1= make_color_rgb (200,200,250);
-draw_set_alpha(0.25);
-//if (keyboard_check (vk_up)){
-    draw_rectangle_colour(0,0,416,720,col,col,col,col,false)
-    draw_rectangle_colour(416,0,420,720,col1,col1,col1,col1,false)   
-draw_set_alpha(1);
+	col = make_color_rgb (150,150,150);
+	col1= make_color_rgb (200,200,250);
+	draw_set_alpha(0.25);
+	//if (keyboard_check (vk_up)){
+	    draw_rectangle_colour(0,0,416,720,col,col,col,col,false)
+	    draw_rectangle_colour(416,0,420,720,col1,col1,col1,col1,false)   
+	draw_set_alpha(1);
 }
 
 ///textos debug     

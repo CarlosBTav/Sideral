@@ -16,7 +16,7 @@ zoom = 1;
 target_zoom = 1;
 zoom_spd = 0.013;
 zoom_smoothness = 1;
-cam_suavidad = 3;
+cam_suavidad = 1;
 
 if (instance_exists(foco)){
 	x = foco.x;
@@ -26,9 +26,6 @@ else{
 	x = room_width/2;
 	y = room_height/2;
 }
-
-xTo = x;
-yTo = y;
   
 v_angle = 0;
 cam_angle_suavidad = 5;

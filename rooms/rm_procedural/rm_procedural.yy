@@ -1,6 +1,6 @@
 
 {
-    "name": "room_procedural",
+    "name": "rm_procedural",
     "id": "e9520b47-62c7-45d5-a60f-882980cfdd9e",
     "creationCodeFile": "RoomCreationCode.gml",
     "inheritCode": false,
@@ -8,31 +8,22 @@
     "inheritLayers": false,
     "instanceCreationOrderIDs": [
         "36d797e9-d6de-4f69-a685-1c1ecef3874f",
-        "2e3d72f7-e2ed-468d-970b-372db9902d1e",
-        "75b15ade-8ab2-4a53-acd0-84439c260b7a",
-        "67df981d-4c9b-4179-8d07-cc6b6ebc71d0",
-        "73615700-f7a2-4cb9-8236-d1ab3b298363",
-        "d7103389-2c09-4957-8b85-73198612dd56",
         "f80189ee-1090-4eb4-947b-d0ea9f25daf0",
-        "24ffe124-a03a-4620-8e9d-8e83b6f9027d",
-        "fa6c692d-e198-4079-a38e-82c7c2d75a56",
         "533796bd-c1c8-4841-8384-26bc24c43fc1",
         "c25c8af9-9668-4c4d-bb8b-20399dfa2052",
         "bc44a163-9964-4d5f-9340-674002425949",
         "0691ab4b-1aca-4d5f-8a93-7161f6de5e64",
         "993247d9-26e9-4061-99ed-fbbb45f61d62",
         "b8d396b6-8ace-4e18-91c7-6b8332a40993",
-        "a0f2360b-a919-4d88-8ee1-f825bb23f74f",
         "24851db2-baf7-4f12-bbe2-f22e6269e0dc",
         "61adddc0-8b08-49fa-ba4c-1b630277b6e7",
         "e789dd2d-15ab-4aa4-ba21-59d394da8d81",
         "d145747e-dd3c-4b01-9455-d3883c29b6e2",
         "52c7e513-d6c9-45c3-8ad0-71ca9762f22a",
-        "13962408-f8c1-46ad-8949-e990a5c396b8",
         "4fbed24c-fdb7-41b9-a9f8-9cd2f971b648",
         "725ef4a2-635d-4d53-902c-89d141f6080d",
-        "3bf5e976-e292-4d91-b606-10f4789ed681",
-        "773d8caa-b238-41dc-b786-82dbe0fef49a"
+        "773d8caa-b238-41dc-b786-82dbe0fef49a",
+        "13962408-f8c1-46ad-8949-e990a5c396b8"
     ],
     "IsDnD": false,
     "layers": [
@@ -52,7 +43,7 @@
             "instances": [
 {"name": "inst_789CFC53_1","id": "24851db2-baf7-4f12-bbe2-f22e6269e0dc","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_789CFC53_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_789CFC53_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 2.5,"scaleY": 3.4,"mvc": "1.0","x": 893,"y": 506},
 {"name": "inst_73F4457A_1","id": "61adddc0-8b08-49fa-ba4c-1b630277b6e7","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_73F4457A_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_73F4457A_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.8,"scaleY": 4,"mvc": "1.0","x": 225,"y": 464},
-{"name": "inst_521619C9_1","id": "e789dd2d-15ab-4aa4-ba21-59d394da8d81","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_521619C9_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_521619C9_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.8,"scaleY": 4,"mvc": "1.0","x": -38,"y": 465},
+{"name": "inst_521619C9_1","id": "e789dd2d-15ab-4aa4-ba21-59d394da8d81","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_521619C9_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_521619C9_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.3,"scaleY": 4,"mvc": "1.0","x": -6,"y": 465},
 {"name": "inst_19770DF9_1","id": "d145747e-dd3c-4b01-9455-d3883c29b6e2","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_19770DF9_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_19770DF9_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.3,"scaleY": 4,"mvc": "1.0","x": 1068,"y": 485},
 {"name": "inst_7557FDDA_1","id": "52c7e513-d6c9-45c3-8ad0-71ca9762f22a","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_7557FDDA_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_7557FDDA_1","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 2.2,"scaleY": 2.5,"mvc": "1.0","x": 570,"y": 543},
 {"name": "inst_7029099C_1","id": "13962408-f8c1-46ad-8949-e990a5c396b8","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_7029099C_1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_7029099C_1","objId": "9de532e9-1d1b-4735-8caa-20e3e3618499","properties": null,"rotation": 0,"scaleX": 1.171875,"scaleY": 1.001875,"mvc": "1.0","x": 1165,"y": 6},
@@ -82,19 +73,10 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_375C1D93","id": "2e3d72f7-e2ed-468d-970b-372db9902d1e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_375C1D93","objId": "1b4301d0-7641-4767-af1e-59609eb1627f","properties": null,"rotation": 0,"scaleX": 0.7,"scaleY": 0.7,"mvc": "1.0","x": 111,"y": 629},
-{"name": "inst_4B4EA5C4","id": "75b15ade-8ab2-4a53-acd0-84439c260b7a","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_4B4EA5C4","objId": "0eb80d57-abde-40ae-ad33-6cd159bde0b1","properties": null,"rotation": 0,"scaleX": 1.9,"scaleY": 1.9,"mvc": "1.0","x": 1159,"y": 604},
-{"name": "inst_91B12FD7","id": "67df981d-4c9b-4179-8d07-cc6b6ebc71d0","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_91B12FD7","objId": "1641baf6-082c-4803-9fae-ca2dab4ea0cf","properties": null,"rotation": 0,"scaleX": 1.4,"scaleY": 1.4,"mvc": "1.0","x": 937,"y": 575},
-{"name": "inst_6359B825","id": "73615700-f7a2-4cb9-8236-d1ab3b298363","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6359B825","objId": "50a86f36-0fb1-475f-b451-50a89d740154","properties": null,"rotation": 0,"scaleX": 1.7,"scaleY": 1,"mvc": "1.0","x": 222,"y": 706},
-{"name": "inst_F49A4594","id": "d7103389-2c09-4957-8b85-73198612dd56","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_F49A4594","objId": "1b4301d0-7641-4767-af1e-59609eb1627f","properties": null,"rotation": 0,"scaleX": -0.7,"scaleY": 0.7,"mvc": "1.0","x": 330,"y": 630},
 {"name": "inst_9DF60D83","id": "f80189ee-1090-4eb4-947b-d0ea9f25daf0","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_9DF60D83","objId": "cc4a9712-6939-419f-a6e1-eb10a93066ae","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 73,"y": 14},
-{"name": "inst_BB6B40C7","id": "24ffe124-a03a-4620-8e9d-8e83b6f9027d","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_BB6B40C7.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_BB6B40C7","objId": "400b4f66-63bb-4f92-af5f-23f7d757ff53","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.2,"mvc": "1.0","x": 1203,"y": 39},
-{"name": "inst_C70A3EEA","id": "fa6c692d-e198-4079-a38e-82c7c2d75a56","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_C70A3EEA","objId": "fdcaec88-bb5f-4d8b-b820-1e9a37e14623","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 644,"y": 624},
 {"name": "inst_F1A430DC","id": "533796bd-c1c8-4841-8384-26bc24c43fc1","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_F1A430DC","objId": "3f7a7500-bc16-4028-b7f2-4e4605c0e361","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 8394,"y": 10501},
 {"name": "inst_33B0C366","id": "c25c8af9-9668-4c4d-bb8b-20399dfa2052","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_33B0C366","objId": "d2e3c0ea-1e68-48ff-8513-b10b3db31dd9","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 197,"y": 15},
-{"name": "inst_0C3085C2","id": "0691ab4b-1aca-4d5f-8a93-7161f6de5e64","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_0C3085C2","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 43,"y": 18},
-{"name": "inst_6C8688A8","id": "a0f2360b-a919-4d88-8ee1-f825bb23f74f","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6C8688A8","objId": "6c7349ac-5bb4-4e7a-81eb-3789e51d4947","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 147,"y": 16},
-{"name": "inst_5C66E559","id": "3bf5e976-e292-4d91-b606-10f4789ed681","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_5C66E559","objId": "fe7e13fe-a6ac-428c-8f13-e4dc390908af","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 32,"y": 64}
+{"name": "inst_0C3085C2","id": "0691ab4b-1aca-4d5f-8a93-7161f6de5e64","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_0C3085C2","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 43,"y": 18}
             ],
             "layers": [
 

@@ -1,8 +1,8 @@
 {
-    "id": "b7711cd9-fbf0-4e04-a2eb-267d47487d54",
+    "id": "1641baf6-082c-4803-9fae-ca2dab4ea0cf",
     "modelName": "GMObject",
     "mvc": "1.0",
-    "name": "obj_gui_der",
+    "name": "obj_gui_boton_b",
     "eventList": [
         
     ],
@@ -26,6 +26,6 @@
     "physicsStartAwake": true,
     "properties": null,
     "solid": false,
-    "spriteId": "00000000-0000-0000-0000-000000000000",
+    "spriteId": "4fd11cd6-4180-4fc9-91f6-467313ac1ce5",
     "visible": true
 }

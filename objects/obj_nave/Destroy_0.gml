@@ -1,8 +1,9 @@
 /// @description Explosion y GameOver
 global.dead = true;
+screenshake(50,1);
+
 instance_create(x,y,obj_explosion);
 instance_create(x,y,obj_GameOver);
-screenshake(50,1);
 
 ///Desactivar particulas
 part_emitter_destroy(part_sys_chispas,part_emit_chispas)

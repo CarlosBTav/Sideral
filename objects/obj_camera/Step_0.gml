@@ -1,18 +1,15 @@
 /// @description Update Camera
 
 //vista
-if (room != rm_menu and room != rm_pause){  
-    //Update destination
-    if (instance_exists(foco)){
-        xTo = foco.x;
-        yTo = foco.y;
-    }
-    
-    //Update object camera position(Not camera view!)
-    if (cam_suavidad > 1) cam_suavidad -= 0.2; //Trancision de cámara: mientras dura la suavidad sea mayor pero baje rapidamente hasta volver a la normalidad
-    if(cam_suavidad != 0){
-        x += (xTo - x)/cam_suavidad;
-        y += (yTo - y)/cam_suavidad;
+if (room != rm_menu and room != rm_pause){     
+   //Update suavidad
+    if (foco == obj_nave) cam_suavidad = max(1,cam_suavidad-0.2); //Trancision de cámara: mientras dura la suavidad sea mayor pero baje rapidamente hasta volver a la normalidad
+	else cam_suavidad = 10;
+	
+	 //Update object camera position(Not camera view!)
+	if(cam_suavidad != 0 and instance_exists(foco)){ //Comprobación preventiva pues div por 0 daria error.
+		x += (foco.x - x)/cam_suavidad;
+	    y += (foco.y - y)/cam_suavidad;
     }
 	
 	if (foco = obj_player) {
@@ -69,12 +66,6 @@ if (room != rm_menu and room != rm_pause){
     
     global.hv = view_h/view_zoom; //?? Creo que era para la GUI y su tamaño
 	*/
-	
-	//Update position
-	if(instance_exists(foco)){
-		x = foco.x;
-		y = foco.y;
-	}
 	
 	//Clamp camera inside room
 	x = clamp(x,view_w_half,room_width-view_w_half);

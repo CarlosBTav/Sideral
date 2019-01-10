@@ -1,5 +1,5 @@
 /// @description scr_indicador_planeta
-if (instance_exists(obj_nave) and global.controlling = obj_nave){
+if (instance_exists(obj_nave) and global.controlling = obj_nave and instance_exists(obj_camera)){
     var disPlaneta = point_distance(x,y,obj_nave.x,obj_nave.y);
     var alcancev = 8000;
 

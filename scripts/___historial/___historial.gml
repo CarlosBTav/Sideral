@@ -1,6 +1,6 @@
 /// @description Historial
 /* 
-//2018
+//**2018**
 ·1/10: 
     -Ahora los minerales se generan como objetos no físicos en vez de dibujarse desde un solo objeto.
 ·2/10: 
@@ -54,14 +54,14 @@
 	-[Improve]Empezado a implementar un nuevo sistema de botones NO basado en teclas virtuales que me permite mayor flexibilidad.
 	-[Improve]Cambiado totalmente el sistema en el que se llama a los modos de control y estados usando enumeradores(Fuente del tutorial: https://www.youtube.com/watch?v=DYkJ91eg67Y )
 
-*2019*
+//*2019*
 ·3/1:
 	-[Fix]Referencia a hp en el daño de la bala enemiga en el objeto nave. La variable hp debia ser global.
 	-[Fix]Ahora en el begin step se establece que impulsando y landed son falsos y luego se cambiaran en su respectivos lugares.Así evitamos falsos positivos y somos más precisos.
 	-[Change]El nuevo sistema de botones se ha mudado al objeto glados y ahora usa unos objetos diferentes a los que se usan para el sistema antiguo de virtual keys que sigue funcionando igual.
 	-[Fix]El rectangulo de tinte rojo que hacia el sol no giraba al girar la cámara.He pasado a dibujarlo en la GUI, así no hay que preocuparse por el movimiento de la cámara.
 ·4/1:
-	-[Change]Eliminado los objetos de screenshae.Ahora funcionan mediante script que es mejor.
+	-[Change]Eliminado los objetos de screenshake.Ahora funcionan mediante script que es mejor.
 	-[Change]Ahora la cámara se controla a través del objeto cámara en vez de desde Glados.
 	-[Add]Añadidos nuevos sonidos especiales
 	-[Fix]Arreglado atmosferas que no se veian.Por lo visto el begin draw no se dibuja, probablemente porque el background lo cubre.
@@ -78,6 +78,9 @@
 	-[new]Reorganizados scripts para generación de planetas
 ·8/1:
 	-[new]Añadido portal de trancision entre niveles.
-	-[change]menu pausa ahora es creado por glados en el evento create.
+	-[change]Menu pausa ahora es creado por glados en el evento create.
 	-[new]Efectos de feedback al botón de pulsar para empezar.
+·9/1:
+	-[change]Solo creamos a glados al principio del juego y es persistente(Antes habia uno por habitación y eso generaba conflicto)
+	-[change]Ahora los botones los genera proporcionalmente a la GUI glados.
 */

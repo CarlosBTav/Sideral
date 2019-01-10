@@ -1,6 +1,6 @@
 /// @description parallax y mov
 
-scr_fondo_movimiento();
+//scr_fondo_movimiento();
 if (cam_spd < cam_spd_target)cam_spd+=0.4;
 
 ///camara (Solo actualizamos la altura)

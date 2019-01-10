@@ -33,6 +33,16 @@
             "enumb": 64,
             "eventtype": 8,
             "m_owner": "0307dfa0-3bf5-45ae-92ae-4a3303b3fe68"
+        },
+        {
+            "id": "a961d66f-5cd9-4d9b-891f-9601fdc0a719",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 32,
+            "eventtype": 9,
+            "m_owner": "0307dfa0-3bf5-45ae-92ae-4a3303b3fe68"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",

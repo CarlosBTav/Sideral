@@ -1,4 +1,5 @@
-scale = 1.5;
+var scale = 1.5;
+var impulso = 120000;
 image_xscale = scale;
 image_yscale = scale;
 
@@ -8,8 +9,8 @@ var view_y = camera_get_view_y(cam);
 var view_w = camera_get_view_width(cam);
 var view_h = camera_get_view_height(cam);
 
-dir = point_direction(x,y,view_x+view_w/2+(random(view_w/2)*choose(1,-1)),view_y+view_h/2-random(view_h/4));
-physics_apply_impulse(x,y,lengthdir_x(120000,dir),lengthdir_y(120000,dir));
+dir = point_direction(x,y,view_x+view_w/2+((random(view_w/10)*choose(1,-1))),view_y+view_h/2-random(view_h/4));
+physics_apply_impulse(x,y,lengthdir_x(impulso,dir),lengthdir_y(impulso,dir));
 
 ///particulas
 //crear sistema particulas

@@ -15,15 +15,16 @@ if (mode != trans_mode.off){
 				break;
 			case trans_mode.next:
 				mode = trans_mode.intro;
-				if(instance_exists(obj_menu_pausa))obj_menu_pausa.activado = false;
+				obj_glados.new_room = true;
 				room_goto_next();
 				break;
 			case trans_mode.goto:
 				mode = trans_mode.intro;
+				obj_glados.new_room = true;
 				room_goto(target);
 				break;
 			case trans_mode.restart:
-				game_restart();
+				room_restart();
 				break;
 		}
 	}

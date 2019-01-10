@@ -108,13 +108,15 @@ if (instance_exists(obj_planeta)){
         }
     }
     else  phy_linear_damping = 0; //elimina fricción atmósfera si está lejos del planeta
-
-    if (attached.colonizado = false and distance_to_object(attached) < 1 and !attached.planeta_liquido and !attached.planeta_lava){
-        obj_boton_colonizar.image_alpha = 1
-    }
-    else {
-        obj_boton_colonizar.image_alpha = 0
-    }
+	
+	if(instance_exists(obj_boton_colonizar)){
+	    if (attached.colonizado = false and distance_to_object(attached) < 1 and !attached.planeta_liquido and !attached.planeta_lava){
+	        obj_boton_colonizar.image_alpha = 1
+	    }
+	    else {
+	        obj_boton_colonizar.image_alpha = 0
+	    }
+	}
 
     //Comprobar si estamos SOBRE LÍQUIDO
     var distance = distance_to_point(attached.x,attached.y)
@@ -208,7 +210,7 @@ if (x < -outlimit or x > (room_width + outlimit) or y < -outlimit or y > (room_h
 
 ///Disparar
 cooldown = max(0,cooldown-1);
-if (global.controlling = obj_nave and keyboard_check(vk_space) and cooldown <=0){
+if (global.controlling = obj_nave and global.hasControl = true and keyboard_check(vk_space) and cooldown <=0){
     //Dirección balas
     var xdir= lengthdir_x(100000, -image_angle);
     var ydir = lengthdir_y(100000, -image_angle);

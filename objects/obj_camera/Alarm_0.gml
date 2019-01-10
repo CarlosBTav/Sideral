@@ -4,7 +4,7 @@ alarm[0] = 10;
 var d = 8000; //Distancia desde los bordes en la que se permite dibujar.
 
 //Desactivar zona fuera de vista
-instance_deactivate_region((x-view_w_half) - d, (y-view_h_half) - d,view_w + (d*2), view_h + (d*2), false, true);
+//instance_deactivate_region((x-view_w_half) - d, (y-view_h_half) - d,view_w + (d*2), view_h + (d*2), false, true);
 instance_activate_region((x-view_w_half) - d, (y-view_h_half) - d,view_w + (d*2), view_h + (d*2), true);
 
 //Activar area inicial donde están todos los objetos que no deben desactivarse

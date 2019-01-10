@@ -11,7 +11,10 @@ global.gameover = false;
 global.alpha_gui = 0.5;
 global.typ = false;
 global.modoHardcore = "Aventura";
+global.control_mode = 0;
+global.joystick_mode = 0;
 mute = "nada";
+new_room = true;
 
 #region background
 //Escala del fondo
@@ -48,3 +51,17 @@ enum botones {
 	pause,
 	inventario
 }
+
+#region objetivos por niveles
+	rm1 = ds_list_create();
+	ds_list_add(rm1,"Alcanza el planeta superior del mapa");
+	ds_list_add(rm1,"Atraviesa el portal");
+	
+	rm2 = ds_list_create();
+	ds_list_add(rm2,"Aterriza en tres planetas");
+	ds_list_add(rm2,"Atraviesa el portal");
+	
+	rmp = ds_list_create();
+	ds_list_add(rmp,"Explora un planeta de cada tipo");
+	ds_list_add(rmp,"Derrota un planeta enemigo");
+#endregion

@@ -290,7 +290,7 @@
             "Key": "1641baf6-082c-4803-9fae-ca2dab4ea0cf",
             "Value": {
                 "id": "0f24a504-0c2f-4de5-9bd7-36c6099b1e09",
-                "resourcePath": "objects\\obj_gui_botom_b\\obj_gui_botom_b.yy",
+                "resourcePath": "objects\\obj_gui_boton_b\\obj_gui_boton_b.yy",
                 "resourceType": "GMObject"
             }
         },
@@ -1687,14 +1687,6 @@
             }
         },
         {
-            "Key": "b7711cd9-fbf0-4e04-a2eb-267d47487d54",
-            "Value": {
-                "id": "c93a1400-5bde-4e54-a8e9-c0c288ad972e",
-                "resourcePath": "objects\\obj_gui_der\\obj_gui_der.yy",
-                "resourceType": "GMObject"
-            }
-        },
-        {
             "Key": "b7a79c06-7b59-42bb-8ada-72f6e094cba7",
             "Value": {
                 "id": "79d096c6-0b14-49c4-91ea-494bf515bc6a",
@@ -2226,7 +2218,7 @@
             "Key": "e9520b47-62c7-45d5-a60f-882980cfdd9e",
             "Value": {
                 "id": "41757d3a-148f-432e-aba2-122c69ab9c20",
-                "resourcePath": "rooms\\room_procedural\\room_procedural.yy",
+                "resourcePath": "rooms\\rm_procedural\\rm_procedural.yy",
                 "resourceType": "GMRoom"
             }
         },

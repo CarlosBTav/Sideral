@@ -16,7 +16,7 @@ enum planetas{
 ///generación planetas/mapa
 
 if (room == rm_menu){
-	for (yy = room_height;yy > room_height/1.5;yy -= random_range(400,500)){
+	for (yy = room_height;yy > 0;yy -= random_range(400,500)){
 	        xx = random_range (0,room_width)
 			planeta = instance_create (xx,yy,obj_planeta);
 	        with (planeta){
@@ -25,7 +25,7 @@ if (room == rm_menu){
 	            offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
 	            radioDist = 660 * image_xscale; // Para crear la fixture 
 				//Comprobar que no colisiona con otros planetas
-				if (collision_circle(xx,yy,offsetDist*3,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true)){
+				if (collision_circle(xx,yy,offsetDist*3,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true) or (yy<room_height/1.4 and yy > 0)){
 					instance_destroy();
 					break;
 				}

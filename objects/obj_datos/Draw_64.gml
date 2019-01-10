@@ -20,7 +20,7 @@ draw_set_alpha(global.alpha_gui);
     //draw barra combustible 
     draw_set_halign(fa_left);
     draw_sprite_ext(spr_barra,barra_comb,10,10,image_xscale,image_yscale,0,image_blend,global.alpha_gui);
-    draw_text_transformed(10,35,string_hash_to_newline("Combustible"),0.65,.65,0);
+    draw_text_transformed(10,35,string_hash_to_newline("Fuel"),0.65,.65,0);
     image_blend = c_white;
 
 //Oxigeno
@@ -38,7 +38,7 @@ draw_set_alpha(global.alpha_gui);
     
     //draw barra oxigeno
     draw_sprite_ext(spr_barra,barra_oxi,150,10,image_xscale,image_yscale,0,image_blend,global.alpha_gui);
-    draw_text_transformed(150,35,string_hash_to_newline("Oxígeno"),0.65,0.65,0);
+    draw_text_transformed(150,35,string_hash_to_newline("Oxygen"),0.65,0.65,0);
 
 //resetear halign
 draw_set_halign(fa_center);

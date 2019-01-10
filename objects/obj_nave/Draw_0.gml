@@ -1,28 +1,10 @@
-/// @description Textos Debug
+/// @description 
 
-/*
-if (instance_exists(obj_sol)){
-ori = point_direction (x,y,x+vx,y+vy);
-vpn = point_direction(obj_planeta.x,obj_planeta.y,x,y)
-attached = instance_nearest(x, y, obj_sol);
-sew = point_distance(attached.x,attached.y,x,y)
-ss = distance_to_point(attached.x,attached.y);
-draw_text_transformed(x, y -180,"surmergido=" + string(sumergido),3,3,0);
-}
-*/
-
-
-//draw_text_transformed(x, y -100,string_hash_to_newline("oxig->"+string(global.oxigeno)),3,3,0); 
-//draw_text_transformed(x, y -200,"landed->"+string(landed),3,3,0);
-//if(instance_exists(obj_draw_Back5))draw_text_transformed(x, y-400,"existe->"+string("si"),3,3,0);
-//draw_circle_colour(x,y,4,c_red,c_red,false)//centro sprite
-
-/* */
 //tinte vida
 scr_tinte_vida();
 ///Escudo
-draw_set_alpha(.2)
-draw_circle_colour(x,y,70,c_blue,c_white,true)
+draw_set_alpha(.1)
+//draw_circle_colour(x,y,70,c_blue,c_white,true)
 draw_set_alpha(1)
 
 //Escudo en planeta

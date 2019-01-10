@@ -80,8 +80,8 @@
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 32,
-            "eventtype": 9,
+            "enumb": 0,
+            "eventtype": 2,
             "m_owner": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3"
         },
         {
@@ -92,16 +92,6 @@
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 64,
             "eventtype": 8,
-            "m_owner": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3"
-        },
-        {
-            "id": "cdefd65d-bb6b-4fc8-b545-1d8ffcb9f5cd",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 82,
-            "eventtype": 9,
             "m_owner": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3"
         },
         {

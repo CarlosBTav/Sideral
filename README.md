@@ -4,7 +4,7 @@ Juego de exploración y supervivencia espacial en 2D para Android, hecho con Gam
 
 ## Abrir el proyecto
 
-Abre [`Sideral pre-alfa(GM2) - 8-1-19.yyp`](<Sideral pre-alfa(GM2) - 8-1-19.yyp>) con **GameMaker Studio 2**.
+Abre [`Sideral pre-alfa(GM2) - 10-1-19.yyp`](<Sideral pre-alfa(GM2) - 10-1-19.yyp>) con **GameMaker Studio 2**.
 
 ## Licencia
 

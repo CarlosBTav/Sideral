@@ -11,10 +11,10 @@ draw_sprite_ext(spr_titulo,0,room_width/2,room_height/2.5 + title_offset,6,7,0,c
 draw_set_font(fnt_barras);
 draw_set_color(c_white);
 draw_set_halign(fa_center);
-draw_text_transformed(room_width/2,-room_height/1.1,"CSKHARD\nPresents:",5,5,0);
+draw_text_transformed(room_width/2,-room_height/1.3,"CSKHARD\nPresents:",5,5,0);
 
 //Pulsa para empezar
-if (y > view_h_half/1.05){
+if (y > view_h_half/1.1){
 	//alpha wave
 	if(!next){	//Una vez que empiece la trancisión para jugar hacemos desaparecer el botón con un fade
 		if (alpha_start>=1)fase = -1;
@@ -25,12 +25,12 @@ if (y > view_h_half/1.05){
 		alpha_start += paso*fase;
 	}
 	else if (start_pulsado) alpha_start = min (1,alpha_start+0.01); //Para que no parpadee mientras pulsamos
-	else alpha_start -=0.08;
+	else alpha_start -=0.05;
 	
 	//Draw
 	//feedback escala boton
-	if (start_pulsado) scale_boton = max(3.8,scale_boton-0.1);
-	else scale_boton = min(4,scale_boton+0.1);
+	if (start_pulsado) scale_boton = max(3.8,scale_boton-0.07);
+	else scale_boton = min(4,scale_boton+0.07);
 	
 	draw_set_alpha(alpha_start);
 	draw_text_ext_transformed(room_width/2, room_height/1.7,string_hash_to_newline("Pulsa para empezar"),10,1000,scale_boton,scale_boton,0);
