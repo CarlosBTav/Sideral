@@ -1,6 +1,6 @@
-/// @desc Screenshake(magnitude,seconds)
+/// @desc Screenshake(magnitude,Seconds)
 /// @arg Magnitude sets the strength of the shake (radius in pixels)
-/// @arg Frames sets the length of the shake in seconds
+/// @arg Seconds sets the length of the shake in seconds
 
 with (obj_camera){
 	if(argument0 > shake_remain){

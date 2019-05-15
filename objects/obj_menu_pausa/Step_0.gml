@@ -1,10 +1,16 @@
-/// @description mover fondo y minimapa
-__background_set( e__BG.X, 0, __background_get( e__BG.X, 0 ) + (0.2) );
-__background_set( e__BG.Y, 0, __background_get( e__BG.Y, 0 ) + (0.2) );
-
-///mover minimap
+/// @description minimapa
 
 if (room = rm_pause){ 
+	#region parallax bg
+	x++;
+	layer_x(bg_layer1,x * 0.9);
+	layer_y(bg_layer1,y * 0.9);
+
+	layer_x(bg_layer2,x * 0.8);
+	layer_y(bg_layer2,y * 0.8);
+	#endregion
+
+	#region Mover minimapa
     if (mouse_check_button_pressed(mb_left)){
     mouse_xinicial = mouse_x;
     mouse_yinicial = mouse_y - y_minimap;
@@ -34,6 +40,7 @@ if (room = rm_pause){
         swipe_speed = (mouse_xinicial - mouse_x)/tiempo_pulsado;
         tiempo_pulsado = 1;
     }
+	#endregion
 
 ///Cambiar entre pestañas boton
 

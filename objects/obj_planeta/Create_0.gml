@@ -19,11 +19,11 @@ atacando = false
 
 offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
 radioDist = 660 * image_xscale; // Para crear la fixture
+dist_atmosfera = radioDist+800*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del planeta
 angulo = -90; //para poner los objetos en "attached objects"
 
-///partciulas lava
 
-//**********************************Daño nave************************************
+//**********************************partciulas lava************************************
 //Particle System
 part_sys_lava_sparkles = part_system_create();
 part_system_depth(part_sys_lava_sparkles,-11);

@@ -15,6 +15,7 @@ if (room != rm_menu){ //*1
 	}
 }
 
+draw_circle(x,y,100,false);
 /*
 Notas:
 -1: No dibujamos el tinte en el menú

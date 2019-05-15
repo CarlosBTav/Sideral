@@ -1,9 +1,8 @@
 /// @description scr_propiedades_planeta(tipo_planeta)
 /// @param tipo_planeta
-var i,j,z,m,fixtures;
 
 //variables fijas
-masa = ((4*pi* power(image_xscale,2))/3)*4000;
+masa = ((4*pi* power(image_xscale,2))/3)*2800;
 indicadorExists = 0;
 phy_angular_velocity = random_range(1.8,4) * choose(+1,-1);
  

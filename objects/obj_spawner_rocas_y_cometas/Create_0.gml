@@ -11,7 +11,7 @@ alarm[0] = room_speed * tiempo_spawn_cometa;
 dis_cometa = 500;
 
 ///spawn asteroides
-tiempo_spawn_asteroides = 10;
+tiempo_spawn_asteroides =3;
 alarm[1] = room_speed * tiempo_spawn_asteroides;
 
 

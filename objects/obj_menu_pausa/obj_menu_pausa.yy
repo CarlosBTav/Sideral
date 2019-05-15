@@ -45,26 +45,6 @@
             "m_owner": "112a6f79-80d0-4412-a94d-cb2912e108b6"
         },
         {
-            "id": "01a8691f-946d-4464-8eef-3c853cf3fbfa",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 79,
-            "eventtype": 9,
-            "m_owner": "112a6f79-80d0-4412-a94d-cb2912e108b6"
-        },
-        {
-            "id": "495311f7-d2c2-47b5-a661-d8f1b470a855",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 74,
-            "eventtype": 9,
-            "m_owner": "112a6f79-80d0-4412-a94d-cb2912e108b6"
-        },
-        {
             "id": "7e460be8-66d1-438e-b612-c5c1b0b216a6",
             "modelName": "GMEvent",
             "mvc": "1.0",
@@ -72,6 +52,16 @@
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 64,
             "eventtype": 8,
+            "m_owner": "112a6f79-80d0-4412-a94d-cb2912e108b6"
+        },
+        {
+            "id": "676b3b96-068e-4440-9873-8ca2b883cb7d",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 79,
+            "eventtype": 9,
             "m_owner": "112a6f79-80d0-4412-a94d-cb2912e108b6"
         }
     ],

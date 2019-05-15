@@ -13,7 +13,7 @@ lista[obj] = ds_list_create();
 
 
 for (i=0; i < cantidad; i = i+1){
-    obj_attached[i] = instance_create(x,y,obj);
+    obj_attached[i] = instance_create_depth(x,y,next_layer,obj);
     ds_list_add(lista[obj],obj_attached[i]);
     with(obj_attached[i]){
         img=irandom(5);

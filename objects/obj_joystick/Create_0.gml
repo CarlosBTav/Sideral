@@ -9,5 +9,4 @@ var_joystick_active = false;
 
 var_direction = 0;
 var_fuerza_giro = 0;
-activado = false;
-global.joystick_mode = 0;
+activado = -1; //Indica que device_mouse tiene el control. -1 significa que ninguno

@@ -15,8 +15,6 @@ signo = 1;
 
 mouse_xinicial = 0;
 mouse_yinicial = 0;
-x_previous = 0;
-y_previous = 0
 len = 0;
 dir = 0;
 swipe_speed = 0;
@@ -41,10 +39,8 @@ enum pause_tabs{
 	objetivos
 }
 pause_tab = pause_tabs.mapa;
-
-///otras variables
-x_pause = 0;
 x_offcam =1300;
+x_pause = -x_offcam;
 
 global.level = 0;
 MouseXStart = 0;
@@ -58,3 +54,19 @@ pause_room_height = 720;
 global.lista_planetas = ds_list_create();
 global.lista_lunas = ds_list_create();
 global.lista_soles = ds_list_create();
+
+#region objetivos
+for(var i=0;i<3;i++){ //Declara las 3 variable para los 3 objetivos
+	goal[i] = false; //false = no cumplido
+	txt_percent[i] = 0;
+	txt_alpha[i] = 1;
+}
+//altura de cada objetivo
+hgt[0] = 2.5;
+hgt[1] = 2;
+hgt[2] = 1.72;
+#endregion
+
+//Para mover el fondo
+bg_layer1 = layer_get_id("bg_stars_1");
+bg_layer2 = layer_get_id("bg_stars_2");

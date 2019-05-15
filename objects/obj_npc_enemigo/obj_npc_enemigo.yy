@@ -1,108 +1,128 @@
 {
-    "id": "723a8f78-c1a7-49a8-a670-8754b0dfed31",
+    "id": "f2290f95-8090-430e-99af-a3ba8694b272",
     "modelName": "GMObject",
     "mvc": "1.0",
     "name": "obj_npc_enemigo",
     "eventList": [
         {
-            "id": "3d095ef7-2096-4f36-86cc-3ac237dcba5f",
+            "id": "4a768a8b-f332-4cbf-bd9b-487205c7e1f2",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 0,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "2835e4d6-4be3-43f1-a5d7-4f72742fa9cf",
+            "id": "306fe36e-db1f-47eb-9cb1-5e7cb8eeb8e6",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 1,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "237febf5-5d51-4173-a04e-b504e96a836f",
+            "id": "384cb15c-6324-4335-8db9-d62d3d1f3e74",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 2,
             "eventtype": 2,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "ca66843c-b2b2-43e5-b133-96115a9ac32a",
+            "id": "f951bd21-b215-4706-be9d-82377869ec18",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 1,
             "eventtype": 2,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "db5ddf04-1e48-4994-96bb-262e1e06dcab",
+            "id": "09ef0167-6932-4fed-bd1f-f1c99a3caff2",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 2,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "a66d39e7-24ee-4cad-902f-60d2c29e89db",
+            "id": "1b8d31cf-ba49-49a7-b1e1-9dfee552ad16",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 3,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "8ec3815b-939d-4538-954b-2d3fa9027527",
+            "id": "c3e5d3d1-1194-4181-b3d1-64786f2d8404",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "b7291a93-7354-4240-80df-4c2b8b1d336b",
             "enumb": 0,
             "eventtype": 4,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "be056964-3d10-4606-b5b2-2ae4723f280f",
+            "id": "f05601e3-23e6-4465-af35-fa474306814a",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "2e0b158e-3920-45f9-9061-14095acdbe9a",
             "enumb": 0,
             "eventtype": 4,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "e0a28d6b-4ea8-4ec4-997e-42f7eecb75ea",
+            "id": "609842c0-87f9-4225-bacb-f2313086a15d",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "85aeda5b-d3a3-4e10-a702-db885b1e67a7",
             "enumb": 0,
             "eventtype": 4,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         },
         {
-            "id": "fa188c74-6606-449b-a29b-02436a62685a",
+            "id": "95176f3b-0171-4242-a5d3-99cf9c18f0fc",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 8,
-            "m_owner": "723a8f78-c1a7-49a8-a670-8754b0dfed31"
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
+        },
+        {
+            "id": "868b3a79-7d5e-463d-a9af-a7e099b2fb41",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "ccb44574-df2f-4458-bb1d-1db44d0af21b",
+            "enumb": 0,
+            "eventtype": 4,
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
+        },
+        {
+            "id": "9a1ac130-97f9-4590-850b-96035ed62148",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 2,
+            "eventtype": 3,
+            "m_owner": "f2290f95-8090-430e-99af-a3ba8694b272"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
@@ -115,27 +135,27 @@
     "physicsGroup": 0,
     "physicsKinematic": true,
     "physicsLinearDamping": 0,
-    "physicsObject": true,
+    "physicsObject": false,
     "physicsRestitution": 0,
     "physicsSensor": false,
     "physicsShape": 2,
     "physicsShapePoints": [
         {
-            "id": "154381e5-c3c1-4ad3-a66a-275c7925ef62",
+            "id": "4d53625c-e3fa-4fc8-ab7a-a907a6986303",
             "modelName": "GMPoint",
             "mvc": "1.0",
             "x": 44,
             "y": 4
         },
         {
-            "id": "79cdd749-2171-4cba-8afa-473fc8457487",
+            "id": "76a7319c-90f1-407f-984f-2fac836fa7b2",
             "modelName": "GMPoint",
             "mvc": "1.0",
             "x": 44,
             "y": 80
         },
         {
-            "id": "f42054b7-0270-4998-8ef2-01f87c78ea68",
+            "id": "ff900ffd-fb6b-4b3d-9934-2d4b259d9e6d",
             "modelName": "GMPoint",
             "mvc": "1.0",
             "x": 0,

@@ -7,120 +7,27 @@
     "inheritCreationOrder": false,
     "inheritLayers": false,
     "instanceCreationOrderIDs": [
-        "9c6e3726-9a8b-44d8-8df6-17a448b2c400",
-        "350264e0-641e-4bee-902a-a4bd93dffd91",
-        "926f9fcb-0251-47d1-b221-c46bd0acaf64",
-        "f4da86b2-28d1-4bd3-8f0c-135140d68017",
-        "f984cd5a-f10a-41ac-a095-e363635af2ff",
-        "0ac9b77f-a2c0-4318-8e65-3b5b2a7f334a",
-        "0b2fd6c8-85d2-43d7-81df-6a1c761eb139",
         "e472bbf8-7d9b-4fe3-8409-f82547a2ca5e",
-        "f2e90a38-73ee-4024-8fd5-ccf2561c0407",
         "a23e75b2-f6ab-42cf-b196-705c965fabc4",
         "f1bf3e9e-cca4-4437-b4c3-afe42cef49ca",
         "aa728fd1-f70a-44c7-b87f-36086ddc65db",
         "d4bd3d36-a778-4223-bb46-0c1134d68682",
-        "350b3b2b-5437-4e34-b7fa-4eb9dfe587e7",
-        "1c652f35-5f3f-4e9e-a833-0aeaefc2735d",
-        "26af4895-7a02-42b3-a670-9e578d9dd2a5",
         "39dc995e-d873-45ec-9169-f6d143bcd912",
-        "fa254829-6460-4001-bf6f-c514060798a0"
+        "94b2ad37-f79b-4884-8e78-c0bffb39e6bb",
+        "e3516307-376d-43ab-8448-0b4ad9c26cec",
+        "472ab1e0-a169-493c-a911-bd1551a8ab61",
+        "7b96cb2d-9988-4fe5-bcd5-2e349432af27",
+        "3add69b2-d210-4b3d-a1c9-57167613fc05",
+        "d747891e-a2a1-4b53-8ad6-f6b27e7128a5",
+        "7fd782d3-3a06-4dbc-990a-c62fb60c568e",
+        "8d6f5cd3-29b3-4cdd-ba1f-28356733e08f",
+        "a3660d4d-a7ef-4a6c-88b4-3ed77b1a0c7c"
     ],
     "IsDnD": false,
     "layers": [
         {
             "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Instances_Depth_-1000",
-            "id": "f8e852dc-2c20-4e75-b69a-6cf9cca5e99a",
-            "depth": -1000,
-            "grid_x": 32,
-            "grid_y": 32,
-            "hierarchyFrozen": false,
-            "hierarchyVisible": true,
-            "inheritLayerDepth": false,
-            "inheritLayerSettings": false,
-            "inheritSubLayers": false,
-            "inheritVisibility": false,
-            "instances": [
-{"name": "inst_01C78885","id": "f2e90a38-73ee-4024-8fd5-ccf2561c0407","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_01C78885","objId": "5fb22cec-f107-467f-81c8-2722221e6d2c","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 95,"y": 9},
-{"name": "inst_6D14A84A","id": "39dc995e-d873-45ec-9169-f6d143bcd912","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6D14A84A","objId": "85aeda5b-d3a3-4e10-a702-db885b1e67a7","properties": null,"rotation": 90,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 12845,"y": 31044}
-            ],
-            "layers": [
-
-            ],
-            "m_parentID": "00000000-0000-0000-0000-000000000000",
-            "m_serialiseFrozen": false,
-            "modelName": "GMRInstanceLayer",
-            "mvc": "1.0",
-            "userdefined_depth": true,
-            "visible": true
-        },
-        {
-            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Instances_Depth_-99",
-            "id": "d4e9f508-1c76-40a2-92f4-694b64a0176c",
-            "depth": -99,
-            "grid_x": 32,
-            "grid_y": 32,
-            "hierarchyFrozen": false,
-            "hierarchyVisible": true,
-            "inheritLayerDepth": false,
-            "inheritLayerSettings": false,
-            "inheritSubLayers": false,
-            "inheritVisibility": false,
-            "instances": [
-{"name": "inst_789CFC53","id": "9c6e3726-9a8b-44d8-8df6-17a448b2c400","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_789CFC53.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_789CFC53","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 2.5,"scaleY": 3.4,"mvc": "1.0","x": 893,"y": 506},
-{"name": "inst_73F4457A","id": "350264e0-641e-4bee-902a-a4bd93dffd91","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_73F4457A.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_73F4457A","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.8,"scaleY": 4,"mvc": "1.0","x": 225,"y": 464},
-{"name": "inst_521619C9","id": "926f9fcb-0251-47d1-b221-c46bd0acaf64","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_521619C9.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_521619C9","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.3,"scaleY": 4,"mvc": "1.0","x": -6,"y": 465},
-{"name": "inst_19770DF9","id": "f4da86b2-28d1-4bd3-8f0c-135140d68017","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_19770DF9.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_19770DF9","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 3.3,"scaleY": 4,"mvc": "1.0","x": 1068,"y": 485},
-{"name": "inst_7029099C","id": "f984cd5a-f10a-41ac-a095-e363635af2ff","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_7029099C.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_7029099C","objId": "9de532e9-1d1b-4735-8caa-20e3e3618499","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 0.83,"mvc": "1.0","x": 1173,"y": 12},
-{"name": "inst_7557FDDA","id": "0ac9b77f-a2c0-4318-8e65-3b5b2a7f334a","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_7557FDDA.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_7557FDDA","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 2.2,"scaleY": 2.5,"mvc": "1.0","x": 570,"y": 543},
-{"name": "inst_CECE3B37","id": "0b2fd6c8-85d2-43d7-81df-6a1c761eb139","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_CECE3B37.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_CECE3B37","objId": "9de532e9-1d1b-4735-8caa-20e3e3618499","properties": null,"rotation": 0,"scaleX": 6.53,"scaleY": 1.53125,"mvc": "1.0","x": 448,"y": -20}
-            ],
-            "layers": [
-
-            ],
-            "m_parentID": "00000000-0000-0000-0000-000000000000",
-            "m_serialiseFrozen": false,
-            "modelName": "GMRInstanceLayer",
-            "mvc": "1.0",
-            "userdefined_depth": true,
-            "visible": true
-        },
-        {
-            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Instances_Depth_-20",
-            "id": "bde92cb6-5622-4eae-8619-dbc80a0fffd1",
-            "depth": -20,
-            "grid_x": 32,
-            "grid_y": 32,
-            "hierarchyFrozen": false,
-            "hierarchyVisible": true,
-            "inheritLayerDepth": false,
-            "inheritLayerSettings": false,
-            "inheritSubLayers": false,
-            "inheritVisibility": false,
-            "instances": [
-{"name": "inst_09F77E0C","id": "aa728fd1-f70a-44c7-b87f-36086ddc65db","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_09F77E0C.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_09F77E0C","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 12840,"y": 32240},
-{"name": "inst_083C55B1","id": "d4bd3d36-a778-4223-bb46-0c1134d68682","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_083C55B1.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_083C55B1","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 2.5,"scaleY": 2.5,"mvc": "1.0","x": 10720,"y": 15008},
-{"name": "inst_88F35F60","id": "350b3b2b-5437-4e34-b7fa-4eb9dfe587e7","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_88F35F60.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_88F35F60","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 17274,"y": 26169},
-{"name": "inst_3B905CBD","id": "1c652f35-5f3f-4e9e-a833-0aeaefc2735d","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_3B905CBD.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_3B905CBD","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 2.1,"scaleY": 2.1,"mvc": "1.0","x": 5248,"y": 23424},
-{"name": "inst_A0184165","id": "26af4895-7a02-42b3-a670-9e578d9dd2a5","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_A0184165.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_A0184165","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.4,"scaleY": 1.4,"mvc": "1.0","x": 19168,"y": 18240},
-{"name": "inst_66DBC1E6","id": "fa254829-6460-4001-bf6f-c514060798a0","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_66DBC1E6","objId": "8e80cd35-2a59-4988-9d83-2758746b7369","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 15552,"y": 14464}
-            ],
-            "layers": [
-
-            ],
-            "m_parentID": "00000000-0000-0000-0000-000000000000",
-            "m_serialiseFrozen": false,
-            "modelName": "GMRInstanceLayer",
-            "mvc": "1.0",
-            "userdefined_depth": true,
-            "visible": true
-        },
-        {
-            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Instances_Depth_0",
+            "name": "control_layer",
             "id": "d6194d01-75d1-4f3b-839a-616b4ac889b7",
             "depth": 0,
             "grid_x": 32,
@@ -132,9 +39,10 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_9DF60D83","id": "e472bbf8-7d9b-4fe3-8409-f82547a2ca5e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_9DF60D83","objId": "cc4a9712-6939-419f-a6e1-eb10a93066ae","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 73,"y": 14},
-{"name": "inst_33B0C366","id": "a23e75b2-f6ab-42cf-b196-705c965fabc4","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_33B0C366","objId": "d2e3c0ea-1e68-48ff-8513-b10b3db31dd9","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 197,"y": 15},
-{"name": "inst_0C3085C2","id": "f1bf3e9e-cca4-4437-b4c3-afe42cef49ca","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_0C3085C2","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 43,"y": 18}
+{"name": "inst_9DF60D83","id": "e472bbf8-7d9b-4fe3-8409-f82547a2ca5e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_9DF60D83","objId": "cc4a9712-6939-419f-a6e1-eb10a93066ae","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 64,"y": 32},
+{"name": "inst_33B0C366","id": "a23e75b2-f6ab-42cf-b196-705c965fabc4","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_33B0C366","objId": "d2e3c0ea-1e68-48ff-8513-b10b3db31dd9","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 96,"y": 32},
+{"name": "inst_0C3085C2","id": "f1bf3e9e-cca4-4437-b4c3-afe42cef49ca","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_0C3085C2","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 32,"y": 32},
+{"name": "inst_1815CCEB","id": "94b2ad37-f79b-4884-8e78-c0bffb39e6bb","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_1815CCEB","objId": "5fb22cec-f107-467f-81c8-2722221e6d2c","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 128,"y": 32}
             ],
             "layers": [
 
@@ -147,8 +55,198 @@
             "visible": true
         },
         {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "planetas",
+            "id": "bde92cb6-5622-4eae-8619-dbc80a0fffd1",
+            "depth": 100,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+{"name": "inst_09F77E0C","id": "aa728fd1-f70a-44c7-b87f-36086ddc65db","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_09F77E0C.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_09F77E0C","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 10526,"y": 22290},
+{"name": "inst_083C55B1","id": "d4bd3d36-a778-4223-bb46-0c1134d68682","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_083C55B1.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_083C55B1","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 2.5,"scaleY": 2.5,"mvc": "1.0","x": 12798,"y": 3442},
+{"name": "inst_6D02AE0C","id": "e3516307-376d-43ab-8448-0b4ad9c26cec","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_6D02AE0C.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6D02AE0C","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 16510,"y": 8914},
+{"name": "inst_7E050FE5","id": "472ab1e0-a169-493c-a911-bd1551a8ab61","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_7E050FE5.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_7E050FE5","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 9534,"y": 15922},
+{"name": "inst_6E52F543","id": "7b96cb2d-9988-4fe5-bcd5-2e349432af27","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_6E52F543.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6E52F543","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 7326,"y": 10034},
+{"name": "inst_5B64E2B1","id": "3add69b2-d210-4b3d-a1c9-57167613fc05","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_5B64E2B1.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_5B64E2B1","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.5,"scaleY": 1.5,"mvc": "1.0","x": 14366,"y": 13778},
+{"name": "inst_AF20AC7","id": "d747891e-a2a1-4b53-8ad6-f6b27e7128a5","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_AF20AC7.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_AF20AC7","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.015152,"scaleY": 1.015152,"mvc": "1.0","x": 16894,"y": 16530},
+{"name": "inst_3FD33F33","id": "7fd782d3-3a06-4dbc-990a-c62fb60c568e","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_3FD33F33.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_3FD33F33","objId": "b7291a93-7354-4240-80df-4c2b8b1d336b","properties": null,"rotation": 0,"scaleX": 1.015152,"scaleY": 1.015152,"mvc": "1.0","x": 4958,"y": 14098},
+{"name": "inst_2D4B30A3","id": "8d6f5cd3-29b3-4cdd-ba1f-28356733e08f","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_2D4B30A3","objId": "e3f61a12-f366-49c8-8a14-75f326e4fda3","properties": null,"rotation": 0,"scaleX": 2.5,"scaleY": 2.5,"mvc": "1.0","x": 20832,"y": 25184}
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "explosions",
+            "id": "c9578b76-0ae7-4f5b-a797-bb90c6dca5be",
+            "depth": 200,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "nave",
+            "id": "f8e852dc-2c20-4e75-b69a-6cf9cca5e99a",
+            "depth": 300,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+{"name": "inst_6D14A84A","id": "39dc995e-d873-45ec-9169-f6d143bcd912","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6D14A84A","objId": "85aeda5b-d3a3-4e10-a702-db885b1e67a7","properties": null,"rotation": 90,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 10528,"y": 21248}
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "rocas",
+            "id": "f3e5b40d-1c2b-41ca-9c14-25ade76e07eb",
+            "depth": 400,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "bullets",
+            "id": "b754d409-eee1-41e9-a5bf-da717cb197c0",
+            "depth": 500,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "bg_planetas",
+            "id": "f23498eb-ba3d-48f9-af63-84195c7fed86",
+            "depth": 600,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+{"name": "inst_4B1FBA60","id": "a3660d4d-a7ef-4a6c-88b4-3ed77b1a0c7c","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_4B1FBA60","objId": "8e80cd35-2a59-4988-9d83-2758746b7369","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 12832,"y": 6560}
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
+            "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
+            "name": "nebulosas",
+            "id": "6ca11307-6fa4-4c76-a5f0-fee058574c52",
+            "depth": 700,
+            "grid_x": 32,
+            "grid_y": 32,
+            "hierarchyFrozen": false,
+            "hierarchyVisible": true,
+            "inheritLayerDepth": false,
+            "inheritLayerSettings": false,
+            "inheritSubLayers": false,
+            "inheritVisibility": false,
+            "instances": [
+
+            ],
+            "layers": [
+
+            ],
+            "m_parentID": "00000000-0000-0000-0000-000000000000",
+            "m_serialiseFrozen": false,
+            "modelName": "GMRInstanceLayer",
+            "mvc": "1.0",
+            "userdefined_depth": false,
+            "visible": true
+        },
+        {
             "__type": "GMRBackgroundLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Background_2_stars",
+            "name": "bg_stars_1",
             "id": "dc69e88b-ee72-4558-9ea2-483f49a47444",
             "animationFPS": 15,
             "animationSpeedType": "0",
@@ -183,7 +281,7 @@
         },
         {
             "__type": "GMRBackgroundLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Background_1_stars",
+            "name": "bg_stars_2",
             "id": "aba29610-5060-4440-9d58-cbaef90b0836",
             "animationFPS": 15,
             "animationSpeedType": "0",
@@ -207,41 +305,6 @@
             "modelName": "GMRBackgroundLayer",
             "mvc": "1.0",
             "spriteId": "0cd48d13-c459-42cf-86ff-b35d0eea7561",
-            "stretch": false,
-            "userdefined_animFPS": false,
-            "userdefined_depth": true,
-            "visible": true,
-            "vspeed": 0,
-            "vtiled": true,
-            "x": 0,
-            "y": 0
-        },
-        {
-            "__type": "GMRBackgroundLayer_Model:#YoYoStudio.MVCFormat",
-            "name": "Compatibility_Background_0",
-            "id": "2a3ab79c-c1f4-44e4-a957-d1559a989649",
-            "animationFPS": 15,
-            "animationSpeedType": "0",
-            "colour": { "Value": 0 },
-            "depth": 2147483500,
-            "grid_x": 32,
-            "grid_y": 32,
-            "hierarchyFrozen": false,
-            "hierarchyVisible": true,
-            "hspeed": 0,
-            "htiled": true,
-            "inheritLayerDepth": false,
-            "inheritLayerSettings": false,
-            "inheritSubLayers": false,
-            "inheritVisibility": false,
-            "layers": [
-
-            ],
-            "m_parentID": "00000000-0000-0000-0000-000000000000",
-            "m_serialiseFrozen": false,
-            "modelName": "GMRBackgroundLayer",
-            "mvc": "1.0",
-            "spriteId": "00000000-0000-0000-0000-000000000000",
             "stretch": false,
             "userdefined_animFPS": false,
             "userdefined_depth": true,
@@ -301,12 +364,12 @@
     },
     "roomSettings":     {
         "id": "15ceab3b-42e9-47f5-bc7b-3088b655aa2e",
-        "Height": 40000,
+        "Height": 25000,
         "inheritRoomSettings": false,
         "modelName": "GMRoomSettings",
         "persistent": false,
         "mvc": "1.0",
-        "Width": 30000
+        "Width": 21000
     },
     "mvc": "1.0",
     "views": [

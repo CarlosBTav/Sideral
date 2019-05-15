@@ -5,16 +5,6 @@
     "name": "obj_guia_colisiones_destructivas",
     "eventList": [
         {
-            "id": "beb5be04-699a-4c17-9add-654dc086cbcb",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "723a8f78-c1a7-49a8-a670-8754b0dfed31",
-            "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "7f7bc625-b01f-4af4-8611-e7594ba566a6"
-        },
-        {
             "id": "71728139-6468-4db7-b8a3-c74fb1794bed",
             "modelName": "GMEvent",
             "mvc": "1.0",

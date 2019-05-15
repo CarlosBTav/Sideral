@@ -13,3 +13,6 @@ if (image_index = 2){
 physic = false;
 dir = 0;
 spd = 6.5;
+hp = 3;
+
+event_inherited(); //Para las particulas

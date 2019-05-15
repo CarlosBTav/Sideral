@@ -1,2 +1,3 @@
 /// @description restart
-room_restart()
+room_restart();
+new_room = true;

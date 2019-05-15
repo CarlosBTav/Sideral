@@ -26,7 +26,7 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_3E13A1D5","id": "9293b253-7427-4639-912d-5d0e93ec77a9","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_3E13A1D5.gml","creationCodeType": ".gml","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_3E13A1D5","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 17,"scaleY": 10,"mvc": "1.0","x": -64,"y": -32}
+{"name": "inst_3E13A1D5","id": "9293b253-7427-4639-912d-5d0e93ec77a9","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_3E13A1D5.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_3E13A1D5","objId": "d0f1cd30-63d3-4db9-9791-001356b0b171","properties": null,"rotation": 0,"scaleX": 17,"scaleY": 10,"mvc": "1.0","x": -64,"y": -32}
             ],
             "layers": [
 
@@ -52,7 +52,7 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_6360832D","id": "8ed86e9f-b457-48de-b30c-0020fe0c847e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6360832D","objId": "d691a582-7503-4e6b-9033-d0895719a578","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": -32,"y": -64}
+{"name": "inst_6360832D","id": "8ed86e9f-b457-48de-b30c-0020fe0c847e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_6360832D","objId": "d691a582-7503-4e6b-9033-d0895719a578","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": -32,"y": -64}
             ],
             "layers": [
 
@@ -194,7 +194,7 @@
             "m_serialiseFrozen": false,
             "modelName": "GMRBackgroundLayer",
             "mvc": "1.0",
-            "spriteId": "e0f70e99-ab15-45c8-bb29-f5d39fc3ee81",
+            "spriteId": "00000000-0000-0000-0000-000000000000",
             "stretch": false,
             "userdefined_animFPS": false,
             "userdefined_depth": true,

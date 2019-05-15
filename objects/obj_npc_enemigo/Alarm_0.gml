@@ -1,3 +1,3 @@
 /// @description cooldown
-coldown = true;
+cooldown = true;
 

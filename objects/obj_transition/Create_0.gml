@@ -1,7 +1,7 @@
 /// @description variables
 alpha = 1;
-paso_in = .0085;
-paso_out = .01;
+paso_in = .009;
+paso_out = .02;
 
 gui_w = display_get_gui_width();
 gui_h = display_get_gui_height();

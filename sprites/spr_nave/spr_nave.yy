@@ -36,6 +36,28 @@
                     "LayerId": "0183e5c8-a9d6-4d83-bec3-241e88a4ceb1"
                 }
             ]
+        },
+        {
+            "id": "def08d5f-15c7-4d5f-a4ff-b5fe95f1a3e7",
+            "modelName": "GMSpriteFrame",
+            "mvc": "1.0",
+            "SpriteId": "45e38dd8-f280-4fcc-a176-c99ea9c1055b",
+            "compositeImage": {
+                "id": "0b8c8668-5bf3-484e-a6c3-1b9dc66ba07d",
+                "modelName": "GMSpriteImage",
+                "mvc": "1.0",
+                "FrameId": "def08d5f-15c7-4d5f-a4ff-b5fe95f1a3e7",
+                "LayerId": "00000000-0000-0000-0000-000000000000"
+            },
+            "images": [
+                {
+                    "id": "368d0680-c346-44c0-a4ca-b0d4e6e57046",
+                    "modelName": "GMSpriteImage",
+                    "mvc": "1.0",
+                    "FrameId": "def08d5f-15c7-4d5f-a4ff-b5fe95f1a3e7",
+                    "LayerId": "0183e5c8-a9d6-4d83-bec3-241e88a4ceb1"
+                }
+            ]
         }
     ],
     "gridX": 0,

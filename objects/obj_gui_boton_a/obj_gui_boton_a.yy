@@ -4,16 +4,7 @@
     "mvc": "1.0",
     "name": "obj_gui_boton_a",
     "eventList": [
-        {
-            "id": "4dc8deff-49ce-4587-a0cf-35c22151a3a4",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 64,
-            "eventtype": 8,
-            "m_owner": "0eb80d57-abde-40ae-ad33-6cd159bde0b1"
-        }
+        
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,

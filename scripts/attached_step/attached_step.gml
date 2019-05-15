@@ -6,7 +6,7 @@
 //Si no se está pasando la "i" al script es que hay algún "var i" por el codigo del objeto
 //Es por eso que he cambiado la "i" por "quant", que solo lo voy a usar para este codigo
 
-var pos_ang,colored;
+var pos_ang,colored,distance;
 
 //Input
     obj_attach = ds_list_find_value(lista[argument[0]],quant);
@@ -16,6 +16,8 @@ var pos_ang,colored;
     
     if (argument_count > 2) distance = argument[2];
     else distance = offsetDist;
+	
+	if(planeta_liquido)distance +=50;
 
 //step
 if (instance_exists(obj_attach) and obj_attach != undefined){

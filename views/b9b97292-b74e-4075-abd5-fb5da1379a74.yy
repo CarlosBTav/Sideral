@@ -11,8 +11,6 @@
         "632bf9b4-fd4f-447e-be84-db62ecaa2f05",
         "dfe9b8ff-52be-454d-8f98-4a81fef98eae",
         "389dd1e5-8421-400f-953f-41850177fb3e",
-        "e603c1d5-476f-4b1d-b6f3-4810a1a6d9e3",
-        "b5f0d1ad-0f1c-407c-a50f-7a4a13f4f458",
         "2d4e4be6-5ff9-42b9-a439-0c30eb0ce739"
     ],
     "filterType": "GMSprite",

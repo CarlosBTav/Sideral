@@ -1,5 +1,3 @@
-/// @description Declarar variables iniciales
-
-global.combustible = 0;
-global.oxigeno = 0;
-
+/// @description
+pickup_number = 0;
+alpha_pickup = 0;

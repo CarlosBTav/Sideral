@@ -1,7 +1,7 @@
 //draw_trail
 image_blend = make_colour_rgb (200,50,50);
 
-//draw_trail(50,25,c_red,-1,1,.5)
+draw_trail(20,25,c_red,-1,1,.2)
 draw_self(); 
 
 if (flash > 0){

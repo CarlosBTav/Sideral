@@ -40,7 +40,7 @@ if (irandom(8) = 5) rocas = obj_roca_grande;
 spd = random_range(4,10);
 
 for (var i = 0; i < irandom_range(6,12);i++){
-	asteroide = instance_create(xx + (random(radio_area_spawn)*choose(1,-1)),yy + (random(radio_area_spawn)*choose(1,-1)),rocas);
+	asteroide = instance_create_layer(xx + (random(radio_area_spawn)*choose(1,-1)),yy + (random(radio_area_spawn)*choose(1,-1)),"rocas",rocas);
 	asteroide.dir = dir;
 	asteroide.spd = spd;
 }

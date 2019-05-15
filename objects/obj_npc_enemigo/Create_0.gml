@@ -1,11 +1,13 @@
 /// @description Variables inicio y estados
 distanciaAlerta = 3000;
-coldown = true;
+cooldown = true;
 tiempo_cooldown = 3;
 image_xscale = 1.7;
 image_yscale = 1.7;
 despegando = true;
 vel = 5;
+attached = noone;
+bullet_spd = 30;
 
 hp = 20;
 flash = 0;
@@ -26,7 +28,7 @@ states_array[states.ataque] = scr_enemigo_ataque;
 
 flash_q = shader_get_uniform(sh_saturation, "Position"); // control shader
 
-dir = 0; //para script patrulla
+dir = random (360)+720;
 t = 0; 
 giro = 0;
 alerta = "ok"

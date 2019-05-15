@@ -24,7 +24,9 @@ if (mode != trans_mode.off){
 				room_goto(target);
 				break;
 			case trans_mode.restart:
+				mode = trans_mode.intro;
 				room_restart();
+				obj_glados.new_room = true; //importante
 				break;
 		}
 	}

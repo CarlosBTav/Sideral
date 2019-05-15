@@ -1,18 +1,19 @@
-/// @description scr_text("Text",speed,x,y);
+/// @description scr_text("Text",speed,x,y,duration);
 /// @param "Text"
 /// @param speed
 /// @param x
 /// @param y
+/// @param duration-sec
 
-txt = instance_create(argument2,argument3,obj_text);
-if (argument2 = 0) argument2 = 1280/2;
-if (argument3 = 0) argument3 = 35;
+txt = instance_create(argument[2],argument[3],obj_text);
+if (argument[2] == 0) argument[2] = 1280/2;
+if (argument[3] == 0) argument[3] = 35;
 with (txt)
 {
     padding = 16;
     maxlength = __view_get( e__VW.WView, 0 ) - x;
-    text = argument0;
-    spd = argument1 / room_speed;  //Se divide entre la velocidad de la room para que esta no influya en la velocidad
+    text = argument[0];
+    spd = argument[1] / room_speed;  //Se divide entre la velocidad de la room para que esta no influya en la velocidad
     font = fnt_pixel;
     
     text_length = string_length(text);
@@ -25,6 +26,8 @@ with (txt)
     
     boxwidth = text_width + (padding*2);
     boxheight = text_height + (padding*2);
+	
+	if(argument_count>4)alarm[0] = room_speed * argument[4];//duracion con antes de fade out
 };
 
 //Crédito del código: https://www.youtube.com/watch?v=HdJ0ZUIs-AI

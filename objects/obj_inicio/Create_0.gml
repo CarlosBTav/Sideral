@@ -14,7 +14,6 @@ enum planetas{
 }
 
 ///generación planetas/mapa
-
 if (room == rm_menu){
 	for (yy = room_height;yy > 0;yy -= random_range(400,500)){
 	        xx = random_range (0,room_width)
@@ -37,11 +36,11 @@ if (room == rm_menu){
 	}
 }
 
-else {
+else if(room = rm_procedural){
 	//Planetas aleatorios
 	for (yy = 7000;yy < 85000;yy += random_range(500,2000)){
 	        xx = random_range (8000,room_width-8000)
-	        planeta = instance_create (xx,yy,obj_planeta);
+	        planeta = instance_create_layer(xx,yy,"planetas",obj_planeta);
 	        with (planeta){
 	            image_xscale = random_range(0.8,1.2);
 	            image_yscale = image_xscale;
@@ -60,7 +59,7 @@ else {
 	}
 
 	//planeta Inicial
-	planeta = instance_create (27870,88000+(660*2.3),obj_planeta);
+	planeta = instance_create_layer(27870,88000+(660*2.3),"planetas",obj_planeta);
 	with (planeta){
 	    image_xscale = 1.6;
 	    image_yscale = image_xscale;
@@ -72,7 +71,7 @@ else {
 	}
 
 	//planeta Final
-	planeta = instance_create (27870,1200,obj_planeta);
+	planeta = instance_create_layer(27870,1200,"planetas",obj_planeta);
 	with (planeta){
 	    image_xscale = 1.75; 
 	    image_yscale = image_xscale;
@@ -83,12 +82,12 @@ else {
 	    scr_attached_planeta();
 	    alpha = 1;
 	}
+}
 
-
-	///generación nebulosas
-
+///generación nebulosas
+if (room != rm_menu){
 	for (yy = 0;yy < room_height;yy += random_range(1000,2000)){
-	        xx = random_range (8000,room_width-8000)
-	        nebulosa = instance_create (xx,yy,obj_nebulosa);
+		    xx = random_range (8000,room_width-8000)
+		    instance_create_layer(xx,yy,"nebulosas",obj_nebulosa);
 	}
 }

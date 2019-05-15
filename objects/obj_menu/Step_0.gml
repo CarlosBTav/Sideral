@@ -9,4 +9,4 @@ y += (yTo - y)/cam_suavidad;
 
 //*La cámara seguirá a este objeto
 
-if(y > view_h_half/1.3)cinematica = false; //Detectar cuando acaba el tramo de cinematica inicial
+if(y > view_h_half/1.1)cinematica = false; //Detectar cuando acaba el tramo de cinematica inicial

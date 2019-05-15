@@ -43,19 +43,19 @@ draw_set_alpha(global.alpha_gui);
 //resetear halign
 draw_set_halign(fa_center);
 
-//draw_text_transformed(150,150,obj_glados.cam_suavidad,0.65,0.65,0);
-
-///pickups
-if (instance_exists (obj_nave)){
+#region pickups
 draw_set_color(c_white);
 draw_set_halign(fa_left);
+draw_set_valign(fa_middle);
  
-if (obj_nave.alpha_pickup > 0.9)obj_nave.alpha_pickup = obj_nave.alpha_pickup/1.003;
-else obj_nave.alpha_pickup = obj_nave.alpha_pickup/1.07;
-draw_set_alpha(obj_nave.alpha_pickup)
-draw_text_transformed(30,78,string_hash_to_newline("Rocas x" + string(obj_nave.pickup_number)),.75,.75,0);
+if (alpha_pickup > 0.9)alpha_pickup = alpha_pickup/1.003;
+else alpha_pickup = alpha_pickup/1.07;
+draw_set_alpha(alpha_pickup);
+draw_sprite_ext(spr_materiales,materiales.coin,30,78,.1,.1,0,c_white,alpha_pickup);
+draw_text_transformed(50,78,pickup_number,.75,.75,0);
 
-draw_set_alpha(obj_nave.alpha_pickup/10)
-draw_rectangle(20,80,180,105,false);
-}
-draw_set_alpha(1)
+//Marco rectangular
+//draw_set_alpha(alpha_pickup/10)
+//draw_rectangle(10,50,150,90,false);
+//draw_set_alpha(1)
+#endregion

@@ -1,25 +1,36 @@
-vel = 7;
 if(instance_exists(obj_nave)){ 
-    dir = point_direction (x,y,obj_nave.x,obj_nave.y);
-    xx = lengthdir_x (vel,dir);
-    yy = lengthdir_y (vel,dir);
-    phy_speed_x = xx
-    phy_speed_y = yy
+    dir = point_direction (x,y,obj_nave.x,obj_nave.y); //Seguir a la nave 
+	direction = dir;
+    speed = 7;
     
     //Disparo
-    if (coldown = true){
-        coldown = false;
-        alarm[0] = room_speed * tiempo_cooldown;   
-        audio_play_sound (sn_disparo,2,0);   
-        bala = instance_create (x+lengthdir_x(sprite_height/2,image_angle),y+lengthdir_y(sprite_height/2,image_angle),obj_bala_enemiga);  //La x e Y tienen que coincidir con el pico de la nave de manera que cuando la lance la bala no se de a si mismo
-        bala.dir = dir;
-        with (bala){
-            physics_apply_impulse(x,y,lengthdir_x (4,dir),lengthdir_y (4,dir));                               
-        }          
-    }
-    
+	#region Disparar
+	if (cooldown = true){
+	    cooldown = false
+		alarm[0] = room_speed * 2;   
+		audio_sound_pitch(sn_disparo,random_range(0.95,1.05));
+	    audio_play_sound (sn_disparo,2,0);
+	
+	    //pocision balas:
+	        //frente a la nave
+	        var xx = x+lengthdir_x(sprite_width/2,image_angle);
+	        var yy = y+lengthdir_y(sprite_width/2,image_angle);
+
+		with(instance_create_layer(xx,yy,"bullets",obj_bala_enemiga)){
+			speed = other.bullet_spd;// + other.phy_speed;
+			direction = other.image_angle;
+		
+			image_angle = direction; //Establecemos la dirección de la bala sin que influya la velocidad de la nave que le añadamos luego
+		
+			//Agregar velocidad de la nave
+			vspeed += other.vspeed;
+			hspeed += other.hspeed;
+		}	
+	}
+    #endregion 
+	
     //Avisar al planeta de que está en guerra contigo
-    spawn_padre.atacando = true;
+    if(attached != noone)spawn_padre.atacando = true;
 
 
     //Cambio de estado

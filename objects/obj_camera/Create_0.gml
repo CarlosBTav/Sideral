@@ -2,7 +2,16 @@
 cam = view_camera[0];
 foco = noone;
 
-//alarm[0]=2;
+bg_layer1 = layer_get_id("bg_stars_1");
+bg_layer2 = layer_get_id("bg_stars_2");
+bgid_layer1 = layer_background_get_id(bg_layer1);
+bgid_layer2 = layer_background_get_id(bg_layer2);
+
+layer_background_xscale(bgid_layer1,3);
+layer_background_yscale(bgid_layer1,3);
+
+layer_background_xscale(bgid_layer2,3);
+layer_background_yscale(bgid_layer2,3);
 
 #region view/cameras
 view_w = camera_get_view_width(cam);
@@ -34,6 +43,11 @@ cam_angle_suavidad = 5;
 zoom_max = .41;
 zoom_min = .57;
 viewcerca_player = .4;
+
+//debug cam
+cam_debug_x = 0;
+cam_debug_y = 0;
+cam_debug_spd = 30;
 #endregion
 
 //Screenshake*
@@ -41,7 +55,6 @@ shake_length = 0;
 shake_magnitude = 0;
 shake_remain = 0;
 //buff = 32; //De "buffer"*
-screenshake_list = ds_list_create();
 
 //Notas*
 /*

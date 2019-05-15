@@ -9,3 +9,6 @@ image_yscale = image_xscale;
 physic = false;
 dir = 0;
 spd = 6.5;
+hp = 6;
+
+event_inherited(); //Para las particulas

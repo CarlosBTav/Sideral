@@ -10,7 +10,9 @@
         "76a675de-7bd0-44e8-8457-db777ba84e63",
         "5728b288-2ddc-438e-86eb-00a3682f7934",
         "9a6410dc-1fd3-474b-901a-92d1cd044cb7",
-        "6caf08a7-873e-4c99-9da4-2999191e3278"
+        "6caf08a7-873e-4c99-9da4-2999191e3278",
+        "2b7cafab-f87e-4a55-8755-81177a383a53",
+        "de0dc2b8-39d7-4abd-bb19-4d97d1238702"
     ],
     "filterType": "GMSprite",
     "folderName": "objetos",

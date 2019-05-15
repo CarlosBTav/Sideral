@@ -25,26 +25,6 @@
             "m_owner": "e3f61a12-f366-49c8-8a14-75f326e4fda3"
         },
         {
-            "id": "e74010f0-5aea-4d23-9dc9-01a7a7c1cd42",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "723a8f78-c1a7-49a8-a670-8754b0dfed31",
-            "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "e3f61a12-f366-49c8-8a14-75f326e4fda3"
-        },
-        {
-            "id": "c86eb674-8e71-4b55-814f-0fc60c31fc60",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "30b9eca3-e056-41da-b86c-18288c36e06c",
-            "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "e3f61a12-f366-49c8-8a14-75f326e4fda3"
-        },
-        {
             "id": "f416ffd4-831f-4976-b7ac-126bb99c0b1a",
             "modelName": "GMEvent",
             "mvc": "1.0",

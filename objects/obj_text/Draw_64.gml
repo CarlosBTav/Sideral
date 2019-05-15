@@ -4,10 +4,13 @@ time += spd;
 print = string_copy(text,0,time);
 }
 
-///Renderizar textbox & text
+//Alfa
 draw_set_alpha(alpha);
-if (alpha < 1) alpha += spd/10; else alpha = 1;
+if(active and alpha < 1) alpha = min(1,alpha+alpha_spd_in);
+else if (!active and alpha > 0) alpha = max(0,alpha-alpha_spd_out);
+if (alpha == 0 and !active)instance_destroy();
 
+///Renderizar textbox & text
 draw_set_color(c_white);
 draw_set_halign(fa_center);
 draw_set_valign(fa_top);

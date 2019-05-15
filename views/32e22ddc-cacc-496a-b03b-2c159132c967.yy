@@ -11,7 +11,8 @@
         "b6a3371d-5116-44d9-b8d3-434e53679edd",
         "a3a63940-c0c6-4621-a628-0ad3071beb89",
         "3f9c0074-6eaa-426a-a824-05356d2ddf3e",
-        "f044b4a2-2da2-4afd-8128-51d3e067dae8"
+        "f044b4a2-2da2-4afd-8128-51d3e067dae8",
+        "b4167c8d-66fa-4d8a-be1c-21edfacd1808"
     ],
     "filterType": "GMScript",
     "folderName": "scr_nave",

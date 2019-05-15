@@ -1,7 +1,27 @@
 /// @description Update Camera
 
+//Control DEBUG view
+if (view_visible[1]){
+	#region Debug View
+	//movimiento
+	var h_mov = keyboard_check(vk_right)-keyboard_check(vk_left);
+	var v_mov = keyboard_check(vk_down)-keyboard_check(vk_up);
+	cam_debug_x += h_mov * cam_debug_spd;
+	cam_debug_y += v_mov * cam_debug_spd;
+	
+	//velocidad
+	var wheel = mouse_wheel_down() - mouse_wheel_up();
+	cam_debug_spd += sign(wheel);
+	
+	//Set camera
+	camera_set_view_size(view_camera[1],orig_xview_size/zoom,orig_yview_size/zoom);
+	camera_set_view_pos(view_camera[1],cam_debug_x-view_w_half,cam_debug_y-view_h_half);
+	#endregion
+}
+
 //vista
-if (room != rm_menu and room != rm_pause){     
+if (room != rm_menu and room != rm_pause){   
+   #region Vista normal
    //Update suavidad
     if (foco == obj_nave) cam_suavidad = max(1,cam_suavidad-0.2); //Trancision de cámara: mientras dura la suavidad sea mayor pero baje rapidamente hasta volver a la normalidad
 	else cam_suavidad = 10;
@@ -70,6 +90,7 @@ if (room != rm_menu and room != rm_pause){
 	//Clamp camera inside room
 	x = clamp(x,view_w_half,room_width-view_w_half);
     y = clamp(y,view_h_half,room_height-view_h_half);
+	#endregion
 }
 
 else {		//Si la habitación es la del menú no aplicamos la reglas anteriores
@@ -91,25 +112,9 @@ camera_set_view_pos(cam,x-view_w_half,y-view_h_half);
 
 ///background parallax basado en pocision de cámara
 #region parallax bg
-if (__view_get( e__VW.XView, 0 ) > 0 and __view_get( e__VW.XView, 0 ) < room_width-__view_get( e__VW.WView, 0 )){
-__background_set( e__BG.X, 0, x*.9 );
-__background_set( e__BG.X, 1, x*.9 );
-__background_set( e__BG.X, 2, x*.99 );
-}
-if (__view_get( e__VW.YView, 0 ) > 0 and __view_get( e__VW.YView, 0 ) < room_height-__view_get( e__VW.HView, 0 )){
-__background_set( e__BG.Y, 0, y*.9 );
-__background_set( e__BG.Y, 1, y*.9 )
-__background_set( e__BG.Y, 2, y*.99 );
-}
-#endregion 
+layer_x(bg_layer1,x * 0.8);
+layer_y(bg_layer1,y * 0.8);
 
-//Control DEBUG view
-#region Debug View
-if (view_visible[1]){
-	if(mouse_check_button(mb_any)) {
-		x += (x-mouse_x)/10;
-		y += (y-mouse_y)/10;
-		camera_set_view_pos(view_camera[1],x-view_w_half,y-view_h_half);
-	}
-}
+layer_x(bg_layer2,x * 0.9);
+layer_y(bg_layer2,y * 0.9);
 #endregion

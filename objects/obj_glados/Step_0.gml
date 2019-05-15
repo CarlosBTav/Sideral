@@ -1,7 +1,7 @@
-/// @description Botones
-#region botones
+/// @description Botones (& Game Over)
+#region botones 1 toque *2
 //botones
-if (mouse_check_button_pressed(mb_left) == true){		//**Averiguar sobre quien estamos pulsando
+if (mouse_check_button_pressed(mb_left) == true){		//**Averiguar sobre quien estamos al momento de pulsar
 	hover_inicial = hovering();
 }
 	
@@ -83,18 +83,57 @@ if (mouse_check_button_released(mb_left) == true){
 				if (obj_inventario.showInv = false)obj_inventario.showInv = true;
 				else obj_inventario.showInv = false;
 				break;
+			case botones.colonizar:
+				#region poner bandera
+				if (obj_boton_colonizar.image_alpha > 0.2){  //Si no se ve el botón no se puede activar
+					with(obj_nave){
+						if (attached.colonizado = false and distance_to_object(attached) < 1){
+						    instance_create(x,y,obj_bandera);
+						    attached.colonizado = true;
+
+						    var texto = "Planeta Colonizado";
+						    if(!global.typ)scr_text(texto,30,1280/2,35,5);
+						}
+					}
+				}
+				#endregion
+				#region poner jugador (desactivado)
+				/*
+				///poner jugador
+				//if (obj_boton_colonizar.image_alpha > 0.2){
+				if (!instance_exists(obj_player) and instance_exists(obj_planeta)){
+				    obj_glados.foco = obj_player;
+				    obj_glados.cam_angle_suavidad = 10;
+				    obj_glados.cam_suavidad = 15;
+				    instance_create(x,y,obj_player);
+				}
+				else {
+				    obj_glados.foco = obj_nave;
+				    obj_glados.cam_angle_suavidad = 10;
+				    obj_glados.cam_suavidad = 15;
+				    with(obj_player)instance_destroy();
+				}
+				//}
+				*/
+				#endregion
+				break;
 		}
 	}
 }
 #endregion
 
-///game over
+
+#region game over
 if (global.gameover and global.alpha_gui >0) global.alpha_gui -=0.01;
+#endregion
+
 
 //Notas:
 /*
 *1: Es importante comprobar si está activado para no abrir el menú antes de que se genere la lista de
 	planetas,y comprobamos si tenemos control para que en las trancisiones entre salas o en las cinemáticas
 	no puedas abrir el menú.
-	
+*2: Estos son los botones ;usualmente de menú; que solo se activan si apretamos y soltamos encima suya
+*3: Estos son los botones que están activados mientras los estemos tocando
+
 */

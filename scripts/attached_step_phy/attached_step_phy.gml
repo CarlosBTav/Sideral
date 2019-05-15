@@ -12,6 +12,8 @@ colored = argument[2];
 if (argument_count>3)dist = argument[3]
 else dist = offsetDist;
 
+if(planeta_liquido)dist +=50;
+
 if (instance_exists(attach)){ 
     attach.phy_position_x = x + lengthdir_x(dist,pos_ang+image_angle);
     attach.phy_position_y = y + lengthdir_y(dist,pos_ang+image_angle);

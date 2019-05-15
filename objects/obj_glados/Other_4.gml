@@ -1,6 +1,8 @@
-/// @description Crear cámara
+/// @description New room
 
 if(new_room){
+	global.room_playing = room;
+	
 	//Declaraciones
 	global.alpha_gui =0.5;
 	global.gameover = false;
@@ -12,47 +14,75 @@ if(new_room){
 		camera.foco = global.controlling;
 	}
 	
-	//obj_camera.x = obj_camera.foco.x;
-	//obj_camera.y = obj_camera.foco.y;
 
-	//Botones GUI
 	if(room != rm_pause and room != rm_menu){
-		var b_flecha_izq = instance_create(111,630,obj_gui_flecha);
-		b_flecha_izq.image_xscale = 0.7;
-		b_flecha_izq.image_yscale = 0.7;
+		instance_create_layer(x,y,"control_layer",obj_inicio);
+		
+	   #region Botones GUI
+	   //BS = boton sprite(No es el botón en sí)
+		bs_flecha_izq = instance_create(111,630,obj_gui_flecha); //*2
+		bs_flecha_izq.image_xscale = 0.7;
+		bs_flecha_izq.image_yscale = 0.7;
 	
-		var b_flecha_der = instance_create(330,630,obj_gui_flecha);
-		b_flecha_der.image_xscale = -0.7;
-		b_flecha_der.image_yscale = 0.7;
+		bs_flecha_der = instance_create(330,630,obj_gui_flecha);//*2
+		bs_flecha_der.image_xscale = -0.7;
+		bs_flecha_der.image_yscale = 0.7;
 	
-		var b_impulso = instance_create(1170,600,obj_gui_boton_a);
-		b_impulso.image_xscale = 1.9;
-		b_impulso.image_yscale = 1.9;
+		var bs_impulso = instance_create(1090,500,obj_gui_boton_a);
+		bs_impulso.image_xscale = 1.9;
+		bs_impulso.image_yscale = 1.9;
 	
-		var b_disparo = instance_create(937,575,obj_gui_boton_b);
-		b_disparo.image_xscale = 1.4;
-		b_disparo.image_yscale = 1.4;
+		var bs_disparo = instance_create(890,570,obj_gui_boton_b);
+		bs_disparo.image_xscale = 1.4;
+		bs_disparo.image_yscale = 1.4;
 	
-		var b_colonizar = instance_create(644,624,obj_boton_colonizar);
+		var bs_colonizar = instance_create(644,624,obj_boton_colonizar);
+		bs_colonizar.image_xscale = 1.5;
+		bs_colonizar.image_yscale = 1.5;
+		
+		var b_colonizar = instance_create(644,624,obj_gui_boton);
+		b_colonizar.boton = botones.colonizar;
 		b_colonizar.image_xscale = 1.5;
-		b_colonizar.image_yscale = 1.5;	
+		b_colonizar.image_yscale = 1.5;
 	
-		var b_menu = instance_create(1200,39,obj_boton_menu);
-		b_menu.image_xscale = 1.5;
-		b_menu.image_yscale = 1.2;
+		var bs_menu = instance_create(1200,39,obj_boton_menu);
+		bs_menu.image_xscale = 1.5;
+		bs_menu.image_yscale = 1.2;
+		
+		var b_menu = instance_create(1200,39,obj_gui_boton);
+		b_menu.boton = botones.pause;
+		b_menu.image_xscale = 1.3;
+		b_menu.image_yscale = 1.;
 	
-		var b_separador = instance_create(222,706,obj_gui_separador);
-		b_separador.image_xscale = 1.5;
-		b_separador.image_yscale = 1.2;
+		var s_separador = instance_create(222,706,obj_gui_separador);
+		s_separador.image_xscale = 1.5;
+		s_separador.image_yscale = 1.2;
+	   #endregion
 	}
-
-	with(obj_menu_pausa){ //Crear minimapa
+	
+	with(obj_menu_pausa){ //Alarma para crear minimapa
 		activado = false;
-		alarm[0] = 2;	
+		alarm[0] = 2;
+		
+		//resetear objetivos
+		for(var i=0;i<3;i++){ //Declara las 3 variable para los 3 objetivos
+			goal[i] = false; //false = no cumplido
+			txt_percent[i] = 0;
+			txt_alpha[i] = 1;
+		}
+		hgt[0] = 2.4;
+		hgt[1] = 2;
+		hgt[2] = 1.72;
 	}
+	notif_done[0] = 0;
+	notif_done[1] = 0;
+	notif_done[2] = 0;
 }
 
 new_room = false; //Para ejecutar este evento solo una vez por room
 
+if (global.control_mode == control_modes.joystick and room!= rm_menu and room!= rm_pause and !instance_exists(obj_joystick))instance_create_layer(x,y,"control_layer",obj_joystick);
+
 //Notas:
 //*1:Parece que la profundidad no afecta para que se dibuje por encima de los botones
+//*2:Guardamos los nombres de estos objetos porque los necesitamos para checkear el input desde el scr_input

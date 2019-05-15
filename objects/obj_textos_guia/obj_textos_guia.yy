@@ -15,16 +15,6 @@
             "m_owner": "cac07b61-8446-40bd-850f-69be2b26fdb7"
         },
         {
-            "id": "8276f885-0f01-4ccc-826a-90607312f75f",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 2,
-            "eventtype": 2,
-            "m_owner": "cac07b61-8446-40bd-850f-69be2b26fdb7"
-        },
-        {
             "id": "592ffb2a-d103-4c74-b3ab-79ae0f6527b9",
             "modelName": "GMEvent",
             "mvc": "1.0",

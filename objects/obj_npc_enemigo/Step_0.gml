@@ -1,6 +1,8 @@
 /// @description estado
-if (!instance_exists(obj_nave)) estado = states.patrulla;
-if (spawn_padre.diplomacia = "guerra") estado = states.ataque;
+
+if(attached != noone)if (spawn_padre.diplomacia = "guerra") estado = states.ataque;
+script_execute(states_array[estado]);
+
 /*
 //CAMBIAR DIRECCIÓN:
 //Elegir cual va a ser el planeta o sol cercano a esquivar
@@ -37,8 +39,3 @@ if (distance_to_point(attached.x,attached.y)< 1100*attached.image_xscale or dist
 
 else if (nearest != planeta_padre and distance_to_point(nearest.x,nearest.y) < 1100 * nearest.image_xscale) attached = nearest; //Si se acerca mucho a un planeta hacer ese planeta el attached temporalmente para que funcione el código de esquivarlo
 */
- script_execute(states_array[estado]);
-
-/* */
-///orientación
-phy_rotation =  -point_direction(0, 0, phy_speed_x, phy_speed_y);

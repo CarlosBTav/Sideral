@@ -1,4 +1,5 @@
 /// @description scr_attached_planeta()
+next_layer = layer_get_depth(layer)+1; //Para ahorrar procesamiento.Se usará para la capa fore y los objetos attacheds
 
 #region iniciar variables a 0
 //terreno
@@ -30,7 +31,7 @@ switch (tipo_planeta){
         
     case planetas.acuatico:
 		planeta_liquido = true;
-        liquido =instance_create(x,y,obj_draw_Fore5);
+        liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
         liquido.alpha = 0.85;
         liquido.attached = id;
@@ -42,7 +43,7 @@ switch (tipo_planeta){
    
     case planetas.lava:
 		planeta_liquido = true;
-        liquido =instance_create(x,y,obj_draw_Fore5);
+        liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
         liquido.alpha = 0.95;
         liquido.attached = id;
@@ -53,7 +54,7 @@ switch (tipo_planeta){
         
     case planetas.seco:
 		planeta_liquido = true;
-        liquido =instance_create(x,y,obj_draw_Fore5);
+        liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
         liquido.alpha = 0.85;
         liquido.attached = id;
@@ -84,7 +85,7 @@ switch (tipo_planeta){
 #endregion 
 
 //Draw atmosfera,mar y montañas en objeto background
-draw = instance_create(x,y,obj_draw_Back5);
+draw = instance_create_layer(x,y,"bg_planetas",obj_draw_Back5);
 draw.montes = montes;
 draw.attached = id;
 
@@ -202,7 +203,7 @@ monte_imgf[i]=irandom(5);
 scalef[i] = random_range(0.8,1.2);
 //orientationf[i] = choose (1,-1);
 orientationf[i] = 1 //Hay que arreglar las fixtures para que se puedan invertir horizontalmente
-montef[i] = instance_create(x,y,obj_monte);
+montef[i] = instance_create_depth(x,y,next_layer, obj_monte);
 if (instance_exists(montef[i])){                    //Para que no haya un planeta donde spawnees ni de error 
     montef[i].image_index = monte_imgf[i];
     montef[i].image_xscale = (image_xscale*scalef[i])*orientationf[i];
@@ -215,7 +216,7 @@ if (instance_exists(montef[i])){                    //Para que no haya un planet
 for (i=0; i < volcanes; i = i+1){
     pos_angularf[i]= random(360);
     orientationf[i] = 1 //Hay que arreglar las fixtures para que se puedan invertir horizontalmente
-    montef[i] = instance_create(x,y,obj_volcan);
+    montef[i] = instance_create_depth(x,y,next_layer,obj_volcan);
     if (instance_exists(montef[i])){                    //Para que no haya un planeta donde spawnees ni de error 
         montef[i].image_index = 1;
     }

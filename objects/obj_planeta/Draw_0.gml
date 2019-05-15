@@ -1,5 +1,5 @@
 /// @description Dibujar circulo alrededor de planeta
-draw_self()
+draw_self();
 
 //Circulo de objetivo
 if (instance_exists(obj_nave)){
@@ -39,7 +39,7 @@ for (quant=0; quant<enem_antenas; quant+=1){
     attached_step(obj_enem_antena);
 }
 
-///draw terreno elevado
+#region draw terreno elevado
 var col,angle,xx,yy,i;
 
 col = make_color_rgb(col_r,col_g,col_b)
@@ -57,5 +57,8 @@ for(i=0;i<terrenos_elevados;i++){
     angle = point_direction(x,y,xx,yy)-90;
     draw_sprite_ext(spr_rampa2,0,xx,yy,1,1,angle,col,1)
 }
+#endregion
 
-
+//debug
+//draw_circle_colour(x,y,radioDist+1200,c_white,c_white,true);
+//draw_circle(x,y,radioDist+2000,true)

@@ -8,7 +8,8 @@
         "6896354e-5ef6-42b1-814b-30872cb34fee",
         "30b9eca3-e056-41da-b86c-18288c36e06c",
         "c1787950-1211-4c10-a55f-b55f65a702ad",
-        "1e7e2e42-096c-41e4-baed-89468df27d46"
+        "1e7e2e42-096c-41e4-baed-89468df27d46",
+        "a878c070-8439-4a1d-b461-a3d149aca89e"
     ],
     "filterType": "GMObject",
     "folderName": "Rocas",

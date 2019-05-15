@@ -1,7 +1,7 @@
 /// @description Crear fixture acorde a asteroides
 fix = physics_fixture_create()
 physics_fixture_set_polygon_shape(fix)
-physics_fixture_set_density(fix,0.7);
+physics_fixture_set_density(fix,0.6);
 switch(image_index){
 
     case (0):

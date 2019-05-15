@@ -5,27 +5,27 @@
     "name": "obj_bala_enemiga",
     "eventList": [
         {
-            "id": "a983a8ee-9b1e-4132-b7b6-72c015f0b1d1",
+            "id": "7f0b2ab1-061d-4c45-a108-6afe44e7fc41",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 0,
+            "enumb": 7,
+            "eventtype": 7,
             "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
         },
         {
-            "id": "0aa44169-4780-486f-aaa7-fba97f2c97bb",
+            "id": "2b0559b0-d95d-4cc2-abde-857bba3745e8",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 1,
+            "enumb": 40,
+            "eventtype": 7,
             "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
         },
         {
-            "id": "85274fbb-9ace-4d0d-812e-45586b9e1c51",
+            "id": "c06ba2a3-635a-45f9-b515-aa21785de255",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
@@ -35,13 +35,23 @@
             "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
         },
         {
-            "id": "7f0b2ab1-061d-4c45-a108-6afe44e7fc41",
+            "id": "cd4d1f5b-74c8-45e0-97a9-575ba0da271b",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 7,
-            "eventtype": 7,
+            "enumb": 2,
+            "eventtype": 3,
+            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
+        },
+        {
+            "id": "004a8041-9a6a-459a-aeca-97a5a02d793d",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 0,
+            "eventtype": 0,
             "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
         }
     ],
@@ -55,7 +65,7 @@
     "physicsGroup": 0,
     "physicsKinematic": false,
     "physicsLinearDamping": 0.1,
-    "physicsObject": true,
+    "physicsObject": false,
     "physicsRestitution": 0.1,
     "physicsSensor": false,
     "physicsShape": 1,

@@ -1,2 +1,1 @@
-instance_change(obj_explosion,true);
-
+instance_destroy();

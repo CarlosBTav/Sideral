@@ -9,3 +9,17 @@ if (global.control_mode != control_modes.botones){
 	draw_circle(x+var_x_dir,y+var_y_dir,23*var_screan_size,false);
 	draw_set_alpha(1);
 }
+
+draw_text(100,100,"activado="+string(activado))
+
+//debug
+/*
+for(var i=0; i<4; i++){
+	if(device_mouse_check_button(i,mb_left)){
+		draw_text(100,150+i*50,string(i)+": pressed")	
+	}
+	else draw_text(100,150+i*50,string(i)+": 0")
+
+	draw_text (400,150+50*i,device_mouse_x_to_gui(i));
+}
+*/

@@ -8,9 +8,19 @@ draw_set_alpha(.1)
 draw_set_alpha(1)
 
 //Escudo en planeta
-draw_set_alpha(.2)
-draw_circle_colour(x,y,70,c_blue,c_white,true)
-draw_set_alpha(1)
+if(escudo_alpha >0 or escudo){
+	if(escudo){
+		if(escudo_time < 50)escudo_alpha_target = wave(0.3,0.5,0.3,0);
+		else escudo_alpha_target = 0.5;
+	}
+	else escudo_alpha_target = 0;
+	
+	escudo_alpha = approach(escudo_alpha,escudo_alpha_target,0.04);  //Regularizar alfa
+	
+	draw_set_alpha(escudo_alpha)
+	draw_circle_colour(x,y,escudo_radio,c_blue,c_white,true)
+	draw_set_alpha(1)
+}
 
 /* */
 ///intento de glow
