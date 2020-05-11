@@ -11,13 +11,11 @@
         "bf945db7-35e0-4500-bc26-e388d8506a94",
         "ee324c28-c212-4c7c-a181-69d8d92fcc02",
         "28569435-fc71-4f17-837f-19a2430e3f0f",
-        "77e1aec5-e5d6-4aa1-8c54-cced803723f8",
         "aa67d51d-3701-46b1-a21d-f5945974ad68",
         "af989023-a813-4e73-8a38-5898a0c10a7d",
-        "08feddc3-ec39-4840-b1a7-26733a829012",
-        "56e28be9-5620-4fc8-84b3-12951eef625a",
         "b3e074d4-fd67-478c-99f5-be83269197eb",
-        "babc1832-6430-48ab-8743-6bac8827308e"
+        "babc1832-6430-48ab-8743-6bac8827308e",
+        "085224e3-b6c4-4129-b306-64205fac17b9"
     ],
     "IsDnD": false,
     "layers": [
@@ -62,11 +60,9 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_64302741","id": "08feddc3-ec39-4840-b1a7-26733a829012","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_64302741","objId": "0307dfa0-3bf5-45ae-92ae-4a3303b3fe68","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 128,"y": -32},
-{"name": "inst_1B286A13","id": "77e1aec5-e5d6-4aa1-8c54-cced803723f8","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_1B286A13","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 96,"y": -32},
-{"name": "inst_5B48399A","id": "56e28be9-5620-4fc8-84b3-12951eef625a","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_5B48399A","objId": "6c7349ac-5bb4-4e7a-81eb-3789e51d4947","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 192,"y": -32},
 {"name": "inst_182C276B","id": "b3e074d4-fd67-478c-99f5-be83269197eb","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_182C276B","objId": "de09d5a0-060f-4785-8ba6-c158472cdd77","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 256,"y": 32},
-{"name": "inst_15C1841F","id": "babc1832-6430-48ab-8743-6bac8827308e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_15C1841F","objId": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 288,"y": 32}
+{"name": "inst_15C1841F","id": "babc1832-6430-48ab-8743-6bac8827308e","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_15C1841F","objId": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.0","x": 288,"y": 32},
+{"name": "inst_29DF6C53","id": "085224e3-b6c4-4129-b306-64205fac17b9","colour": { "Value": 4294967295 },"creationCodeFile": "","creationCodeType": "","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_29DF6C53","objId": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0","properties": null,"rotation": 0,"scaleX": 1,"scaleY": 1,"mvc": "1.1","x": 736,"y": -32}
             ],
             "layers": [
 
@@ -82,7 +78,7 @@
             "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
             "name": "sol",
             "id": "58f7d72f-156d-46a3-a182-3201b217df70",
-            "depth": 12,
+            "depth": 100,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,
@@ -108,7 +104,7 @@
             "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
             "name": "rocas",
             "id": "29e41b44-d31f-4f40-aa0f-171cffd85ff6",
-            "depth": 24,
+            "depth": 200,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,
@@ -134,7 +130,7 @@
             "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
             "name": "bg_planetas",
             "id": "6c1550bb-f80e-430e-9ef1-679c2307be8e",
-            "depth": 36,
+            "depth": 300,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,
@@ -160,7 +156,7 @@
             "__type": "GMRInstanceLayer_Model:#YoYoStudio.MVCFormat",
             "name": "nebulosas",
             "id": "ceb2f8c9-624d-44ee-8cec-3920ba6abbdc",
-            "depth": 50,
+            "depth": 700,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,
@@ -170,8 +166,8 @@
             "inheritSubLayers": false,
             "inheritVisibility": false,
             "instances": [
-{"name": "inst_549F1D0F","id": "ee324c28-c212-4c7c-a181-69d8d92fcc02","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_549F1D0F.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_549F1D0F","objId": "6dac5296-92e5-46e5-9f42-2d51e10aca35","properties": null,"rotation": 0,"scaleX": 2.625,"scaleY": 2.625,"mvc": "1.0","x": 4064,"y": 2432},
-{"name": "inst_5D41E4FF","id": "28569435-fc71-4f17-837f-19a2430e3f0f","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_5D41E4FF.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_5D41E4FF","objId": "6dac5296-92e5-46e5-9f42-2d51e10aca35","properties": null,"rotation": 0,"scaleX": 2.8,"scaleY": 2.8125,"mvc": "1.0","x": 1504,"y": 1184},
+{"name": "inst_549F1D0F","id": "ee324c28-c212-4c7c-a181-69d8d92fcc02","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_549F1D0F.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_549F1D0F","objId": "6dac5296-92e5-46e5-9f42-2d51e10aca35","properties": null,"rotation": 26.58339,"scaleX": 2.625,"scaleY": 2.625,"mvc": "1.0","x": 5568,"y": 2336},
+{"name": "inst_5D41E4FF","id": "28569435-fc71-4f17-837f-19a2430e3f0f","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_5D41E4FF.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_5D41E4FF","objId": "6dac5296-92e5-46e5-9f42-2d51e10aca35","properties": null,"rotation": -22.81439,"scaleX": 2.8,"scaleY": 2.8125,"mvc": "1.0","x": 992,"y": 2240},
 {"name": "inst_13B101D1","id": "aa67d51d-3701-46b1-a21d-f5945974ad68","colour": { "Value": 4294967295 },"creationCodeFile": "InstanceCreationCode_inst_13B101D1.gml","creationCodeType": ".gml","ignore": false,"imageIndex": 0,"imageSpeed": 1,"inheritCode": false,"inheritItemSettings": false,"IsDnD": false,"m_originalParentID": "00000000-0000-0000-0000-000000000000","m_serialiseFrozen": false,"modelName": "GMRInstance","name_with_no_file_rename": "inst_13B101D1","objId": "6dac5296-92e5-46e5-9f42-2d51e10aca35","properties": null,"rotation": -0.5274897,"scaleX": 2.8,"scaleY": 3.78125,"mvc": "1.0","x": 4576,"y": -1440}
             ],
             "layers": [
@@ -191,7 +187,7 @@
             "animationFPS": 15,
             "animationSpeedType": "0",
             "colour": { "Value": 4294967295 },
-            "depth": 150,
+            "depth": 1000,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,
@@ -212,7 +208,7 @@
             "spriteId": "0cd48d13-c459-42cf-86ff-b35d0eea7561",
             "stretch": false,
             "userdefined_animFPS": false,
-            "userdefined_depth": false,
+            "userdefined_depth": true,
             "visible": true,
             "vspeed": 0,
             "vtiled": true,
@@ -226,7 +222,7 @@
             "animationFPS": 15,
             "animationSpeedType": "0",
             "colour": { "Value": 4294967295 },
-            "depth": 250,
+            "depth": 1100,
             "grid_x": 32,
             "grid_y": 32,
             "hierarchyFrozen": false,

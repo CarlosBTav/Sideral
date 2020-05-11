@@ -1,2 +1,2 @@
-/// @description
-draw_self();
+/// @description Dibujar botón para debug
+draw_self(); 

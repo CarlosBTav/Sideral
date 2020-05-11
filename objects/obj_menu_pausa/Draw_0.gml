@@ -54,12 +54,12 @@ if (room = rm_pause){
 	///Dibujar textos, simbolos e iconos
 	draw_set_halign(fa_left);
 	draw_set_valign(fa_middle); 
-	draw_set_font(fnt_pixel);
+	draw_set_font(fnt_Gasalt)
 
 	//Textos
 	draw_set_alpha (1);
-	draw_set_color (c_yellow);
-	draw_text_transformed(room_width/14,room_height/6,obj_glados.materiales_array[materiales.coin],.8,.8,0);
+	draw_set_color (c_red);
+	draw_text_transformed(room_width/14,room_height/6,global.dinero,.8,.8,0);
 	draw_set_alpha (1);
 	draw_set_color (c_white);
 	draw_text_transformed(room_width/23,room_height/10,"Level: " + string(global.level),1.4,1.4,0);
@@ -69,25 +69,22 @@ if (room = rm_pause){
 	draw_text_transformed(room_width/11.8,room_height/1.1,"Continue",1,1,0);
 
 	//textos de mapa y objetivo
+	draw_set_halign(fa_middle);
+	draw_set_valign(fa_middle); 
 	draw_text_transformed_colour(room_width/map_x,room_height/10,"Map",1.4,1.45,0,c_map,c_map,c_map,c_map,a_map);
 	draw_text_transformed_colour(room_width/objectives_x,room_height/10,"Objectives",1.4,1.45,0,c_objectives,c_objectives,c_objectives,c_objectives,a_objectives);
 
-
-	//Materiales
-	draw_sprite_ext(spr_materiales,materiales.coin,room_width/20,room_height/6,.13,.13,0,c_white,1);
-	//draw_sprite_ext(spr_materiales,materiales.roca,room_width/20,room_height/4,.2,.2,0,c_white,1);
-	//draw_sprite_ext(spr_materiales,materiales.hierro,room_width/20,room_height/5.8,.5,.5,0,c_white,1);
-	//draw_sprite_ext(spr_materiales,materiales.oro,room_width/20,room_height/5.7,.5,.5,0,c_white,1);
-	//draw_sprite_ext(spr_materiales,materiales.cristal,room_width/20,room_height/5.6,.5,.5,0,c_white,1);
 	
 	//Simbolos
 	draw_triangle(room_width/15.61,room_height/1.1,room_width/25,room_height/1.13,room_width/25,room_height/1.07,false);
 	draw_sprite_ext(spr_home,0,room_width/19,room_height/1.46,0.4,0.4,0,c_white,1);
 	draw_sprite_ext(spr_settings,0,room_width/19,room_height/1.255,0.4,0.4,0,c_white,1);
 	//draw_sprite_ext(spr_replay,0,room_width/19,room_height/1.255,0.24,0.24,0,c_white,1);
+	draw_sprite_ext(spr_dinero,0,room_width/14-20,room_height/6,.2,.2,0,c_white,1);
 
 	///Dibujar textos objetivos 
 	draw_set_halign(fa_middle);
+	draw_set_valign(fa_middle);
 	draw_set_font(fnt_barras);
 	draw_set_alpha (1);
 	draw_set_colour(c_white);
@@ -102,23 +99,29 @@ if (room = rm_pause){
 		case rm_nivel_1: rm = obj_glados.rm1;break;
 		case rm_nivel_2: rm = obj_glados.rm2;break;
 		case rm_procedural: rm = obj_glados.rmp;break;
+		default: rm = 0;break; //En caso de no estar en una room con objetivos.
 	}
 
-	for(var i=0;i<3;i++){
-		if(x_pause = 0 and goal[i]==true){ //*1
-			txt_percent[i] = min(1,txt_percent[i]+0.1);
-			txt_alpha[i] = max(0.3,txt_alpha[i]-0.1);
-		}
-		draw_set_alpha (txt_alpha[i]);
-		draw_text_transformed(x_pause + room_width*0.66,room_height/hgt[i],ds_list_find_value(rm,i),1,1,0);
+	if(rm!=0){
+		for(var i=0;i<3;i++){
+			//Update tachado de objetivos. *1
+			if(x_pause = 0 and goal[i]==true){ 
+				txt_percent[i] = min(1,txt_percent[i]+0.1);
+				txt_alpha[i] = max(0.3,txt_alpha[i]-0.1);
+			}
+			draw_set_alpha (txt_alpha[i]);
+			//Dibujar texto objetivos
+			draw_text_transformed(x_pause + room_width*0.66,room_height/hgt[i],ds_list_find_value(rm,i),1,1,0);
 	
-		//Tachado
-		draw_set_alpha (0.3);
-		if(goal[i] == true){
-			var txt_size = 5+(string_width(ds_list_find_value(rm,i)))/2;
-			draw_rectangle((x_pause + room_width*0.66)-txt_size,(room_height/hgt[i])-txt_hgt,(x_pause + room_width*0.66)-txt_size+(txt_size*2*txt_percent[i]),(room_height/hgt[i]),false);
+			//Linea tachado
+			draw_set_alpha (0.3);
+			if(goal[i] == true){
+				var txt_size = 5+(string_width(ds_list_find_value(rm,i)))/2;
+				draw_rectangle((x_pause + room_width*0.66)-txt_size,(room_height/hgt[i])-txt_hgt,(x_pause + room_width*0.66)-txt_size+(txt_size*2*txt_percent[i]),(room_height/hgt[i]),false);
+			}
 		}
 	}
+	else draw_text_transformed(x_pause + room_width*0.66,room_height/hgt[i],"Sin objetivos",1,1,0); //En el caso de estar en room sin objetivos
 	#endregion
 
 	///recuadro

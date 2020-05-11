@@ -5,7 +5,7 @@ if (y > 0){
 	alpha_titulo = min(1,alpha_titulo+alpha_spd);
 }
 var title_offset = (1-(y+room_height*1.5)/(view_h_half+room_height*1.5))*title_offset_amount;
-draw_sprite_ext(spr_titulo,0,room_width/2,room_height/2.5 + title_offset,6,7,0,c_white,alpha_titulo);
+draw_sprite_ext(spr_titulo,0,room_width/2,room_height/4 + title_offset,7,8,0,c_white,alpha_titulo);
 
 //credito inicial
 draw_set_font(fnt_barras);
@@ -29,11 +29,11 @@ if (y > view_h_half/1.1){
 	
 	//Draw
 	//feedback escala boton
-	if (start_pulsado) scale_boton = max(3.8,scale_boton-0.07);
-	else scale_boton = min(4,scale_boton+0.07);
+	if (start_pulsado) scale_boton = max(4.8,scale_boton-0.07);
+	else scale_boton = min(5,scale_boton+0.07);
 	
 	draw_set_alpha(alpha_start);
-	draw_text_ext_transformed(room_width/2, room_height/1.7,string_hash_to_newline("Pulsa para empezar"),10,1000,scale_boton,scale_boton,0);
+	draw_text_ext_transformed(room_width/2, room_height/1.8,string_hash_to_newline("Toca para empezar"),10,1000,scale_boton,scale_boton,0);
 	draw_set_alpha(1);
 }
 
@@ -44,7 +44,7 @@ if (creditos = true){
 	draw_set_halign(fa_left);
 	draw_set_color (c_white);
 	draw_text_transformed (10,room_height/1.15,string_hash_to_newline("Juego en desarollo por Carlos-CSKHARD"),1,1,0);
-	draw_text_transformed (10,room_height/1.08,string_hash_to_newline("Versión: Prealfa 7.9"),1,1,0);
+	draw_text_transformed (10,room_height/1.08,string_hash_to_newline("Versión: Prealfa"),1,1,0);
 }
 
 /*

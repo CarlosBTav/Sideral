@@ -1,4 +1,4 @@
-/// @description Botones (& Game Over)
+/// @description Botones
 #region botones 1 toque *2
 //botones
 if (mouse_check_button_pressed(mb_left) == true){		//**Averiguar sobre quien estamos al momento de pulsar
@@ -11,30 +11,21 @@ if (mouse_check_button_released(mb_left) == true){
 		{
 			case botones.resume: //Salir de room y continuar
 				audio_play_sound(snd_bip,1,0);
-			    room_goto (global.roomAnterior);
-			    if (global.roomAnterior != -1){
-				    global.roomAnterior = -1;
-				    // sprite_delete (global.pauseScreenshot);
-				}
+			    room_goto (global.room_playing);
 				break;
 			case botones.home: //home
 				game_restart();
 				break;
 			case botones.settings: 
 				#region cambiar volumen
-					if (mute = "nada"){
-					mute = "musica";
-					audio_pause_sound (aiad);
-					audio_master_gain(1);
+					music = !music;
+					if(music){
+						audio_resume_sound(snd_music_1);
+						audio_master_gain(1); 
 					}
-					else if (mute= "musica"){
-					mute = "todo";
-					audio_master_gain(0);
-					}
-					else {
-					mute = "nada";
-					audio_resume_sound(aiad);
-					audio_master_gain(1);
+					else{
+						audio_pause_sound (snd_music_1);
+						audio_master_gain(0);
 					}
 					///sonido click
 					audio_play_sound(snd_bip,1,0);
@@ -48,8 +39,10 @@ if (mouse_check_button_released(mb_left) == true){
 				break;
 			case botones.pause:
 				#region pause
+				debug("pulsado pausa")
 					if(obj_menu_pausa.activado == true and global.hasControl == true){ //*1
 						audio_play_sound(snd_bip,1,0);
+						
 						with(obj_menu_pausa){
 							/*
 							var width = surface_get_width(application_surface),
@@ -58,8 +51,6 @@ if (mouse_check_button_released(mb_left) == true){
 							global.pauseScreenshot = sprite_create_from_surface(application_surface,0,0,width,height,false,false,0,0);
 							*/
 
-							room_persistent = true;
-							global.roomAnterior = room;
 							//declarar variables de la room actual antes de pasar a la room pausa
 							space_room_height = room_height;
 							nave_x = obj_nave.x;
@@ -69,22 +60,15 @@ if (mouse_check_button_released(mb_left) == true){
 							y_minimap = y_minimap_original - nave_y/escala + (pause_room_height - y_minimap_original)/2; //Centrar mapa en la nave al abrirlo.Para ello: << margen superior + pocision de la nave relativa en el mapa - mitad de lo que mide el mapa>>
 
 
-							room_goto (rm_pause);
-							with (obj_gui_vk){
-							vk_keys_set = false;
-	
-							audio_stop_sound(snd_propulsion);
-							}
+							room_goto_menu(rm_pause)
+							with (obj_gui_vk)vk_keys_set = false;
 						}
 					}
 				#endregion
 				break;
-			case botones.inventario:
-				if (obj_inventario.showInv = false)obj_inventario.showInv = true;
-				else obj_inventario.showInv = false;
-				break;
 			case botones.colonizar:
-				#region poner bandera
+				#region poner bandera (desactivado)
+				/*
 				if (obj_boton_colonizar.image_alpha > 0.2){  //Si no se ve el botón no se puede activar
 					with(obj_nave){
 						if (attached.colonizado = false and distance_to_object(attached) < 1){
@@ -95,26 +79,7 @@ if (mouse_check_button_released(mb_left) == true){
 						    if(!global.typ)scr_text(texto,30,1280/2,35,5);
 						}
 					}
-				}
-				#endregion
-				#region poner jugador (desactivado)
-				/*
-				///poner jugador
-				//if (obj_boton_colonizar.image_alpha > 0.2){
-				if (!instance_exists(obj_player) and instance_exists(obj_planeta)){
-				    obj_glados.foco = obj_player;
-				    obj_glados.cam_angle_suavidad = 10;
-				    obj_glados.cam_suavidad = 15;
-				    instance_create(x,y,obj_player);
-				}
-				else {
-				    obj_glados.foco = obj_nave;
-				    obj_glados.cam_angle_suavidad = 10;
-				    obj_glados.cam_suavidad = 15;
-				    with(obj_player)instance_destroy();
-				}
-				//}
-				*/
+				}*/
 				#endregion
 				break;
 		}
@@ -122,9 +87,8 @@ if (mouse_check_button_released(mb_left) == true){
 }
 #endregion
 
-
-#region game over
-if (global.gameover and global.alpha_gui >0) global.alpha_gui -=0.01;
+#region Actualizar gui alfa
+global.alpha_gui = lerp(global.alpha_gui,global.alpha_gui_to,0.1);
 #endregion
 
 

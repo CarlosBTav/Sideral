@@ -1,5 +1,11 @@
-///particulas
-//Particle System
+/// @description 
+
+rojez_uniform=shader_get_uniform(sh_rojo,"rojez");
+chispas_timer=0;
+rojo = 0;
+
+#region particulas
+//Particle System (Las particulas que se sueltan al romper la roca)
 ps_roca_rotura = part_system_create();
 part_system_depth(ps_roca_rotura,layer_get_depth(layer));
 
@@ -16,3 +22,4 @@ part_type_direction(pt_roca_rotura,0,359,0,1);
 
 //Particle Emitter
 pe_roca_rotura = part_emitter_create(ps_roca_rotura);
+#endregion

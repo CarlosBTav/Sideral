@@ -1,1 +1,2 @@
-instance_create(x,y,obj_explosion);
+/// @description 
+explosion(x,y,2)

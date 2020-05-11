@@ -3,10 +3,10 @@ if (instance_exists(obj_nave) and global.controlling = obj_nave and instance_exi
     var disPlaneta = point_distance(x,y,obj_nave.x,obj_nave.y);
     var alcancev = 8000;
 
-	var view_w = obj_camera.view_w;
-	var view_h = obj_camera.view_h;
-	var view_x = obj_camera.x - view_w/2;
-	var view_y = obj_camera.y - view_h/2;
+	var view_w = global.view_w;
+	var view_h = global.view_h;
+	var view_x = obj_camera.x - view_w*obj_camera.cam_x_set;
+	var view_y = obj_camera.y - view_h*obj_camera.cam_y_set;
 
     ////////////////
     if (disPlaneta < alcancev && indicadorExists = 0){
@@ -28,7 +28,7 @@ if (instance_exists(obj_nave) and global.controlling = obj_nave and instance_exi
     if (indicadorExists = 1){
         indicador.image_alpha = .5;
         //tamaño
-		indicador.image_xscale = 0.2+(disPlaneta/alcancev)*2.3; //Minimo será 0.2
+		indicador.image_xscale = 0.2+(1-(disPlaneta/alcancev))*3; //Minimo será 0.2, máximo 3
 		indicador.image_yscale = indicador.image_xscale;
 		
         //Indicador Arriba/abajo

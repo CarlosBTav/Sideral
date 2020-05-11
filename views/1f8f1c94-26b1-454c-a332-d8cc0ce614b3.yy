@@ -4,7 +4,8 @@
     "mvc": "1.1",
     "name": "1f8f1c94-26b1-454c-a332-d8cc0ce614b3",
     "children": [
-        "a9dad63d-8a0e-4bdc-8e91-6fb1deaf0325"
+        "a9dad63d-8a0e-4bdc-8e91-6fb1deaf0325",
+        "eaacb847-b98d-4834-9d41-37e451a6e7b4"
     ],
     "filterType": "GMShader",
     "folderName": "shaders",

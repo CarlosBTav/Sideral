@@ -1,9 +1,6 @@
 /// @description Dibujar atmosfera,liquidos y montes background
 draw_set_blend_mode(bm_add);
-alpha1 = .5
-alpha2 = 0.35;
-alpha3 = 0.5;
-draw_set_alpha(1);
+draw_set_alpha(alpha);
 
 draw_circle_colour(x,y,(1500+liq_offset)*attached.image_xscale,make_colour_rgb((255 - (255-col_r)*.5)*alpha1,(255 - (255-col_g)*.5)*alpha1,(255 - (255-col_b)*.5)*alpha1),c_black,false);
 draw_circle_colour(x,y,(1200+liq_offset)*attached.image_xscale,make_colour_rgb((255 - (255-col_r)*.7)*alpha2,(255 - (255-col_g)*.5)*alpha2,(255 - (255-col_b)*.5)*alpha2),c_black,false);
@@ -11,6 +8,7 @@ draw_circle_colour(x,y,(1120+liq_offset)*attached.image_xscale,make_colour_rgb((
 
 draw_circle_colour(x,y,(665+liq_offset)*attached.image_xscale,make_colour_rgb(255 - (255-col_r)*.3,255 - (255-col_g)*.3,255 - (255-col_b)*.3),c_black,false);
 draw_circle_colour(x,y,(665+liq_offset)*attached.image_xscale,make_colour_rgb(255 - (255-col_r)*.2,255 - (255-col_g)*.2,255 - (255-col_b)*.2),c_black,false);
+draw_set_alpha(1);
 draw_set_blend_mode(bm_normal);
 
 if (attached.planeta_liquido = true)draw_circle_colour (x,y,attached.radioDist+38,attached.col1,attached.col2,false); //Dibujamos el mar de fondo y por arriba el semitransparente para evitar que se vea el fondo de estrellas y no sea del todo transparente el agua

@@ -1,5 +1,5 @@
 /// @description Crear fixture acorde al volcan
-fix2 = physics_fixture_create()
+var fix2 = physics_fixture_create()
 physics_fixture_set_polygon_shape(fix2)
 switch(image_index){
     case (0):

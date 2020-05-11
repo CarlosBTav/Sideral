@@ -7,8 +7,7 @@ if (instance_exists(obj_nave)){
     if(spd<200)spd ++;
     }
     if (collision_circle(x,y,obj_nave.sprite_width/2,obj_nave, false,true)){
-        ///coger piedra
-        scr_itemPickUp(materiales.roca);
+        //coger piedra ??
         instance_destroy();
         }
 }

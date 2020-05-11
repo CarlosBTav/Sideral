@@ -1,50 +1,95 @@
-/// @description attacheds pocisionamiento
+// @description attacheds pocisionamiento
+  
+#region Deactivate physics if in bg
+
+if(tipo_planeta = planetas.enemigo and spawner.diplomacia = diplomacias.guerra)in_bg = true;	
+else in_bg = false;
+
+if(in_bg){
+	phy_active = false;
+	
+	depth = approach(depth,800,20); //Atrás de las nebulosas
+	
+	with(instance_nearest(x,y,obj_draw_Back5)){
+		alpha = approach(alpha,.2,0.2);
+		depth = approach(depth,805,10);
+	}
+}
+else {
+	phy_active = true;
+	depth = approach(depth,layer_get_depth("planetas"),15);
+	
+	with(instance_nearest(x,y,obj_draw_Back5)){
+		alpha = approach(alpha,1,0.2);
+		depth = approach(depth,layer_get_depth("bg_planetas"),10);
+	}
+}
+#endregion  
+  
+#region Update Attacheds
 var i;
+
+#region montes
+for (i=0; i < montesf;i+=1){
+    attached_step_phy(montef[i],pos_angularf[i],true);
+}
+#endregion
+#region volcanes
+for (i=0; i < volcanes;i+=1){
+    attached_step_phy(montef[i],pos_angularf[i],false,offsetDist);
+}
+#endregion
+#region edificios
+for (i=0; i < edificios;i+=1){
+    attached_step_phy(edificio[i],edificio_pos_angular[i],false);
+    edificio[i].image_blend = make_colour_rgb (250,110,110);
+	if(in_bg){
+		edificio[i].depth = 805;
+		edificio[i].phy_active= false;
+	}
+	else{
+		edificio[i].depth = depth+5;
+		edificio[i].phy_active= true;	
+	}
+}
+#endregion
 
 for (i=0; i < montesf;i+=1){
     attached_step_phy(montef[i],pos_angularf[i],true);
 }
-for (i=0; i < volcanes;i+=1){
-    attached_step_phy(montef[i],pos_angularf[i],false,offsetDist);
-}
-for (i=0; i < edificios;i+=1){
-    attached_step_phy(edificio[i],edificio_pos_angular[i],false);
-    edificio[i].image_blend = make_colour_rgb (250,110,110);
-}
 
-///indicador planetas
-scr_indicador_planeta();
+#endregion
 
 #region gravedad
+//La gravedad es aplicada individualmente a cada objeto. Hacemos una lista para cada tipo de objeto atraido.
+if(phy_active == true){
+	var ls_gravedad = ds_list_create();
+	var _num = collision_circle_list(x,y,radioDist+2000,obj_padre_rocas,false,true,ls_gravedad,false)
+	if _num > 0
+	    {
+	    for (var i = 0; i < _num; ++i;)
+	        {
+	        if((ls_gravedad[| i]).physic)scr_gravedad(ls_gravedad[| i]);
+	        }
+	    }
+	ds_list_destroy(ls_gravedad);
 
-var ls_gravedad = ds_list_create();
-var _num = collision_circle_list(x,y,radioDist+2000,obj_padre_rocas,false,true,ls_gravedad,false)
-if _num > 0
-    {
-    for (var i = 0; i < _num; ++i;)
-        {
-        if((ls_gravedad[| i]).physic)scr_gravedad(ls_gravedad[| i]);
-        }
-    }
-ds_list_destroy(ls_gravedad);
+	var ls_gravedad = ds_list_create();
+	var _num = collision_circle_list(x,y,radioDist+2000,obj_luna,false,true,ls_gravedad,false)
+	if _num > 0
+	    {
+	    for (var i = 0; i < _num; ++i;)
+	        {
+	        if((ls_gravedad[| i]).orbitando = false)scr_gravedad(ls_gravedad[| i]);
+	        }
+	    }
+	ds_list_destroy(ls_gravedad);
 
-var ls_gravedad = ds_list_create();
-var _num = collision_circle_list(x,y,radioDist+2000,obj_luna,false,true,ls_gravedad,false)
-if _num > 0
-    {
-    for (var i = 0; i < _num; ++i;)
-        {
-        if((ls_gravedad[| i]).orbitando = false)scr_gravedad(ls_gravedad[| i]);
-        }
-    }
-ds_list_destroy(ls_gravedad);
-
-if (instance_exists(obj_nave)){
-	scr_gravedad(obj_nave);
+	if (tipo_planeta = planetas.enemigo and escudo = true)masa = 500; //escudo funciona en el spawner por lo cual no se puede acceder desde aqui.Arreglar
 }
-
-if (tipo_planeta = planetas.enemigo and escudo = true)masa = 500; //escudo funciona en el spawner por lo cual no se puede acceder desde aqui.Arreglar
 #endregion
+
+scr_indicador_planeta(); //indicador planetas
 
 ///Invisible si fuera de vista (Hacer en cámara)
 //Solo se dibujan los planetas dentro de la vista + margen seguridad.
@@ -53,7 +98,7 @@ if (collision_rectangle(__view_get( e__VW.XView, 0 )-d, __view_get( e__VW.YView,
 else visible = false;
 
 
-///sparkles particles
+#region particles sparkles lava
 if(tipo_planeta=planetas.lava){
     repeat(3){
     var angle = random(360);
@@ -67,4 +112,4 @@ if(tipo_planeta=planetas.lava){
     part_emitter_burst(part_sys_lava_sparkles,part_emit_lava_sparkles,part_lava_sparkles,1)
     }
 }
-
+#endregion

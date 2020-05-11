@@ -1,76 +1,56 @@
 {
-    "id": "d434fead-8038-4d93-bc8c-9f0980cd032d",
+    "id": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33",
     "modelName": "GMObject",
     "mvc": "1.0",
     "name": "obj_misil",
     "eventList": [
         {
-            "id": "436a9f21-d616-4d77-8469-4b117d7c61c1",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 0,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
-        },
-        {
-            "id": "be9e345e-a5d8-4b9e-bc04-b9b2e7965724",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 1,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
-        },
-        {
-            "id": "5f9d00d7-114b-41fe-9b46-359023951a0a",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 2,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
-        },
-        {
-            "id": "41b2a96c-6bc9-431a-9e56-5003bb83806f",
+            "id": "c8a11a29-ae68-4fab-8ea5-b0bfc185669d",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 3,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
+            "m_owner": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33"
         },
         {
-            "id": "25943285-9156-4b13-8315-e7f59a0b195e",
+            "id": "30c15070-9fdf-4f2d-9383-cf3186321fd2",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
-            "collisionObjectId": "85aeda5b-d3a3-4e10-a702-db885b1e67a7",
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
+            "eventtype": 0,
+            "m_owner": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33"
         },
         {
-            "id": "2da6a9b2-3570-4860-84c4-cd7dc405770e",
+            "id": "5f522654-fafb-46be-bf33-4410832084ee",
             "modelName": "GMEvent",
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "00000000-0000-0000-0000-000000000000",
             "enumb": 0,
             "eventtype": 8,
-            "m_owner": "d434fead-8038-4d93-bc8c-9f0980cd032d"
+            "m_owner": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33"
+        },
+        {
+            "id": "35d4d762-bd75-480f-8fee-5bd0018fb6a7",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 0,
+            "eventtype": 1,
+            "m_owner": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,
-    "parentObjectId": "00000000-0000-0000-0000-000000000000",
+    "parentObjectId": "4d4e8755-c3f0-4e38-aee2-d5f960ac51ff",
     "persistent": false,
     "physicsAngularDamping": 0.1,
-    "physicsDensity": 0.5,
+    "physicsDensity": 1,
     "physicsFriction": 0.2,
     "physicsGroup": 0,
     "physicsKinematic": false,
@@ -78,9 +58,36 @@
     "physicsObject": false,
     "physicsRestitution": 0.1,
     "physicsSensor": false,
-    "physicsShape": 0,
+    "physicsShape": 1,
     "physicsShapePoints": [
-        
+        {
+            "id": "d41e0e31-99e3-4a6c-89de-6d44c07ed191",
+            "modelName": "GMPoint",
+            "mvc": "1.0",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "id": "772921d9-0c97-42a3-8f99-ce5fb9bafb55",
+            "modelName": "GMPoint",
+            "mvc": "1.0",
+            "x": 2,
+            "y": 0
+        },
+        {
+            "id": "84fbf3d2-561f-451b-887a-6d91e5baa2ec",
+            "modelName": "GMPoint",
+            "mvc": "1.0",
+            "x": 2,
+            "y": 20
+        },
+        {
+            "id": "dd6151c0-26c6-476b-a435-f0c5f9a46121",
+            "modelName": "GMPoint",
+            "mvc": "1.0",
+            "x": 0,
+            "y": 20
+        }
     ],
     "physicsStartAwake": true,
     "properties": null,

@@ -35,16 +35,6 @@
             "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
         },
         {
-            "id": "3d5ff242-1e40-4635-94fe-5c5b363e3fa6",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 1,
-            "eventtype": 2,
-            "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
-        },
-        {
             "id": "e5127485-59a9-4513-afa5-798f1103565f",
             "modelName": "GMEvent",
             "mvc": "1.0",
@@ -80,16 +70,6 @@
             "mvc": "1.0",
             "IsDnD": false,
             "collisionObjectId": "226978d0-02eb-4e9e-8e20-d38af3a64323",
-            "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
-        },
-        {
-            "id": "84922c45-ab33-44fb-99b8-9d64ea2e729d",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "40a90f50-8397-4870-83c2-9a7e67ba6bc7",
             "enumb": 0,
             "eventtype": 4,
             "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
@@ -153,6 +133,16 @@
             "enumb": 0,
             "eventtype": 4,
             "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
+        },
+        {
+            "id": "c7cda8dd-6fd5-41d8-9332-dfd67e76ea25",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "65a34158-dfae-4b8b-9cd7-2e7af527b738",
+            "enumb": 0,
+            "eventtype": 4,
+            "m_owner": "85aeda5b-d3a3-4e10-a702-db885b1e67a7"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
@@ -161,7 +151,7 @@
     "persistent": false,
     "physicsAngularDamping": 1.5,
     "physicsDensity": 0.4,
-    "physicsFriction": 0.4,
+    "physicsFriction": 10,
     "physicsGroup": 0,
     "physicsKinematic": false,
     "physicsLinearDamping": 0,

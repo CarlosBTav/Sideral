@@ -11,17 +11,17 @@ if (instance_exists(obj_nave)){
 	    y += lengthdir_y(mov,dir); 
 		
 	    if(spd > 1)spd-=0.5;
+		
+		//Destruir
+		image_xscale *= 0.95;
+		image_yscale *= 0.95;
+		if(abs(image_xscale) < 0.01)instance_destroy();
     }
 	
-    else if (collision_circle(x,y,obj_nave.sprite_width*1.5,obj_nave, false,true) and !picked){
+    else if (collision_circle(x,y,1000,obj_nave, false,true) and !picked){
 		picked = true;
-        scr_itemPickUp(materiales.coin,5);
+		coins(15)
+		global.combustible ++;
+		global.oxigeno ++;
     }
-}
-
-if(picked){
-	image_xscale *= 0.9;
-	image_yscale *= 0.9;
-	
-	if(abs(image_xscale) < 0.01)instance_destroy();
 }

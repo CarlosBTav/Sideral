@@ -1,3 +1,3 @@
 /// @description restart
-room_restart();
+game_restart();
 new_room = true;

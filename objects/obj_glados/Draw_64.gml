@@ -4,7 +4,8 @@ draw_set_halign(fa_left);
 draw_set_color(c_white);
 
 //draw_text_transformed(30, 60, "fps" + string(fps_real),0.7,0.7,0);
-//draw_text(100,50,"mouse to gui->"+string(device_mouse_x_to_gui(0)));
+
+//draw_text(100,50,"expl->"+string(instance_number(obj_explosion)));
 //draw_text(100,150,"hover->"+string(hovering()));
 
 #endregion

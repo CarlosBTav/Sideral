@@ -1,4 +1,6 @@
 /// @description Randomize y alarma 0 para destruirse
+//Crear los planetas del mapa
+
 alarm[0] = 2; //Eliminar objeto porque ya no es necesario
 var yy,xx;
 randomize();
@@ -17,7 +19,8 @@ enum planetas{
 if (room == rm_menu){
 	for (yy = room_height;yy > 0;yy -= random_range(400,500)){
 	        xx = random_range (0,room_width)
-			planeta = instance_create (xx,yy,obj_planeta);
+			if(!layer_exists(layer_get_id("planetas")))layer_create(100,"planetas");
+			planeta = instance_create_layer(xx,yy,"planetas",obj_planeta);
 	        with (planeta){
 	            image_xscale = random_range(0.4,0.4);
 	            image_yscale = image_xscale;
@@ -37,6 +40,7 @@ if (room == rm_menu){
 }
 
 else if(room = rm_procedural){
+	var planeta;
 	//Planetas aleatorios
 	for (yy = 7000;yy < 85000;yy += random_range(500,2000)){
 	        xx = random_range (8000,room_width-8000)
@@ -68,6 +72,12 @@ else if(room = rm_procedural){
 	    scr_planeta_fixture();
 	    scr_propiedades_planeta(planetas.normal);
 	    scr_attached_planeta();
+	}
+	var platform = instance_create_depth(planeta.x,planeta.y-planeta.radioDist,-10000,obj_platform)
+	with (platform){
+		image_xscale = 3;
+		image_yscale = 2.5;
+		planeta_padre = planeta;
 	}
 
 	//planeta Final

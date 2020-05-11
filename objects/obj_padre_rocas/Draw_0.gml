@@ -21,24 +21,40 @@ if (instance_exists(obj_planeta) or instance_exists(obj_sol)) and (physic = true
 		}
 	}
 
-	dist_comienzo_rojo = planeta.dist_atmosfera; //funciona porque tanto en los planetas como en el sol tenemos esa variable que se llama igual
-	velocidad_max_rojo = 35;
+	var dist_comienzo_rojo = planeta.dist_atmosfera; //funciona porque tanto en los planetas como en el sol tenemos esa variable que se llama igual
+	var velocidad_max_rojo = 40;
 
 	if (dist_planeta < dist_comienzo_rojo){
-	    if (phy_speed >velocidad_max_rojo) velocidad = 1;
-	    else velocidad = phy_speed/velocidad_max_rojo;
+	    var velocidad = phy_speed/velocidad_max_rojo;
+		velocidad = clamp(velocidad,0,1);
 
-		var rojo = (dist_comienzo_rojo-dist_planeta)/400;
-		rojo = clamp(rojo,0,1);
-		rojo *= velocidad; //la velocidad determina el nivel de rojo tanto como la distancia
-	    var color =  make_colour_rgb(rojo*255,0,0);
+		rojo_to = (dist_comienzo_rojo-dist_planeta)/(dist_comienzo_rojo-planeta.radioDist*1.2);//Multiplicamos por 1.2 porque el máximo de rojo lo puede alcanzar antes de llegar al planeta
+		rojo_to = clamp(rojo_to,0,1);
+		rojo_to *= velocidad; //la velocidad determina el nivel de rojo tanto como la distancia	
+	}
+	else rojo_to = 0;
 	
-		//dibujar
-	    draw_set_blend_mode(bm_add);  
-	    draw_sprite_ext(sprite_index,image_index,x,y,image_xscale,image_yscale,image_angle,color,1)    
-	    draw_set_blend_mode(bm_normal);
+	rojo = lerp(rojo,rojo_to,0.1);//Para que no de saltos bruscos el rojo
+	
+	//dibujar
+	shader_set(sh_rojo);
+	shader_set_uniform_f(rojez_uniform,rojo);
+	draw_self();
+	shader_reset();
+		
+	//Shake(Cuando están rojas tiemblan)
+	phy_position_x+=random_range(-7,7)*rojo;
+	phy_position_y+=random_range(-7,7)*rojo;
+		
+	//Chispas cuando están rojas
+	chispas_timer++;
+	if(rojo>.25 and chispas_timer>=room_speed*(.34-rojo/3)){
+		var amount = 4*sprite_width/100
+		chispas(phy_position_x,phy_position_y,amount,sprite_width/2.5)
+		chispas_timer=0;
 	}
 }
+
 
 //Notas:
 /*

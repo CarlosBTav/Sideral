@@ -63,12 +63,32 @@
             "enumb": 1,
             "eventtype": 2,
             "m_owner": "e8934420-fb9d-48e7-bacb-e2830d39aeba"
+        },
+        {
+            "id": "e1f33c1b-54fc-4063-8c09-1fda9807358d",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 0,
+            "eventtype": 8,
+            "m_owner": "e8934420-fb9d-48e7-bacb-e2830d39aeba"
+        },
+        {
+            "id": "a156a7b3-7d86-4a41-9951-c85471aa8f2e",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 2,
+            "eventtype": 2,
+            "m_owner": "e8934420-fb9d-48e7-bacb-e2830d39aeba"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,
     "parentObjectId": "00000000-0000-0000-0000-000000000000",
-    "persistent": false,
+    "persistent": true,
     "physicsAngularDamping": 0.1,
     "physicsDensity": 0.5,
     "physicsFriction": 0.2,

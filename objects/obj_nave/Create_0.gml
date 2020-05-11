@@ -1,32 +1,29 @@
-/// @description nave propiedades
-//physics_world_create(1/17)
+/// @description Propiedades
+__glow_texture = sprite_index;
+global.nave_exists = true;
 
-/*
-hp max= 10
-combustible max = 5
-oxigeno max = 5
-*/
-global.hp_max = 10;
-global.hp=global.hp_max;
-spd=8;
+global.hp_max_ship = 100; //Sin contar la de los mods
+global.hp_max =global.hp_max_ship;
+global.hp=global.hp_max_ship;
+
 global.combustible_max = 5;
 global.combustible = global.combustible_max;          //Es global porque la usa ""obj_datos" en "draw"
-tiempo_consumo_combustible = 15;   //Segundos que tarda
+tiempo_consumo_combustible = 25/global.combustible_max;   //Segundos que tarda en agotarse todo el combustible(Dividido entre cada barra).En Last horizon son 25
 tiempo_recarga_combustible = 3;
 global.oxigeno_max = 5;
 global.oxigeno = global.oxigeno_max;
-tiempo_consumo_oxigeno = 15;
+tiempo_consumo_oxigeno = 40/global.oxigeno_max; //Igual que el tiempo de consumo del combst. El tiempo el Last horizon es de 40 secs + 10 de faint(Lo que le da más intensidad).
 tiempo_recarga_oxigeno = 5;
+
+spd=8;
 humo = false;
 fuerza_ajuste_giro = 15;
 margen_aterrizaje = 20;
-escudo = false;
-escudo_radio = 70;
-escudo_alpha = 0;
-escudo_time = 0; //El tiempo que va a durar el escudo.Al tocar el planeta se recarga y se gasta al salir de él
-escudo_alpha_target = 0;
 
-//Enum modos de control.(*Son globales)(Para referirnos a ellos usamos "control_modes.botones")
+image_index = 0;
+image_speed = 0;
+
+#region MODOS DE CONTROL
 enum control_modes{
 	botones,
 	joystick,
@@ -35,21 +32,41 @@ enum control_modes{
 
 control_modes_array[control_modes.botones] = scr_nave_mov_botones;
 control_modes_array[control_modes.joystick] = scr_nave_mov_joystick;
+#endregion
+
+// MODS
+global.array_active_mods=array_create(0,-1);
+
+#region ARMAS,ESCUDOS
+
+#region Armas
+//Enums declarados en tienda
+global.arma = armas.basic;
+
+disparo_lado = -1; //Varia entre -1,1 y 0 para disparar de la izquierda, derecha o centro respectivamente
+#endregion
+
+#region Escudos
+//Enums declarados en tienda
+shields_obj_array[escudos.basic] = obj_shield_basic;
+shields_obj_array[escudos.reflect] = obj_shield_reflect;
+shields_obj_array[escudos.tutorial] = obj_shield_tutorial;
+
+global.shield = escudos.tutorial;
+#endregion
+
+#endregion
 
 //Para el script de movimiento
-impulso = 400;
-limitev = 50;
+impulso = 380;
 limiteg = 800000;
+max_speed = 30; //0= sin límite. Máximo 40(Debido a las actualizaciones por sec del mundo físico)
 impulsando = false; //Para saber si la nave/el usuario está intentando moverse.
 
 //Disparo
 cooldown = -1;
-cooldown_time = 0.15*room_speed;
-bullet_spd = 50; //Para las NO físicas
-
-
-image_index = 0;
-image_speed = 0;
+cooldown_time_base = 0.16*room_speed;
+bullet_spd = 50;
 
 // control shader flash daño
 flash = 0;
@@ -58,10 +75,10 @@ flash_q = shader_get_uniform(sh_saturation, "Position");
 ///establecer listener para sonidos
 audio_listener_orientation(0,1,0,0,0,1);
 
-/* */
 
 ///Particulas
 #region particulas
+cooldown_chispas = true;
 
 //*************************************Fuego *****************************************
 //crear sistema particulas
@@ -71,10 +88,9 @@ part_system_depth(ps_fuego,layer_get_depth(layer));
 //crear fuego particula
 pt_fuego = part_type_create()
 part_type_sprite(pt_fuego,spr_part_fuego,1,1,0);
-part_type_orientation(pt_fuego,0,359,0,0,0);
 part_type_life(pt_fuego,12,12)
-//part_type_colour3(pt_fuego, c_yellow,c_orange,c_red); 
 part_type_colour3(pt_fuego, c_blue,c_orange,c_red); 
+part_type_size(pt_fuego,1.3,1.4,-0.05,0.02)
 part_type_blend(pt_fuego,1);
 part_type_alpha3(pt_fuego,1,1,0);
 part_type_speed(pt_fuego,6,8,0,0)
@@ -105,25 +121,6 @@ pe_humo = part_emitter_create(ps_humo);
 
 s = 1;
 
-//**********************************Daño nave************************************
-//Particle System
-ps_chispas = part_system_create();
-part_system_depth(ps_chispas,layer_get_depth(layer));
-
-//Particle
-pt_chispas = part_type_create();
-//part_type_sprite(pt_humo,spr_humo,false,false,false);
-part_type_shape(pt_chispas,pt_shape_disk);
-part_type_scale(pt_chispas,0.5,0.5);
-part_type_size(pt_chispas,0.7,1.5,-.05,0);
-part_type_alpha2(pt_chispas,1,.5);
-part_type_colour2(pt_chispas,c_yellow,c_red);
-part_type_life(pt_chispas,room_speed/1.5,room_speed/1.8);
-part_type_blend(pt_chispas,false);
-
-//Particle Emitter
-pe_chispas = part_emitter_create(ps_chispas);
-
 //***********************************Salpicaduras agua: ***************************************
 //variables
 dist_min_to_spawn_part = 500;
@@ -148,13 +145,15 @@ part_type_gravity(pt_water_splash, 0, 0);
 pe_water_splash = part_emitter_create(ps_water_splash);
 #endregion
 
-/* */
+
 ///variables inicio
 stick_planeta = false;
 angulo_nuevo = true;
 over_water = false;
+fading_por_asfixia = false;
+cooldown_damage = 0;
 
-landed = false;
+landed = false; //Si landed =2 es que está sobre una plataforma y para las comprobaciones sigue funcionando como verdadero si es más de uno.
 
 texSol = false;
 texEnemy = false;
@@ -165,3 +164,7 @@ activado = true; //Se usa dentro del step: si está cerca de planeta
 outlimit = 250; //Para el step event 8 (fuera de mapa)
 
 scr_input();
+
+//Datos para guardar al pausar
+phy_spdx = 0;
+phy_spdy = 0;

@@ -1,4 +1,5 @@
 /// @description Explosion y GameOver
-instance_create(x,y,obj_explosion);
+
+explosion(x,y,10);
 screenshake(10,0.1);
-instance_create(x-3000,y-3000,obj_pato);
+scr_text("¿¿¿오리 가메???")

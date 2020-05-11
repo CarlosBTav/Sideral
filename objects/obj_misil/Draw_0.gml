@@ -1,4 +1,4 @@
 /// @description cola
-draw_trail(50,25,c_red,-1,1,.5)
+draw_trail(50,25,c_purple,-1,1,.2)
 draw_self(); 
 

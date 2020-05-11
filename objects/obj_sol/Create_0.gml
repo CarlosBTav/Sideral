@@ -5,7 +5,6 @@ indicadorExists = 0;
 phy_angular_velocity = 2.5;
 image_speed = 0;
 dead =false;
-distancia_sol = 0;
 
 radioDist = 680 * image_xscale;
 dist_atmosfera = radioDist + 800*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del sol

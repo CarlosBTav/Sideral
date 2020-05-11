@@ -1,0 +1,3301 @@
+{
+    "id": "92e9b25a-5377-4ef4-b0d7-3548f7382cd4",
+    "modelName": "GMProject",
+    "mvc": "1.0",
+    "IsDnDProject": false,
+    "configs": [
+        
+    ],
+    "option_ecma": false,
+    "parentProject": {
+        "id": "cdfe6231-8453-4c05-98b7-ec2ce4a9ccff",
+        "modelName": "GMProjectParent",
+        "mvc": "1.0",
+        "alteredResources": [
+            {
+                "Key": "ed6a955d-5826-4f98-a450-10b414266c27",
+                "Value": {
+                    "configDeltas": [
+                        "inherited"
+                    ],
+                    "id": "8ed5cf91-ba31-48c3-98d7-6f6a5f6cecb5",
+                    "resourcePath": "options\\main\\options_main.yy",
+                    "resourceType": "GMMainOptions"
+                }
+            }
+        ],
+        "hiddenResources": [
+            
+        ],
+        "projectPath": "${base_project}"
+    },
+    "resources": [
+        {
+            "Key": "0047a469-7320-42ab-8419-4e0082ac550e",
+            "Value": {
+                "id": "3353ed7a-7f0e-4eec-b5e4-6def47d1adb9",
+                "resourcePath": "views\\0047a469-7320-42ab-8419-4e0082ac550e.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "00ef4c59-4f99-446a-b8d8-854a5e641008",
+            "Value": {
+                "id": "e19b5e3e-2070-4e37-bb49-9691c42513b1",
+                "resourcePath": "objects\\obj_shield_tutorial\\obj_shield_tutorial.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "01c8d2a8-a052-457e-92ae-f87385820a48",
+            "Value": {
+                "id": "a31b8669-ef46-4d29-a3a6-7ba465495a31",
+                "resourcePath": "sprites\\spr_settings\\spr_settings.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "028161b9-d9db-4592-98d7-aa25ba7048dc",
+            "Value": {
+                "id": "3982ea2b-c283-4f38-8c41-5933e9421115",
+                "resourcePath": "sounds\\snd_swipe\\snd_swipe.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "0307dfa0-3bf5-45ae-92ae-4a3303b3fe68",
+            "Value": {
+                "id": "c96f74d2-6f94-4c4a-b299-bd384d34f55e",
+                "resourcePath": "objects\\obj_transition\\obj_transition.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "03164af0-b13f-42c7-b260-226b0565b2b5",
+            "Value": {
+                "id": "ffe184e8-6653-46c3-842b-bcbbf670d42a",
+                "resourcePath": "scripts\\comprar_mejora\\comprar_mejora.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "03645afd-d1df-495d-b572-32217e8dd036",
+            "Value": {
+                "id": "493d4f15-3866-451b-8e27-5cdd3f339306",
+                "resourcePath": "scripts\\npc_mov_wave\\npc_mov_wave.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "03b6a3fb-e75d-48c3-b54f-452af509ce1c",
+            "Value": {
+                "id": "b4bf0143-fa49-4bf6-9bea-85db25051f71",
+                "resourcePath": "scripts\\screenshake\\screenshake.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "054848d2-37c8-4914-a51c-8a564dc258d2",
+            "Value": {
+                "id": "b37f26f8-9e84-4880-82a6-6acb2b919e0a",
+                "resourcePath": "scripts\\scr_glow\\scr_glow.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "05c1e453-7788-463c-9a35-c2d611d269d0",
+            "Value": {
+                "id": "a08b2930-27ed-438f-808a-06a4cf628a00",
+                "resourcePath": "sprites\\spr_bala_npc\\spr_bala_npc.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "067ba500-0754-4d41-a968-51285cb979dd",
+            "Value": {
+                "id": "79ee3397-f1f9-4847-aa84-e4ce7b948260",
+                "resourcePath": "objects\\obj_arbol_seco\\obj_arbol_seco.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "072bcde9-7699-40a6-bf94-7fe6814e58b8",
+            "Value": {
+                "id": "a08b8688-228f-41f4-ac94-bcb48c9319aa",
+                "resourcePath": "views\\072bcde9-7699-40a6-bf94-7fe6814e58b8.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "07ae5c2e-6da9-4442-90f9-9e0bda47765a",
+            "Value": {
+                "id": "ffaa8919-4aa9-4b06-979a-c6eb4fc0eccf",
+                "resourcePath": "sprites\\spr_hard_mountains\\spr_hard_mountains.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "084ab935-4657-4e71-81a6-6854187c2ac7",
+            "Value": {
+                "id": "d49965e6-178d-4146-9483-d932975a891a",
+                "resourcePath": "views\\084ab935-4657-4e71-81a6-6854187c2ac7.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "08736ec4-eef9-49c9-b32a-b0280a0c1de5",
+            "Value": {
+                "id": "3d5c0227-e9c3-4708-ad0f-e858c30c6796",
+                "resourcePath": "views\\08736ec4-eef9-49c9-b32a-b0280a0c1de5.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "08e81c07-2095-4683-a76f-a81db6d1ba41",
+            "Value": {
+                "id": "8dc41fb9-9488-459e-bd4b-7c55e2363d0a",
+                "resourcePath": "views\\08e81c07-2095-4683-a76f-a81db6d1ba41.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "0953502e-8188-486e-b674-941e42cf5f03",
+            "Value": {
+                "id": "5290a905-5f00-4eeb-81af-052d69a88552",
+                "resourcePath": "sprites\\spr_boton_colonizar\\spr_boton_colonizar.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "09b4a6e4-3d37-4dab-83a5-fee33e7d7f94",
+            "Value": {
+                "id": "e350c527-7527-41e8-a297-38c5f2818b48",
+                "resourcePath": "views\\09b4a6e4-3d37-4dab-83a5-fee33e7d7f94.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "09b7bb69-f342-4c4a-b978-09b6fad15d5b",
+            "Value": {
+                "id": "0585fbea-bf8f-45a0-899d-624a50ae1c93",
+                "resourcePath": "objects\\obj_GameOver\\obj_GameOver.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "09c9753e-1d1b-4a00-950d-50aaf084a697",
+            "Value": {
+                "id": "9e202f79-56b5-426d-95f6-b2d9491e6f69",
+                "resourcePath": "views\\09c9753e-1d1b-4a00-950d-50aaf084a697.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "0b5544e9-11d8-4bc8-9089-add1acc07cd1",
+            "Value": {
+                "id": "cf770243-e943-4d18-b9c0-1e6101070639",
+                "resourcePath": "views\\0b5544e9-11d8-4bc8-9089-add1acc07cd1.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "0c2f3834-c376-49c3-a1b2-e459d5eb8a51",
+            "Value": {
+                "id": "2e44e814-e881-42f7-8af2-2fb754a188ef",
+                "resourcePath": "sprites\\spr_roca_pick_up\\spr_roca_pick_up.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "0cd48d13-c459-42cf-86ff-b35d0eea7561",
+            "Value": {
+                "id": "6f0056ae-0f6c-43b9-928d-02f26d88d076",
+                "resourcePath": "sprites\\stars\\stars.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "0cfac94d-d08b-4e94-8708-bfc12601097a",
+            "Value": {
+                "id": "40d3cd72-9760-4846-a66e-af667fc6a152",
+                "resourcePath": "scripts\\shop_obj\\shop_obj.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "0d26c0d5-bbef-4a77-a843-a3ef2dd47888",
+            "Value": {
+                "id": "aab7227a-9289-4944-8348-aa73535f63c4",
+                "resourcePath": "sprites\\spr_mountains\\spr_mountains.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "0d2cd6d9-a613-4ea4-9871-35e2772a1b64",
+            "Value": {
+                "id": "367229d3-0ee1-443c-adfa-bd75e96d0853",
+                "resourcePath": "objects\\obj_volcan\\obj_volcan.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "0e3dead3-a5ce-4021-a45f-b2edf41c1982",
+            "Value": {
+                "id": "19bfbf07-b46a-49c5-a62b-7ff5d3c9dd01",
+                "resourcePath": "views\\0e3dead3-a5ce-4021-a45f-b2edf41c1982.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "0e8567a0-e4c9-407d-95e2-95f06a69e8ba",
+            "Value": {
+                "id": "1e7d78f1-43c5-4ba8-bccd-7e18c6137351",
+                "resourcePath": "sprites\\spr_cuadricula_larga\\spr_cuadricula_larga.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "0e9610f5-b2bb-4195-ad54-87132ecd7ffb",
+            "Value": {
+                "id": "12c3362d-b85f-44c9-ab06-7c6dcd1f16ee",
+                "resourcePath": "scripts\\draw_trail\\draw_trail.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "0eb80d57-abde-40ae-ad33-6cd159bde0b1",
+            "Value": {
+                "id": "16f241d1-4923-4b5c-a53b-27a067776ee6",
+                "resourcePath": "objects\\obj_gui_boton_a\\obj_gui_boton_a.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "0f81441e-1379-4b32-ac1d-7ad453b91051",
+            "Value": {
+                "id": "de4b263f-1ca6-4c99-a37b-113f8ed0b771",
+                "resourcePath": "scripts\\pausa\\pausa.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "112a6f79-80d0-4412-a94d-cb2912e108b6",
+            "Value": {
+                "id": "29b1bf1d-7c3a-463f-ac03-4008fa127055",
+                "resourcePath": "objects\\obj_menu_pausa\\obj_menu_pausa.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "118ea710-4e06-4ae8-82c2-c7b9d94c966c",
+            "Value": {
+                "id": "4b149d47-a66f-43f7-bd56-f2fa228cc7f5",
+                "resourcePath": "views\\118ea710-4e06-4ae8-82c2-c7b9d94c966c.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "13a8251a-69ab-46a0-b0ae-706c55022d6b",
+            "Value": {
+                "id": "81027a01-576a-40f6-9b5d-7c4373a105e4",
+                "resourcePath": "extensions\\extension_minimapa\\extension_minimapa.yy",
+                "resourceType": "GMExtension"
+            }
+        },
+        {
+            "Key": "13b405ff-ce2c-4048-99b3-c7e78cac0f7c",
+            "Value": {
+                "id": "0322e069-bbb2-48eb-83b5-55ea2680f5f5",
+                "resourcePath": "views\\13b405ff-ce2c-4048-99b3-c7e78cac0f7c.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "13d0d1e2-da8f-4d83-9d7c-be5a218702c7",
+            "Value": {
+                "id": "61558699-3faa-40db-b3f1-4ec347aa5d22",
+                "resourcePath": "views\\13d0d1e2-da8f-4d83-9d7c-be5a218702c7.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "14c5dc04-30a4-4dd0-9a4d-b38ef6bd87ca",
+            "Value": {
+                "id": "279428a1-d11a-461b-9fad-89e7a16b5b59",
+                "resourcePath": "views\\14c5dc04-30a4-4dd0-9a4d-b38ef6bd87ca.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "158b9c83-09a1-426a-b721-be301aec3e0a",
+            "Value": {
+                "id": "74f9b6b4-b49c-42d0-85a8-20a37ab132dd",
+                "resourcePath": "objects\\obj_shield_reflect\\obj_shield_reflect.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "1641baf6-082c-4803-9fae-ca2dab4ea0cf",
+            "Value": {
+                "id": "0f24a504-0c2f-4de5-9bd7-36c6099b1e09",
+                "resourcePath": "objects\\obj_gui_boton_b\\obj_gui_boton_b.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "16497590-c1b9-4efa-bcc4-26e1ac6965c2",
+            "Value": {
+                "id": "1e2a831f-b019-4659-9024-7e3abdfc936a",
+                "resourcePath": "scripts\\scr_hit_escudo\\scr_hit_escudo.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "1682bbe2-bcb6-4ebc-9c3e-42cccedaebbd",
+            "Value": {
+                "id": "e5762670-a778-44c1-b9b4-8a4e368f2567",
+                "resourcePath": "scripts\\@__view_get\\__view_get.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "1800ac42-9895-4a91-bf60-81086112055d",
+            "Value": {
+                "id": "b02edc17-7935-4fe1-93c3-d3e4af4eac93",
+                "resourcePath": "sprites\\spr_planeta\\spr_planeta.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "195d295a-72c7-4b88-90a4-940b1f4efcee",
+            "Value": {
+                "id": "49e35e71-73af-4155-9bda-df6578fa3a57",
+                "resourcePath": "sprites\\spr_agujeroNegro\\spr_agujeroNegro.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "19ad3d9d-ae66-44c3-a466-1216b1ce8a33",
+            "Value": {
+                "id": "b03917b5-beab-40e4-9ce8-33d22918dfd7",
+                "resourcePath": "objects\\obj_misil\\obj_misil.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "19cd9de6-a306-40e6-9d4c-1479c2bfd133",
+            "Value": {
+                "id": "848832f8-2407-4657-8e2c-54f9728cded2",
+                "resourcePath": "objects\\obj_explosion_control\\obj_explosion_control.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "1b374f8c-a211-456d-aeb8-3f64f75bd8d4",
+            "Value": {
+                "id": "60eec01f-181d-4ba3-b6ad-e1e8611964d2",
+                "resourcePath": "views\\1b374f8c-a211-456d-aeb8-3f64f75bd8d4.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "1b4301d0-7641-4767-af1e-59609eb1627f",
+            "Value": {
+                "id": "4000dfd2-2801-4cc2-bc20-7cdaceaf8331",
+                "resourcePath": "objects\\obj_gui_flecha\\obj_gui_flecha.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "1c5301ee-4d7c-4210-b31b-58d3c1849a5f",
+            "Value": {
+                "id": "ec65f50a-661b-4a61-a237-62284b6ad0fb",
+                "resourcePath": "sprites\\spr_replay\\spr_replay.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "1c54907a-8576-4b6d-88da-5ed58bdb746f",
+            "Value": {
+                "id": "ff337ebe-30bf-4502-88dd-40c276050c89",
+                "resourcePath": "scripts\\dif_angulo\\dif_angulo.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "1d5cd165-b7e4-41e3-b03b-2298ac1c765a",
+            "Value": {
+                "id": "3eaace24-bee6-45a6-8d58-8e6debb42b0c",
+                "resourcePath": "views\\1d5cd165-b7e4-41e3-b03b-2298ac1c765a.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "1e24adb4-8560-4014-b5b8-ee2777d5d3b8",
+            "Value": {
+                "id": "ea2581dc-c371-4180-8f4c-bb35cb87c741",
+                "resourcePath": "scripts\\scr_text\\scr_text.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "1e7e2e42-096c-41e4-baed-89468df27d46",
+            "Value": {
+                "id": "712d2830-a0fa-40f5-8f28-fa04296ac9a3",
+                "resourcePath": "objects\\obj_roca_grande\\obj_roca_grande.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "1f8f1c94-26b1-454c-a332-d8cc0ce614b3",
+            "Value": {
+                "id": "4ae96d17-4c5e-4e05-aef9-f7b66bf72dd5",
+                "resourcePath": "views\\1f8f1c94-26b1-454c-a332-d8cc0ce614b3.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "20772e2e-0e2d-4696-a086-033daebd6aa6",
+            "Value": {
+                "id": "6c423f87-3ae5-4e7c-8569-68fba632b3b0",
+                "resourcePath": "views\\20772e2e-0e2d-4696-a086-033daebd6aa6.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "211c1b6c-0375-4a2c-b4dd-f0b89ac44ed5",
+            "Value": {
+                "id": "e53c9c96-ad52-41eb-8310-6c44465005c6",
+                "resourcePath": "scripts\\draw_in_planet\\draw_in_planet.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "218e5460-8467-4502-accd-6c05675cb56e",
+            "Value": {
+                "id": "77d6eabb-43e5-4267-a2f9-906d0bc593a5",
+                "resourcePath": "sprites\\spr_icon_gun_basic\\spr_icon_gun_basic.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "21c68e1d-cbe4-4242-937a-56ac99e97a0b",
+            "Value": {
+                "id": "52b0348e-0c79-4598-aa54-0379d0917d58",
+                "resourcePath": "rooms\\rm_nivel_1\\rm_nivel_1.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "21f04136-3013-41c2-91ef-256b37f807ac",
+            "Value": {
+                "id": "0e9d0156-65f3-43fb-9fc3-b281b5457c05",
+                "resourcePath": "scripts\\scr_nave_mov_joystick\\scr_nave_mov_joystick.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "226978d0-02eb-4e9e-8e20-d38af3a64323",
+            "Value": {
+                "id": "8b4c930a-39fc-4f53-bea5-f5d85aeaa07b",
+                "resourcePath": "objects\\obj_monte\\obj_monte.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "22e0f4b6-ab59-4792-bc72-741fd69b8cc6",
+            "Value": {
+                "id": "54bd023b-3f66-43f9-90a1-73967b83a20e",
+                "resourcePath": "scripts\\@instance_create\\instance_create.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "23541470-300c-4cc6-8ee5-a743e7068080",
+            "Value": {
+                "id": "03ae1430-e86d-4759-912e-7220724350e9",
+                "resourcePath": "sounds\\snd_colonizacion\\snd_colonizacion.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "23a29884-9dc2-40d4-b1b2-af60828c4fb7",
+            "Value": {
+                "id": "eb40e2a2-2262-44cd-8c7f-991559e6aeee",
+                "resourcePath": "scripts\\explosion\\explosion.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "255498ea-f6af-446a-9167-da9a664f6d07",
+            "Value": {
+                "id": "547356b7-5b37-4ca7-8518-036cc417ee1e",
+                "resourcePath": "sounds\\snd_click\\snd_click.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "26566cfd-baf0-4e8f-9644-c95351469b14",
+            "Value": {
+                "id": "9e95e8c4-bf93-403c-aa6a-77804b085509",
+                "resourcePath": "sprites\\spr_plantar_bandera\\spr_plantar_bandera.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "2740dcb5-9e4c-47e2-a8c1-9b7bbd7eb59d",
+            "Value": {
+                "id": "86281d95-1e61-419d-a88f-f4ca78188f67",
+                "resourcePath": "sprites\\spr_part_fuego\\spr_part_fuego.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "276432e1-cc26-4e77-9d1c-82f95dcd0b0b",
+            "Value": {
+                "id": "e7ae458e-5f4a-423a-999c-92b5db02a49b",
+                "resourcePath": "objects\\obj_npc_padre\\obj_npc_padre.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "27bd50ff-3969-410d-b1df-9d43c1fa7db3",
+            "Value": {
+                "id": "3a78930c-ef9f-4bc5-8426-10da70632551",
+                "resourcePath": "sprites\\spr_roca_grande\\spr_roca_grande.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "281afd05-8ffc-4c4c-97fa-b3263f7c8cc8",
+            "Value": {
+                "id": "54afeae3-f1d0-40b0-9547-4c527347c6b6",
+                "resourcePath": "views\\281afd05-8ffc-4c4c-97fa-b3263f7c8cc8.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "28723dab-58c9-4721-ad74-309ce6e093b6",
+            "Value": {
+                "id": "fb3c3f06-6b7c-4a9f-988b-86ebacb140d2",
+                "resourcePath": "sprites\\spr_bala_hit\\spr_bala_hit.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "28e9fe1c-5abf-40b8-8a93-0e779ed781ab",
+            "Value": {
+                "id": "56cf6002-223d-4e17-805c-a154dda14eb1",
+                "resourcePath": "views\\28e9fe1c-5abf-40b8-8a93-0e779ed781ab.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "29d7d77e-cca3-4dfe-9d75-44e1c6ccc5d6",
+            "Value": {
+                "id": "ef79fbaf-0129-4642-86ff-53dfe4eec708",
+                "resourcePath": "scripts\\npc_onscreen\\npc_onscreen.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "2abab141-6ab8-4920-a5f1-1b0a38c9b8a7",
+            "Value": {
+                "id": "72e66e7d-5eed-42b2-9162-bb94e5ad1705",
+                "resourcePath": "views\\2abab141-6ab8-4920-a5f1-1b0a38c9b8a7.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "2b6ead4c-e742-4ded-92ac-344ea7b32d47",
+            "Value": {
+                "id": "9c7c968d-5dd5-41bf-99f0-0604ef165c95",
+                "resourcePath": "objects\\obj_npc_waver\\obj_npc_waver.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "2b7cafab-f87e-4a55-8755-81177a383a53",
+            "Value": {
+                "id": "c96e15c5-6966-41aa-a49b-156f601b4a63",
+                "resourcePath": "sprites\\spr_dinero\\spr_dinero.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "2bcbb649-70c0-40ad-86d9-69dc4c6f53ad",
+            "Value": {
+                "id": "a99ff6a3-834e-4685-84e1-79d7e03d6fe2",
+                "resourcePath": "views\\2bcbb649-70c0-40ad-86d9-69dc4c6f53ad.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "2c7a3a43-1d59-43d3-a0ec-c3355d19be80",
+            "Value": {
+                "id": "808e1a7d-2c84-4150-96e0-959af6c9b856",
+                "resourcePath": "sounds\\snd_explosion_fuerte\\snd_explosion_fuerte.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "2d4e4be6-5ff9-42b9-a439-0c30eb0ce739",
+            "Value": {
+                "id": "3447a856-9536-4ecd-aa47-3962c5bb20b1",
+                "resourcePath": "views\\2d4e4be6-5ff9-42b9-a439-0c30eb0ce739.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "2e0b158e-3920-45f9-9061-14095acdbe9a",
+            "Value": {
+                "id": "e00c132b-5a73-443f-88cf-c08ae69b2147",
+                "resourcePath": "objects\\obj_bala\\obj_bala.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "2e37aec7-4a56-4b26-b065-0b80bbb15346",
+            "Value": {
+                "id": "99801953-14b2-4911-a173-532b54bf4ae5",
+                "resourcePath": "objects\\obj_combate_cerrado\\obj_combate_cerrado.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "2f985682-d873-474b-be2d-e2f3c419d7e1",
+            "Value": {
+                "id": "76181c0c-9723-457a-8600-92c3a3f49e84",
+                "resourcePath": "scripts\\@action_kill_object\\action_kill_object.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "2fd5859d-8832-4fa0-8b9d-730c65320441",
+            "Value": {
+                "id": "0ea485c1-4f7d-46f6-9188-5be39804bf6d",
+                "resourcePath": "objects\\obj_bott_joystick_mode\\obj_bott_joystick_mode.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "30b9eca3-e056-41da-b86c-18288c36e06c",
+            "Value": {
+                "id": "cb2a718a-b6fa-422e-b49f-89411a54e086",
+                "resourcePath": "objects\\obj_padre_rocas\\obj_padre_rocas.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "31dffcff-ed66-45fc-b2a1-b4730758a3d8",
+            "Value": {
+                "id": "14630b67-fc38-4efc-8010-59d3b90d1bd9",
+                "resourcePath": "scripts\\scr_nave_mov_joystick_solo\\scr_nave_mov_joystick_solo.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "3281d84f-3cf9-42a5-bf8b-b654a8a312c3",
+            "Value": {
+                "id": "9498463e-8b6f-461c-bb43-6c970e48debc",
+                "resourcePath": "sprites\\spr_configuracion\\spr_configuracion.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "328c31c8-3ef5-43a0-ad31-70d9c7d28125",
+            "Value": {
+                "id": "6ff267f8-4156-48b8-af9b-3e8a99045ff0",
+                "resourcePath": "sounds\\snd_propulsion\\snd_propulsion.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "32e22ddc-cacc-496a-b03b-2c159132c967",
+            "Value": {
+                "id": "d7fc179c-1248-4701-86fe-0677608bd274",
+                "resourcePath": "views\\32e22ddc-cacc-496a-b03b-2c159132c967.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3379d27f-7109-456d-8b79-2ef7ed3e03de",
+            "Value": {
+                "id": "d0f51402-24bd-449a-bdc9-6bc0902745a0",
+                "resourcePath": "sprites\\spr_gui_separador\\spr_gui_separador.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "344cc625-2551-4d48-b85a-17cbf4a4003e",
+            "Value": {
+                "id": "bb78d645-84ef-48d4-b695-39d4e4aa7040",
+                "resourcePath": "sprites\\spr_icon_shield_reflect\\spr_icon_shield_reflect.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "359a3db2-5031-46c9-8b56-6667d53bd868",
+            "Value": {
+                "id": "39402a5b-d82f-4c36-90af-7c0e3f0c5c50",
+                "resourcePath": "rooms\\rm_tienda\\rm_tienda.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "36313020-4526-451b-bbc5-97fad412d412",
+            "Value": {
+                "id": "c6b159bc-4d7f-4c5b-a11b-ac63aa76c4bc",
+                "resourcePath": "scripts\\debug\\debug.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "3679015a-8066-48eb-bfba-81b4db0cefd4",
+            "Value": {
+                "id": "faf10aa1-17d9-4610-8a15-92a87a9a2362",
+                "resourcePath": "objects\\obj_GUI\\obj_GUI.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "36d991d9-7325-4a1c-b6ab-7901c819f3fd",
+            "Value": {
+                "id": "52e00145-50cb-427f-bd7e-013fda9f57e1",
+                "resourcePath": "views\\36d991d9-7325-4a1c-b6ab-7901c819f3fd.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3700f138-5544-45e6-bf25-bc14d8ce57c6",
+            "Value": {
+                "id": "96597052-3130-4bfc-8811-58314ce26fe9",
+                "resourcePath": "rooms\\inicializar\\inicializar.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "37af8b6f-0fe0-433d-b13a-7a212c620de4",
+            "Value": {
+                "id": "5913924c-23b5-48db-ba39-bb523ea4e92a",
+                "resourcePath": "views\\37af8b6f-0fe0-433d-b13a-7a212c620de4.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "389dd1e5-8421-400f-953f-41850177fb3e",
+            "Value": {
+                "id": "6c7e1c7d-c940-4a49-b2e2-77be61df9288",
+                "resourcePath": "views\\389dd1e5-8421-400f-953f-41850177fb3e.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3a714aeb-817c-4acf-a552-d6c74ec4ce6c",
+            "Value": {
+                "id": "556ccb6d-05d5-465d-a3e9-c43cd64da857",
+                "resourcePath": "scripts\\cycle\\cycle.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "3a9711cf-1a85-4a46-93e5-6bcec759e3b4",
+            "Value": {
+                "id": "ff2dac97-f172-44a9-a88e-894fea60398c",
+                "resourcePath": "objects\\obj_mineral\\obj_mineral.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "3c334e51-dde0-474e-bc84-a52be6a789cc",
+            "Value": {
+                "id": "d34680f5-3dd9-4820-97d0-952ff2c09a24",
+                "resourcePath": "scripts\\scr_indicador_planeta\\scr_indicador_planeta.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "3cc215b9-ea54-46f9-84a1-2be16b1bb9a3",
+            "Value": {
+                "id": "0500b573-4553-4c0e-8ade-43c6275b2dbc",
+                "resourcePath": "views\\3cc215b9-ea54-46f9-84a1-2be16b1bb9a3.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3d5a69f1-56ed-4e4e-97cb-6c9732f727e0",
+            "Value": {
+                "id": "a8a43760-49e9-4ee5-85c1-0b040865667f",
+                "resourcePath": "views\\3d5a69f1-56ed-4e4e-97cb-6c9732f727e0.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3e01ab17-0844-4e77-8391-e58807c36340",
+            "Value": {
+                "id": "2b067924-a902-4ebb-9862-7e7b20a7b2b2",
+                "resourcePath": "sounds\\snd_sun\\snd_sun.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "3e1cf28d-79fc-4fbd-90e1-69de57a0d787",
+            "Value": {
+                "id": "738cd03b-ec8a-470c-bfad-ecf2d42cb8f3",
+                "resourcePath": "objects\\obj_nivel_1\\obj_nivel_1.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "3e6eb9e3-8bf6-4546-9291-ece0e99b6981",
+            "Value": {
+                "id": "a3cbed84-05dd-49c9-921c-34469b56bb47",
+                "resourcePath": "views\\3e6eb9e3-8bf6-4546-9291-ece0e99b6981.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3ea6582b-afef-4423-b314-2940da2b94e5",
+            "Value": {
+                "id": "2b1a9356-909f-44d2-aa89-ec743a6f3983",
+                "resourcePath": "views\\3ea6582b-afef-4423-b314-2940da2b94e5.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "3ec18d75-b807-4b46-bf16-8d39ee49b1d3",
+            "Value": {
+                "id": "4be06ee1-b259-447a-9f5f-ec69be66566f",
+                "resourcePath": "sprites\\spr_explosion_particle1\\spr_explosion_particle1.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "3f21766a-a19d-48f2-8980-599ecb0027f2",
+            "Value": {
+                "id": "2877fb9c-8310-4f2a-8b54-32efd424f1fe",
+                "resourcePath": "sprites\\spr_barra\\spr_barra.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "3f3023ea-9e08-4e2a-858a-282b07101a42",
+            "Value": {
+                "id": "bcd4ce9e-b9b1-40c5-aef0-744eeffe6cf7",
+                "resourcePath": "sprites\\spr_titulo\\spr_titulo.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "3f7a7500-bc16-4028-b7f2-4e4605c0e361",
+            "Value": {
+                "id": "a88df86f-b9b9-47f5-9fc1-d7b07b32e38d",
+                "resourcePath": "objects\\obj_pato\\obj_pato.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "3f9c0074-6eaa-426a-a824-05356d2ddf3e",
+            "Value": {
+                "id": "fa220a5d-076e-44f0-9c89-737c78e50a68",
+                "resourcePath": "scripts\\scr_landing\\scr_landing.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "3fb63eca-5fc3-415a-8039-360bc5ec65fb",
+            "Value": {
+                "id": "2832d623-80fc-4314-b220-8a64a37c570c",
+                "resourcePath": "sprites\\spr_arbusto\\spr_arbusto.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "400b4f66-63bb-4f92-af5f-23f7d757ff53",
+            "Value": {
+                "id": "0d8591f1-d1ff-448d-877a-63b01d51df45",
+                "resourcePath": "objects\\obj_boton_menu\\obj_boton_menu.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "403a28c0-9da6-44b0-90eb-4807cd1e59d8",
+            "Value": {
+                "id": "06e7db95-faee-48ca-a6fd-0bbec1596e0d",
+                "resourcePath": "objects\\obj_indicador_planetas\\obj_indicador_planetas.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "40a90f50-8397-4870-83c2-9a7e67ba6bc7",
+            "Value": {
+                "id": "1f563af1-687c-4861-a994-138b874bdcb4",
+                "resourcePath": "objects\\obj_bala_enemiga\\obj_bala_enemiga.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "40f5438b-a399-4014-80dd-4bd3694a94ea",
+            "Value": {
+                "id": "a5ead278-cd5f-4a7f-a834-76c292e03761",
+                "resourcePath": "views\\40f5438b-a399-4014-80dd-4bd3694a94ea.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "4169f47e-d8aa-4105-bfac-e793ad8846cf",
+            "Value": {
+                "id": "0d7cbb87-2059-43dc-9bea-58b19a98b9b9",
+                "resourcePath": "sounds\\snd_click_inicio\\snd_click_inicio.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "41e39854-d391-42ad-a3fe-c47c55190f44",
+            "Value": {
+                "id": "2d34c6f0-8499-45ee-8801-765a74eea665",
+                "resourcePath": "scripts\\combate_cerrado\\combate_cerrado.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "43f5cd84-f682-40cc-9017-961c3395bf61",
+            "Value": {
+                "id": "304b86a0-54fd-4cb2-bd2a-3a0af6cccebf",
+                "resourcePath": "objects\\obj_botones_control_DESUSO\\obj_botones_control_DESUSO.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "445ffbff-c76c-4773-a9a1-1d6efd8186bc",
+            "Value": {
+                "id": "571444e9-f28a-41bb-8299-ca6834464932",
+                "resourcePath": "scripts\\abrir_portal\\abrir_portal.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "45108878-3617-43ef-82b6-1ec5d21dba5f",
+            "Value": {
+                "id": "7699de6c-f356-441b-8c32-d944bf5adf22",
+                "resourcePath": "objects\\obj_draw_Back5\\obj_draw_Back5.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "45c39e4a-419a-4567-bdc9-eb21133b4618",
+            "Value": {
+                "id": "1f8e6e0c-6d44-46fe-b3d6-bc0043c10f1d",
+                "resourcePath": "notes\\compatibility_report_010119_20020727.yy",
+                "resourceType": "GMNotes"
+            }
+        },
+        {
+            "Key": "45e38dd8-f280-4fcc-a176-c99ea9c1055b",
+            "Value": {
+                "id": "cad2dd32-38d5-4f55-81dd-cbc6b5dc6b4e",
+                "resourcePath": "sprites\\spr_nave\\spr_nave.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "4607b883-c3ec-40c3-aa29-4c0c311ea39c",
+            "Value": {
+                "id": "31937b78-a36b-4ede-a7ed-8b2449bc1fd9",
+                "resourcePath": "objects\\obj_menu_tienda\\obj_menu_tienda.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "4815d107-c802-44ba-840e-c12eafe79db2",
+            "Value": {
+                "id": "1f9474a5-98b6-4c7d-a892-5a0be419d228",
+                "resourcePath": "views\\4815d107-c802-44ba-840e-c12eafe79db2.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "48633dbb-66cd-4436-aebb-109a3cb998c6",
+            "Value": {
+                "id": "c9a30b55-e57f-4e56-a62f-ad54393a9856",
+                "resourcePath": "objects\\obj_bala_padre\\obj_bala_padre.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "4a63ef89-9970-4714-86f9-8ff68f343cf8",
+            "Value": {
+                "id": "d28a9cb3-834a-4b28-98af-f775a22bf550",
+                "resourcePath": "views\\4a63ef89-9970-4714-86f9-8ff68f343cf8.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "4d4e8755-c3f0-4e38-aee2-d5f960ac51ff",
+            "Value": {
+                "id": "c1277fc2-3d9c-4bf0-8ab6-4e02f94793da",
+                "resourcePath": "objects\\obj_bala_npc_padre\\obj_bala_npc_padre.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "4d92b5da-9943-4142-8c8d-9a4597584e72",
+            "Value": {
+                "id": "3ebb2b45-2f35-4945-bb71-7f1e5c438077",
+                "resourcePath": "objects\\obj_lootbox\\obj_lootbox.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "4de47829-0da8-438b-83ff-ef4f57edf800",
+            "Value": {
+                "id": "55db0679-4897-4750-837e-2c4e4cf23e83",
+                "resourcePath": "views\\4de47829-0da8-438b-83ff-ef4f57edf800.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "4dfcce71-2c5d-4152-9d5b-73d86329516c",
+            "Value": {
+                "id": "5f9a1080-24dd-48eb-a643-7a08ec17f7bb",
+                "resourcePath": "scripts\\@__background_set_element\\__background_set_element.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "4fd11cd6-4180-4fc9-91f6-467313ac1ce5",
+            "Value": {
+                "id": "f85acbfb-bcc8-474b-97d1-dd063c4f65a4",
+                "resourcePath": "sprites\\spr_gui_boton_b\\spr_gui_boton_b.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "4fefd2e6-06c1-4cb7-9f3e-459c9df45e47",
+            "Value": {
+                "id": "b1632e09-163f-4705-8955-08033f7c4655",
+                "resourcePath": "scripts\\scr_planeta_fixture\\scr_planeta_fixture.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "5014c0db-9ec9-43fd-b251-d2f33620c427",
+            "Value": {
+                "id": "808ddbd9-5c4e-49df-beef-775d0ff4ee10",
+                "resourcePath": "objects\\obj_efecto_glow\\obj_efecto_glow.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "5019f93b-b5d5-4b83-9f05-4b878fb205a3",
+            "Value": {
+                "id": "495f99ac-4aed-444a-be9e-b9a375cbe305",
+                "resourcePath": "scripts\\scr_propiedades_planeta\\scr_propiedades_planeta.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "504fcdc4-f52e-4fbb-b20d-aca550cc9303",
+            "Value": {
+                "id": "60ae23ad-e17c-481b-a2fc-9b1a3d7d410f",
+                "resourcePath": "sounds\\snd_intriga\\snd_intriga.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "50a86f36-0fb1-475f-b451-50a89d740154",
+            "Value": {
+                "id": "e713a7b2-61e4-47d3-b36a-d63913d61bb9",
+                "resourcePath": "objects\\obj_gui_separador\\obj_gui_separador.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "51ab60bb-ff43-496d-a531-496c1fea4784",
+            "Value": {
+                "id": "38680d3d-61f7-4fda-a9e7-ff32b013cce6",
+                "resourcePath": "views\\51ab60bb-ff43-496d-a531-496c1fea4784.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "5223e934-75d9-44f4-90b9-e5c810306a23",
+            "Value": {
+                "id": "462ea05a-3b41-422f-aceb-6887b51c89e9",
+                "resourcePath": "scripts\\scr_gravedad_obj\\scr_gravedad_obj.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "52502f1d-cdbc-4caa-92b2-77be754e0731",
+            "Value": {
+                "id": "a8a1f28e-7f49-4c64-a84f-598d88f75bf1",
+                "resourcePath": "objects\\obj_arbusto_seco\\obj_arbusto_seco.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "53f227da-e648-4d23-a86e-0a3590dc92a1",
+            "Value": {
+                "id": "84d2c5c9-12fb-477f-a274-f0183f67b6c4",
+                "resourcePath": "scripts\\npc_tele_attack\\npc_tele_attack.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "54a030cb-74de-4631-83f5-25363d3816e2",
+            "Value": {
+                "id": "3b1a6405-41c6-4597-aa61-5572f3b19f21",
+                "resourcePath": "objects\\obj_npc_spawner\\obj_npc_spawner.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "56d89f95-d407-49a8-8190-adf436be309d",
+            "Value": {
+                "id": "6534477e-13d8-4782-b0bf-6c436e25715d",
+                "resourcePath": "scripts\\scr_attached_planeta\\scr_attached_planeta.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "5728b288-2ddc-438e-86eb-00a3682f7934",
+            "Value": {
+                "id": "45f22d2f-fc6e-4162-a1f3-ef692e3287b2",
+                "resourcePath": "sprites\\spr_nebulosa\\spr_nebulosa.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "57de8a69-5fb2-4a5b-9713-ac106318e9e0",
+            "Value": {
+                "id": "1da7d1a1-e381-4d26-9cde-4230ff834930",
+                "resourcePath": "sprites\\spr_atmosfera\\spr_atmosfera.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "5913d534-4204-4aaa-8ef5-9197753ebac1",
+            "Value": {
+                "id": "de61f5e8-2c04-4c38-b3a9-57e07a4b931b",
+                "resourcePath": "sounds\\snd_explosion\\snd_explosion.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "5a45e700-0a6c-47e2-8494-ac961745c38e",
+            "Value": {
+                "id": "891fae7b-98c3-4dd4-8fc9-4d793507f0f4",
+                "resourcePath": "views\\5a45e700-0a6c-47e2-8494-ac961745c38e.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "5ce79072-1a57-4846-b1ee-106e257f8836",
+            "Value": {
+                "id": "7e22533d-7a5e-458e-9de8-c987e423e71c",
+                "resourcePath": "views\\5ce79072-1a57-4846-b1ee-106e257f8836.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "6009d17d-92bc-481f-8c3d-5a76442e15b7",
+            "Value": {
+                "id": "cf04d53a-ca75-420a-807f-4153a22bac5c",
+                "resourcePath": "sprites\\spr_misil\\spr_misil.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "61a7573f-a86d-40c7-a024-5e7fd2881ca0",
+            "Value": {
+                "id": "824292c2-dbd9-4779-815d-938fcbdb83fb",
+                "resourcePath": "scripts\\@__init_action\\__init_action.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "6250b8a0-f12b-40f4-a79f-482a2678982d",
+            "Value": {
+                "id": "f55c0387-662c-42d9-bba7-578609eb4de6",
+                "resourcePath": "sprites\\spr_luz_sol\\spr_luz_sol.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "626a0f27-5f3a-4925-bb7f-ea808a79518e",
+            "Value": {
+                "id": "212597ec-02c1-4d8d-b35d-4abfaeae025d",
+                "resourcePath": "sprites\\spr_rocas\\spr_rocas.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "632bf9b4-fd4f-447e-be84-db62ecaa2f05",
+            "Value": {
+                "id": "c25f03fa-b681-496b-9070-2eea9dab1954",
+                "resourcePath": "views\\632bf9b4-fd4f-447e-be84-db62ecaa2f05.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "63536b8f-8c03-4f03-b1ad-41ac84780bbb",
+            "Value": {
+                "id": "7e504d98-9957-4cb3-9bab-8920f2c69bf0",
+                "resourcePath": "objects\\obj_shield_basic\\obj_shield_basic.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "6404ea90-6ad9-4890-b879-8425ec2f41b1",
+            "Value": {
+                "id": "c40821cc-8d6d-4368-8804-a3f618160e30",
+                "resourcePath": "sounds\\snd_music_2\\snd_music_2.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "6471d63a-46dc-4c7d-9935-7ea73a7b9c1b",
+            "Value": {
+                "id": "590df049-d1d6-465f-b476-687d0a5d5435",
+                "resourcePath": "scripts\\scr_nave_mov_botones\\scr_nave_mov_botones.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "65831aba-ca71-4b6b-990e-29fcf1c721ff",
+            "Value": {
+                "id": "b22f8d82-67f7-4c97-bcde-80fae4eeec5c",
+                "resourcePath": "scripts\\outside_view\\outside_view.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "65a34158-dfae-4b8b-9cd7-2e7af527b738",
+            "Value": {
+                "id": "a6cb6a13-aa37-4bec-a330-1276cd2284a8",
+                "resourcePath": "objects\\obj_platform\\obj_platform.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "678da8f9-4547-41dc-9a5b-a3eeebc0dae3",
+            "Value": {
+                "id": "94ebcd6f-5b14-4be7-b76e-ad73eb4254fa",
+                "resourcePath": "objects\\obj_menu\\obj_menu.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "68008f56-122b-43c7-8bc7-0f16af0adf77",
+            "Value": {
+                "id": "05840a68-4549-449f-bdec-77a2e0d9b082",
+                "resourcePath": "views\\68008f56-122b-43c7-8bc7-0f16af0adf77.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "6896354e-5ef6-42b1-814b-30872cb34fee",
+            "Value": {
+                "id": "6c4e59d0-fcb4-4d6b-aa71-e6686df88ba1",
+                "resourcePath": "objects\\obj_luna\\obj_luna.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "69f094e5-5d3b-4502-a049-152ab96b63cc",
+            "Value": {
+                "id": "7777862e-74a2-488b-8b0e-a9754c8de179",
+                "resourcePath": "views\\69f094e5-5d3b-4502-a049-152ab96b63cc.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "6b44222c-702a-4dfa-b4c9-59cf4aa35880",
+            "Value": {
+                "id": "54d5fc6b-cd44-4019-a44b-5245ad3ce3b1",
+                "resourcePath": "scripts\\scr_nave_disparo_joystick\\scr_nave_disparo_joystick.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "6c7349ac-5bb4-4e7a-81eb-3789e51d4947",
+            "Value": {
+                "id": "67d14876-0bf7-4e4f-8870-431616219946",
+                "resourcePath": "objects\\obj_glados\\obj_glados.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "6caf08a7-873e-4c99-9da4-2999191e3278",
+            "Value": {
+                "id": "6831a828-1e97-4234-95ed-212bf25e5ba2",
+                "resourcePath": "sprites\\spr_portal\\spr_portal.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "6ceee2ba-3874-4d04-a8d7-06871d89ba92",
+            "Value": {
+                "id": "8a0c4c41-8076-4745-b629-ce306b94a404",
+                "resourcePath": "sprites\\spr_indicador_planetas\\spr_indicador_planetas.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "6d01401a-a11c-42aa-ba01-cc4a3d389f44",
+            "Value": {
+                "id": "e7280d49-c395-4884-9f01-f4faeac47480",
+                "resourcePath": "views\\6d01401a-a11c-42aa-ba01-cc4a3d389f44.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "6d253a9a-1b3a-427a-9280-1165444101dc",
+            "Value": {
+                "id": "cc9e23b5-b56e-424b-944a-e4b129836120",
+                "resourcePath": "views\\6d253a9a-1b3a-427a-9280-1165444101dc.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "6d703f71-ae7a-4e26-908f-4d1378363e58",
+            "Value": {
+                "id": "b3e550d9-aa20-42eb-9b9c-e2e5d49cc7b2",
+                "resourcePath": "scripts\\mod_vida\\mod_vida.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "6dac5296-92e5-46e5-9f42-2d51e10aca35",
+            "Value": {
+                "id": "67c2595d-9cd5-44a6-a50d-6ac6ca18f389",
+                "resourcePath": "objects\\obj_nebulosa\\obj_nebulosa.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "6f39f40e-5d94-4cfc-a23b-79db473c055e",
+            "Value": {
+                "id": "9879b781-8afc-4b1f-842e-25ba4dd62f5a",
+                "resourcePath": "sprites\\spr_rampa2\\spr_rampa2.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "6f4e8fa2-8b4f-4369-b151-25d6db5d160e",
+            "Value": {
+                "id": "deac8dc8-33bf-4af7-99db-b8b795930fa0",
+                "resourcePath": "scripts\\scr_text_flecha\\scr_text_flecha.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "7094fd80-7a4d-47c7-9acf-642c64f8d620",
+            "Value": {
+                "id": "bd4c3b9a-9511-47eb-a3e0-330e9dd3cd34",
+                "resourcePath": "sounds\\snd_repostando\\snd_repostando.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "71e73a84-986e-4c8a-9067-cda26444dc74",
+            "Value": {
+                "id": "02ce2496-a5e7-4a32-b39f-f8b19deb0328",
+                "resourcePath": "sprites\\spr_luna\\spr_luna.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "71ee92b8-de82-40bb-bb70-18e98fb4ff78",
+            "Value": {
+                "id": "f26deb41-de20-45a9-aa1b-d3c4bbc77f96",
+                "resourcePath": "views\\71ee92b8-de82-40bb-bb70-18e98fb4ff78.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "71fdb61b-240c-4573-a7ef-dd5ab312d36c",
+            "Value": {
+                "id": "e02f5762-a43f-4dee-ac97-e6ac4d40177a",
+                "resourcePath": "views\\71fdb61b-240c-4573-a7ef-dd5ab312d36c.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "7287fd7e-a56e-4d30-b751-4da8bdf19c24",
+            "Value": {
+                "id": "4a497888-d884-46e7-b3b1-ae44ad506ebc",
+                "resourcePath": "scripts\\loopear_nave\\loopear_nave.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "728db537-8525-4593-bacc-d8ad6449d064",
+            "Value": {
+                "id": "8732d138-fa50-44ed-8c57-8485e6a2e5f9",
+                "resourcePath": "scripts\\collision_line_circle_point\\collision_line_circle_point.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "72a0d05b-0d68-494c-ae13-fbb954dd754c",
+            "Value": {
+                "id": "df647ea6-d48a-4d83-8d70-bf176b615944",
+                "resourcePath": "sounds\\sn_disparo\\sn_disparo.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "744ecca7-6aa4-4684-b55c-bb51344da9aa",
+            "Value": {
+                "id": "fbebf12b-04b8-4e6b-b225-f92ad0224211",
+                "resourcePath": "scripts\\@__background_get\\__background_get.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "7494d1c5-61ad-404c-93e0-8fab1a898a48",
+            "Value": {
+                "id": "9df7d870-b0a3-4cd0-9f0a-0bafea740213",
+                "resourcePath": "sprites\\spr_icon_mod_fuego_rapido\\spr_icon_mod_fuego_rapido.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "74d4cf5d-827c-4c8b-865b-c2075a2f9990",
+            "Value": {
+                "id": "5c7b643c-b07e-4bca-ba69-95514fe5687e",
+                "resourcePath": "sprites\\spr_npc\\spr_npc.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "74ff2157-1794-4da8-a834-4a77942007ce",
+            "Value": {
+                "id": "4026e600-8101-4e60-bfe2-71fec274dcee",
+                "resourcePath": "objects\\obj_joystick_battle\\obj_joystick_battle.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "766c4e42-c1e4-479a-a18c-9aae9110ffc4",
+            "Value": {
+                "id": "00900106-584e-4a08-8016-f7340cb8a3e1",
+                "resourcePath": "views\\766c4e42-c1e4-479a-a18c-9aae9110ffc4.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "7673d452-70e1-406d-9cf8-957d9395e6ab",
+            "Value": {
+                "id": "331bd72a-8009-4ae5-9874-3f8d104364ea",
+                "resourcePath": "views\\7673d452-70e1-406d-9cf8-957d9395e6ab.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "7676a4b4-81ba-4169-ac62-35f1fbba48d9",
+            "Value": {
+                "id": "8a9dab9c-67b5-4638-8c9b-ff8d80fe0289",
+                "resourcePath": "sounds\\snd_touchdown\\snd_touchdown.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "76a675de-7bd0-44e8-8457-db777ba84e63",
+            "Value": {
+                "id": "1b1aedf0-3d72-4c9a-9cf0-3e8c42020ee0",
+                "resourcePath": "sprites\\spr_palo_bandera\\spr_palo_bandera.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "76ca7898-2cfe-46aa-b60d-90026d49ae33",
+            "Value": {
+                "id": "a342e747-e91a-4f53-85fc-c6b328be7675",
+                "resourcePath": "sprites\\spr_pato\\spr_pato.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "7797cf90-31ed-42df-b0c4-49017c75c159",
+            "Value": {
+                "id": "3bfc2099-c9b4-42b7-81d7-6defdabac6b5",
+                "resourcePath": "scripts\\room_goto_menu\\room_goto_menu.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "779be287-9e05-4eda-b601-f77feb3b8464",
+            "Value": {
+                "id": "2141919d-5f3e-42a4-8a9e-bd2423fb50b0",
+                "resourcePath": "scripts\\scr_gravedad\\scr_gravedad.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "77f6f7f7-8d65-4945-a947-9a0e5f1166e1",
+            "Value": {
+                "id": "9e7bb0cc-3d81-4d53-adef-4c4d948dafa2",
+                "resourcePath": "scripts\\wave\\wave.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "78d0e795-54fb-4a5c-a172-f65b340a728a",
+            "Value": {
+                "id": "17882275-9791-40d9-b9d9-55d430e19c40",
+                "resourcePath": "sprites\\spr_player\\spr_player.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "797edb33-6e99-46f1-baca-297645fa8789",
+            "Value": {
+                "id": "58a52020-1eed-4bc1-8159-e57d22c2ce69",
+                "resourcePath": "rooms\\rm_menu\\rm_menu.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "79e44a88-46e3-4fc0-aa1e-1546ff433224",
+            "Value": {
+                "id": "07fd1a03-e4fe-46cf-ad7b-d54e6c16ca7c",
+                "resourcePath": "scripts\\scr_nave_mov_battle\\scr_nave_mov_battle.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "7a0534fa-4cdc-4aa5-93e5-5188f9e217f1",
+            "Value": {
+                "id": "40499c8b-102b-466a-bafb-595f6df90e9e",
+                "resourcePath": "objects\\obj_bullet_hit\\obj_bullet_hit.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "7a1bcd59-f982-493d-b841-8621750bc0db",
+            "Value": {
+                "id": "ab627192-8e6c-4645-ae96-f97218916d74",
+                "resourcePath": "sounds\\snd_musica_combate\\snd_musica_combate.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "7acdbf0c-98e5-4972-b5b0-4cd99b24f52c",
+            "Value": {
+                "id": "51ce6e11-104b-4e61-aa1b-9f0f20a3978e",
+                "resourcePath": "objects\\obj_iniciar_juego\\obj_iniciar_juego.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "7d89803c-865f-412c-a162-87b4d13f3c1c",
+            "Value": {
+                "id": "b739d151-fd16-462c-8632-d76e26bb0329",
+                "resourcePath": "scripts\\approach\\approach.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "7e9d92bf-c840-43ac-b2d6-35d79bc78016",
+            "Value": {
+                "id": "297276ff-4f8a-473b-af93-dc6f7b71966e",
+                "resourcePath": "extensions\\Draw_Trail_extensions\\Draw_Trail_extensions.yy",
+                "resourceType": "GMExtension"
+            }
+        },
+        {
+            "Key": "7f7bc625-b01f-4af4-8611-e7594ba566a6",
+            "Value": {
+                "id": "d4b64bc9-2388-4375-81c5-22493f4d8576",
+                "resourcePath": "objects\\obj_guia_colisiones_destructivas\\obj_guia_colisiones_destructivas.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "80a01cb2-f492-484b-9038-7001cbeffb1f",
+            "Value": {
+                "id": "441b8f5f-5852-424b-9349-1685c83fe21f",
+                "resourcePath": "scripts\\npc_goto_player\\npc_goto_player.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "81dd7659-df14-4ee0-beba-5ed5faa6be63",
+            "Value": {
+                "id": "7288e6d5-e5b5-45ba-9ad7-a942582cd970",
+                "resourcePath": "views\\81dd7659-df14-4ee0-beba-5ed5faa6be63.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "821d2f28-89fc-42d6-b716-d8d2ae57bc53",
+            "Value": {
+                "id": "582d9514-e5ac-4d33-8ae8-5b134c70242d",
+                "resourcePath": "scripts\\@object_get_depth\\object_get_depth.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "8275a766-bc36-4127-9d67-72b1d8d21aaf",
+            "Value": {
+                "id": "55d82d87-d6d8-4d7d-aa9c-356caf827a19",
+                "resourcePath": "views\\8275a766-bc36-4127-9d67-72b1d8d21aaf.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "830ede15-a834-40f8-98f6-e7ab4faabacd",
+            "Value": {
+                "id": "c09c8a1f-c0c6-4d5a-ac46-8c3358459c9f",
+                "resourcePath": "views\\830ede15-a834-40f8-98f6-e7ab4faabacd.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "83f1914b-9e3a-4e77-84ff-f43634f86211",
+            "Value": {
+                "id": "45f2a6e1-16c0-4124-9a0c-2cfc12db6c3d",
+                "resourcePath": "sprites\\spr_sol\\spr_sol.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "8427047f-9ef8-4c77-89f3-9c20623d07b6",
+            "Value": {
+                "id": "436d4e5e-12e8-4051-8c9a-bb360a99f610",
+                "resourcePath": "options\\ios\\options_ios.yy",
+                "resourceType": "GMiOSOptions"
+            }
+        },
+        {
+            "Key": "8558e682-baeb-40c3-8799-d71a456ebbd8",
+            "Value": {
+                "id": "49f60a0e-38b3-4a6d-903d-5a72eac46450",
+                "resourcePath": "sprites\\spr_duna\\spr_duna.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "85aeda5b-d3a3-4e10-a702-db885b1e67a7",
+            "Value": {
+                "id": "45ca3331-e85d-435a-acf2-ef15956895bc",
+                "resourcePath": "objects\\obj_nave\\obj_nave.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "85be3cfb-23cf-4806-bd9a-c19f75e45999",
+            "Value": {
+                "id": "727089f2-eae1-4e4f-9338-c00e6752b238",
+                "resourcePath": "objects\\obj_torreta\\obj_torreta.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "865f32bc-d4e4-476b-83c3-cc5c9fff39a8",
+            "Value": {
+                "id": "3f16058e-0b48-4b35-a3e1-69b4451c3214",
+                "resourcePath": "views\\865f32bc-d4e4-476b-83c3-cc5c9fff39a8.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "880332e7-979b-42f1-9022-d41d0e10fd5c",
+            "Value": {
+                "id": "c38adf75-b143-464c-94f2-df54cbbec2b5",
+                "resourcePath": "objects\\obj_nivel_procedural\\obj_nivel_procedural.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "881e836a-7c7e-473f-9be2-bb26f464108f",
+            "Value": {
+                "id": "b565a373-164f-493e-b4de-187c1fb81266",
+                "resourcePath": "scripts\\scr_arma_basic\\scr_arma_basic.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "89371b13-ed38-4cbf-a19b-7f92c8b388c7",
+            "Value": {
+                "id": "3d6095bd-0cac-473d-8f22-3a9c5d716f3d",
+                "resourcePath": "scripts\\coins\\coins.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "897c3362-b56b-495a-97c0-c76aac3a4d45",
+            "Value": {
+                "id": "b8fba730-ac83-4b01-a299-7a86badf8bf5",
+                "resourcePath": "sprites\\spr_torrent\\spr_torrent.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "8a30c308-40f7-4fb8-baea-848f7483594d",
+            "Value": {
+                "id": "f4343886-9e0a-4973-8bda-7e2141a0e0f0",
+                "resourcePath": "objects\\obj_disparo_destello\\obj_disparo_destello.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "8a72cb81-68bb-4cd2-8ff6-9698b74ad26f",
+            "Value": {
+                "id": "c93c5806-ebc9-45cd-9638-de9621bbd722",
+                "resourcePath": "sounds\\snd_hit\\snd_hit.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "8aed1436-95c8-49ee-9680-8ea3ae56f96d",
+            "Value": {
+                "id": "5ba83c98-fec4-436e-b0a4-4bb90154bc8a",
+                "resourcePath": "sprites\\spr_icon_mod_more_spd\\spr_icon_mod_more_spd.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "8b4f7747-2a8b-4a2c-accd-cf80e3f3075d",
+            "Value": {
+                "id": "67e2c7bd-4e2a-4fc9-b30c-edc2116ad13f",
+                "resourcePath": "views\\8b4f7747-2a8b-4a2c-accd-cf80e3f3075d.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "8d18bdf6-3520-474a-9f88-2887b1b1128f",
+            "Value": {
+                "id": "3ff72885-670a-4ec9-bf62-06be994608d9",
+                "resourcePath": "sprites\\sMineral\\sMineral.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "8e3d4d71-b7b1-49d2-bdc2-0ffc602b764f",
+            "Value": {
+                "id": "d4ab0ae3-a1f9-44af-a78d-e3525fe1f230",
+                "resourcePath": "scripts\\tab_izquierda\\tab_izquierda.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "8e80cd35-2a59-4988-9d83-2758746b7369",
+            "Value": {
+                "id": "bf3efa66-3e84-4ce0-9c95-3edeccdb3b26",
+                "resourcePath": "objects\\obj_portal\\obj_portal.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "8f0b5456-fa22-4b5c-9f0d-900170d14603",
+            "Value": {
+                "id": "fcd6f4fb-4a2e-444c-8a29-e636fd562b93",
+                "resourcePath": "scripts\\shader_hue_start\\shader_hue_start.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "8f5f66f0-e867-4857-9c22-8d0ee14de978",
+            "Value": {
+                "id": "0c771a62-d09e-4292-bbda-d91a66b1c42a",
+                "resourcePath": "objects\\obj_bott_control\\obj_bott_control.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "8f936ca3-3845-4607-b854-e22a985ed92a",
+            "Value": {
+                "id": "c273d786-ed92-409d-8e47-bd4ac2323835",
+                "resourcePath": "views\\8f936ca3-3845-4607-b854-e22a985ed92a.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "8f9546b5-7c59-4078-9aec-af33975d7809",
+            "Value": {
+                "id": "dab237ff-358e-4a04-a8de-ad7305499305",
+                "resourcePath": "sprites\\spr_cactus\\spr_cactus.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "9021d589-a3ce-4218-998e-cabe3ea71e2c",
+            "Value": {
+                "id": "6128e3d4-10f7-4f29-b81a-c520e4675979",
+                "resourcePath": "scripts\\@texture_set_repeat\\texture_set_repeat.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "902e40ff-4f34-4a44-b812-9d18f8793d7a",
+            "Value": {
+                "id": "9fd1d428-a104-4a52-9410-038b4f27962d",
+                "resourcePath": "objects\\obj_swipe\\obj_swipe.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "9073d2a1-ca08-4852-8c8c-77c31c3a089e",
+            "Value": {
+                "id": "14f2e19f-9f0d-409c-b822-83c98f8e39f4",
+                "resourcePath": "scripts\\create_attached_phy\\create_attached_phy.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "9208d23e-64c9-4d93-a64a-1c5a95dae642",
+            "Value": {
+                "id": "d9d0b49f-3094-428b-95f8-3beb240660b9",
+                "resourcePath": "sprites\\spr_icon_mod_more_life\\spr_icon_mod_more_life.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "93566aad-c3b3-48a9-8fa7-9c5ee19f74ac",
+            "Value": {
+                "id": "bb02e2e4-c4a9-402e-b86d-38e7a82bdea0",
+                "resourcePath": "options\\tvos\\options_tvos.yy",
+                "resourceType": "GMtvOSOptions"
+            }
+        },
+        {
+            "Key": "9424ce13-a861-4256-afe8-18096027e1a3",
+            "Value": {
+                "id": "a8693a19-97bf-4e1f-ba17-03aa00f0b1a3",
+                "resourcePath": "objects\\obj_cactus\\obj_cactus.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "94f88813-950e-4f85-859f-7086cdf456e9",
+            "Value": {
+                "id": "c4d3fe9a-8a3f-4196-82e8-7edbc8a48cdf",
+                "resourcePath": "objects\\obj_efecto_destacar\\obj_efecto_destacar.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "955435e5-8fba-44ce-b724-e8f328101f3f",
+            "Value": {
+                "id": "231c162a-8e15-488c-8dea-6c68dea8215c",
+                "resourcePath": "sprites\\spr_arbol_seco\\spr_arbol_seco.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "95f3efb1-8590-4bf9-a9a2-48dfc66e45fd",
+            "Value": {
+                "id": "866042e8-8647-496e-abc1-5cba5a0fb886",
+                "resourcePath": "views\\95f3efb1-8590-4bf9-a9a2-48dfc66e45fd.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "96c37ea5-0a8a-488a-b1f5-8814e84c7f14",
+            "Value": {
+                "id": "1eb9f9fb-096b-4f7a-89d9-49b5e7242e7d",
+                "resourcePath": "scripts\\draw_circle_curve\\draw_circle_curve.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "971867d2-6883-473e-a95a-de831030ebe8",
+            "Value": {
+                "id": "14a1475f-240a-4fe8-8dca-cd5aa7a9288f",
+                "resourcePath": "objects\\obj_cometa\\obj_cometa.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "988284e2-9909-4fc4-8866-13d572932435",
+            "Value": {
+                "id": "14e8b7be-4dbf-4a91-a73c-dc81f49ce918",
+                "resourcePath": "sprites\\spr_bala\\spr_bala.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "9a57bef8-d32e-40d4-9486-d9547362339d",
+            "Value": {
+                "id": "fa1482d8-c9b7-4e71-984a-710bc3f7dee9",
+                "resourcePath": "views\\9a57bef8-d32e-40d4-9486-d9547362339d.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "9a6410dc-1fd3-474b-901a-92d1cd044cb7",
+            "Value": {
+                "id": "28661c50-aaf1-490e-9764-ee608cb34656",
+                "resourcePath": "sprites\\spr_cometa\\spr_cometa.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "9de532e9-1d1b-4735-8caa-20e3e3618499",
+            "Value": {
+                "id": "23fa7599-2565-461c-a73f-22024410120a",
+                "resourcePath": "objects\\obj_gui_boton\\obj_gui_boton.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "9ec990bf-7c1d-4393-b9d3-c8f5cbf06d21",
+            "Value": {
+                "id": "186b9a5a-377a-4cef-bf64-12dee9266373",
+                "resourcePath": "scripts\\@__background_get_internal\\__background_get_internal.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "9eeacb88-7c87-469d-bdaa-e06bba6ae54c",
+            "Value": {
+                "id": "f2a4d7c2-77a9-492f-bb80-57561027df32",
+                "resourcePath": "scripts\\npc_peon_attack\\npc_peon_attack.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "9fc9aed6-c27e-4c3b-beca-659dd7aaa414",
+            "Value": {
+                "id": "dc2e0860-1542-4a64-9a88-87cea0cd94b3",
+                "resourcePath": "views\\9fc9aed6-c27e-4c3b-beca-659dd7aaa414.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "a128950b-5063-4876-b4a6-b99dbd2ea6d1",
+            "Value": {
+                "id": "9a7e7ce1-ff6f-4f9b-9433-831de8648e06",
+                "resourcePath": "options\\amazonfire\\options_amazonfire.yy",
+                "resourceType": "GMAmazonFireOptions"
+            }
+        },
+        {
+            "Key": "a13ef8ed-bf6a-4821-a750-5711604a14e2",
+            "Value": {
+                "id": "7df9c9bb-9648-4059-a7b0-2997986b1a45",
+                "resourcePath": "scripts\\pos_x\\pos_x.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "a2db6031-6f92-4f1d-ace6-3a6a3e81504a",
+            "Value": {
+                "id": "55dc711d-eb70-49ac-b279-b6ba6142d3cd",
+                "resourcePath": "scripts\\preparar_tienda\\preparar_tienda.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "a3a63940-c0c6-4621-a628-0ad3071beb89",
+            "Value": {
+                "id": "d7b11029-4bea-403e-bc1e-9f10493be9ff",
+                "resourcePath": "scripts\\scr_humo\\scr_humo.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "a41b5314-18fc-430e-a857-622401884f72",
+            "Value": {
+                "id": "4fb71719-af9a-4b0f-972d-22e206744d20",
+                "resourcePath": "sprites\\spr_plataforma\\spr_plataforma.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "a5aa0e1c-49d0-4b1a-93d9-4cc075895f82",
+            "Value": {
+                "id": "ca10c3c9-ca18-4874-a685-17465ec9b46d",
+                "resourcePath": "views\\a5aa0e1c-49d0-4b1a-93d9-4cc075895f82.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "a7098257-ddb1-4852-8f83-4e94b7e52980",
+            "Value": {
+                "id": "9deeb168-17f2-4257-afaa-00861af11ec5",
+                "resourcePath": "fonts\\fnt_barras\\fnt_barras.yy",
+                "resourceType": "GMFont"
+            }
+        },
+        {
+            "Key": "a878c070-8439-4a1d-b461-a3d149aca89e",
+            "Value": {
+                "id": "196cb39c-1466-4423-9e2b-31ce03f83457",
+                "resourcePath": "objects\\obj_fx_desintegrar\\obj_fx_desintegrar.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "a8f85061-ad74-429c-b762-d984a8371818",
+            "Value": {
+                "id": "53ba1842-7dbe-42a5-99c3-65be130054d1",
+                "resourcePath": "objects\\obj_tutorial\\obj_tutorial.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "a910974e-3c9f-4cca-9352-2096ca72ac8d",
+            "Value": {
+                "id": "17ca6563-c97d-4597-a56f-43506190c810",
+                "resourcePath": "scripts\\@__global_object_depths\\__global_object_depths.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "a97ba891-8a3d-4fa4-9b29-0ebd77f388b0",
+            "Value": {
+                "id": "24b74da1-cbe6-4aa4-b3ab-64796d247a43",
+                "resourcePath": "objects\\obj_spawner_rocas_y_cometas\\obj_spawner_rocas_y_cometas.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "a99f6ce4-a917-4dfc-991e-3558d1e84c13",
+            "Value": {
+                "id": "c95de360-2de3-43b0-9a0a-e5ab08146bf3",
+                "resourcePath": "objects\\obj_boss\\obj_boss.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "a9dad63d-8a0e-4bdc-8e91-6fb1deaf0325",
+            "Value": {
+                "id": "5d6167df-ec7f-415d-b72c-6ea0d3e8a1a4",
+                "resourcePath": "shaders\\sh_saturation\\sh_saturation.yy",
+                "resourceType": "GMShader"
+            }
+        },
+        {
+            "Key": "aa06fc9e-f1ea-4cfb-8bed-da8bcb8572ae",
+            "Value": {
+                "id": "15b085e1-bb2b-4648-a61e-6020ca3ac784",
+                "resourcePath": "sounds\\snd_music_1\\snd_music_1.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "aa16094d-1316-4490-9276-f08eb9990fad",
+            "Value": {
+                "id": "2a9b8cea-5acf-4fd0-85c6-719a021deef6",
+                "resourcePath": "sprites\\spr_home\\spr_home.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "abfd288e-d94a-4951-be32-284a87f99883",
+            "Value": {
+                "id": "0f17f8ec-929b-48a6-ac9c-843ad82d2f34",
+                "resourcePath": "scripts\\aplicar_mejora\\aplicar_mejora.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ac9b8575-1b2d-4334-90c4-9c600c9f49c8",
+            "Value": {
+                "id": "aa465f11-b5bf-4646-84a8-3ff08ba40c47",
+                "resourcePath": "sounds\\snd_typing\\snd_typing.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "af02be03-5122-45b3-a7ca-cbbabd640c4c",
+            "Value": {
+                "id": "b1b590e6-04c2-43cd-9678-936947d10da7",
+                "resourcePath": "objects\\obj_npc_tele\\obj_npc_tele.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "afde5e86-ce5c-43b6-88cd-4d9ba8daa621",
+            "Value": {
+                "id": "f527f7df-e0f5-4400-b5e2-fe330209f77d",
+                "resourcePath": "sprites\\spr_rampa\\spr_rampa.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "b03246f4-538f-4343-89e9-11a0edbdef2f",
+            "Value": {
+                "id": "cfdf06df-9b65-4b2e-8cc3-3c1565d6ae55",
+                "resourcePath": "sounds\\snd_mejora\\snd_mejora.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "b0e69eaf-3b65-48fe-a269-85baca65d95a",
+            "Value": {
+                "id": "47fc4393-45ba-4172-a02b-871df91c9082",
+                "resourcePath": "views\\b0e69eaf-3b65-48fe-a269-85baca65d95a.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "b0f57d3d-0812-4e27-8671-78a4bfc5cc37",
+            "Value": {
+                "id": "a8078a2e-c347-4867-b5ee-66b042e4fd1f",
+                "resourcePath": "scripts\\npc_corregir_path\\npc_corregir_path.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b165c5fb-bf29-43aa-9509-019d38d007b1",
+            "Value": {
+                "id": "709e315b-27a6-4c51-8f27-ef0ac5a42d6f",
+                "resourcePath": "scripts\\toggle\\toggle.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b2246358-a1f8-4f73-9fbf-78ade1c27f9b",
+            "Value": {
+                "id": "d441b7f3-6c88-4cb2-a323-3b16e7402540",
+                "resourcePath": "scripts\\pos_y\\pos_y.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b4167c8d-66fa-4d8a-be1c-21edfacd1808",
+            "Value": {
+                "id": "fe04c3be-6659-4e2c-a5b8-46b1c2de7517",
+                "resourcePath": "scripts\\scr_hit\\scr_hit.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b5f0d1ad-0f1c-407c-a50f-7a4a13f4f458",
+            "Value": {
+                "id": "b83c5ab9-58d5-4280-915e-5337d22fbeec",
+                "resourcePath": "sprites\\sprite_provisional_joystick\\sprite_provisional_joystick.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "b601a8ff-708b-48eb-8678-1cbc7755101e",
+            "Value": {
+                "id": "53d9eaaa-4db8-492a-b4ec-0be990186b6a",
+                "resourcePath": "views\\b601a8ff-708b-48eb-8678-1cbc7755101e.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "b634c4cf-167a-4d87-b261-359eded65bbd",
+            "Value": {
+                "id": "612e1d79-ec24-480f-8e36-2df3333b1167",
+                "resourcePath": "rooms\\rm_pause\\rm_pause.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "b68e57bb-e522-4e29-92d1-529212f89f4e",
+            "Value": {
+                "id": "3e751715-cee3-4a53-af91-b35c8b73fa30",
+                "resourcePath": "sprites\\spr_enem_antena\\spr_enem_antena.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "b6a3371d-5116-44d9-b8d3-434e53679edd",
+            "Value": {
+                "id": "319b1e00-1f2d-4de6-9783-05d104236849",
+                "resourcePath": "scripts\\scr_rebote\\scr_rebote.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b6d81a18-c1bb-4f85-9b16-da3d4b1d947d",
+            "Value": {
+                "id": "03a20cfc-bd40-4507-b53d-000903484d7e",
+                "resourcePath": "scripts\\attached_step\\attached_step.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b7291a93-7354-4240-80df-4c2b8b1d336b",
+            "Value": {
+                "id": "482ab49d-afae-4289-b906-612ae1533294",
+                "resourcePath": "objects\\obj_planeta\\obj_planeta.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "b7fe24cf-2fea-4c82-9977-702715147fd5",
+            "Value": {
+                "id": "cc3cea17-c61f-4aea-a340-33f7239616fc",
+                "resourcePath": "scripts\\x_to_gui\\x_to_gui.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "b86d01ef-4489-418f-aef4-5ba242baf370",
+            "Value": {
+                "id": "c06b24b5-5ad3-452f-b5b8-120ca337b16c",
+                "resourcePath": "views\\b86d01ef-4489-418f-aef4-5ba242baf370.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "b954ef55-2fe0-476f-93f9-ca69ca18b5e5",
+            "Value": {
+                "id": "ca6fb171-f440-45e3-b360-db2eed0e052e",
+                "resourcePath": "views\\b954ef55-2fe0-476f-93f9-ca69ca18b5e5.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "b9b97292-b74e-4075-abd5-fb5da1379a74",
+            "Value": {
+                "id": "de277498-1b74-46b0-bb2b-222050562b1f",
+                "resourcePath": "views\\b9b97292-b74e-4075-abd5-fb5da1379a74.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "ba037fe7-53d8-47f1-a81c-37f17117d022",
+            "Value": {
+                "id": "5f1f12e6-f86b-4a3c-837c-495149653f88",
+                "resourcePath": "scripts\\@__background_get_element\\__background_get_element.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ba8cb983-0600-49c1-ad3a-685bc7dee0ef",
+            "Value": {
+                "id": "0a68953b-361f-49c8-af54-01b75d8b85fc",
+                "resourcePath": "rooms\\rm_tutorial\\rm_tutorial.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "bac75fe5-d817-42f7-b6e2-0961b422d7a4",
+            "Value": {
+                "id": "b33df2be-ffbc-4723-a409-89aa595d71fc",
+                "resourcePath": "sprites\\spr_icon_shield_basic\\spr_icon_shield_basic.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "bce9ae30-c580-487c-b23c-cee695d6dbdc",
+            "Value": {
+                "id": "8a2dcea5-f69a-416c-8ca8-ef3fcfed3089",
+                "resourcePath": "rooms\\pruebas\\pruebas.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "be1cf1aa-fc7a-47d3-aba7-6e6f8bd4802a",
+            "Value": {
+                "id": "d8c12e8f-c7bf-4de5-b768-234a62fcffd3",
+                "resourcePath": "scripts\\mod_rate_fire\\mod_rate_fire.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "be89eb81-e34a-4090-af1f-a00750a19d6c",
+            "Value": {
+                "id": "c9cc45c8-5fd6-4b99-82bb-35e27d90a852",
+                "resourcePath": "objects\\obj_duna\\obj_duna.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "be9373ed-365f-4ad3-95da-9173ac9cbefb",
+            "Value": {
+                "id": "d4bcfab5-e7a4-4abd-834a-c2f646641c55",
+                "resourcePath": "scripts\\notificacion\\notificacion.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "be990432-bc27-46b1-8376-0d570338b5bb",
+            "Value": {
+                "id": "cf37a371-bc1d-4126-889a-614d52c23ce1",
+                "resourcePath": "views\\be990432-bc27-46b1-8376-0d570338b5bb.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "be9b5d04-755c-4fdd-a8de-dbf2700f82af",
+            "Value": {
+                "id": "3abf47ae-61d5-4ee4-aeb8-1b4ae724edba",
+                "resourcePath": "fonts\\fnt_pixel\\fnt_pixel.yy",
+                "resourceType": "GMFont"
+            }
+        },
+        {
+            "Key": "bec34df4-700a-43a7-a1ca-52e3d608702c",
+            "Value": {
+                "id": "1bf63d87-69a9-4dbd-9f84-0e654d93dbc7",
+                "resourcePath": "sprites\\spr_explosion_particle\\spr_explosion_particle.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "bf43b78e-9547-4030-b2e5-e53728c9e566",
+            "Value": {
+                "id": "f3c13f1a-3cfb-4b17-ab8c-73e059f6c693",
+                "resourcePath": "objects\\obj_roca_pickup\\obj_roca_pickup.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "c0ccfc41-7246-4c49-9cd3-7a9418574475",
+            "Value": {
+                "id": "51bb8408-9e8d-4e3d-afd2-0aedb529a8e6",
+                "resourcePath": "views\\c0ccfc41-7246-4c49-9cd3-7a9418574475.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c16a8da4-4b17-4d23-b554-a9058864240e",
+            "Value": {
+                "id": "be2358e5-fb1f-4957-915f-de31a3bf2bb0",
+                "resourcePath": "scripts\\create_attached\\create_attached.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c1787950-1211-4c10-a55f-b55f65a702ad",
+            "Value": {
+                "id": "95ba0ab0-a986-464d-8d35-35c96b127d91",
+                "resourcePath": "objects\\obj_roca\\obj_roca.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "c27f668e-6a12-4141-9c9d-86e34561a7cf",
+            "Value": {
+                "id": "dbd89dbb-cd6c-45b1-96ae-5c89f29b3513",
+                "resourcePath": "views\\c27f668e-6a12-4141-9c9d-86e34561a7cf.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c2ba3c0a-8b98-4b9f-ad12-17e90bfe28e4",
+            "Value": {
+                "id": "4153aef6-1793-41ed-a867-e7b7c85679dc",
+                "resourcePath": "views\\c2ba3c0a-8b98-4b9f-ad12-17e90bfe28e4.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c30c2c88-d11d-4aab-9c2b-42c282c8f490",
+            "Value": {
+                "id": "5d509fbe-003e-4dd2-b905-9d13327a45aa",
+                "resourcePath": "scripts\\mod_fuego_rapido\\mod_fuego_rapido.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c35ee6ed-ed86-49d5-81ca-78c7b972651f",
+            "Value": {
+                "id": "3bf3321f-ae35-450d-9dd4-c8b9620bf98a",
+                "resourcePath": "scripts\\parallax\\parallax.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c397b136-ff3e-4fea-acf9-39649c85221e",
+            "Value": {
+                "id": "22339ec6-d24b-4404-923b-66ebce2d13eb",
+                "resourcePath": "scripts\\disparo_origen_lados\\disparo_origen_lados.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c3f1f961-17f4-4676-96cc-5da644294f14",
+            "Value": {
+                "id": "58349617-1448-4895-857f-a0c1d7197a26",
+                "resourcePath": "notes\\Historial de cambios.yy",
+                "resourceType": "GMNotes"
+            }
+        },
+        {
+            "Key": "c5a7f9cd-9368-406f-a330-485972ab66f7",
+            "Value": {
+                "id": "6feb0b1a-e513-4cbd-b77c-ab6c9b25090c",
+                "resourcePath": "sprites\\spr_bala_fina\\spr_bala_fina.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "c61eabea-d028-4798-b1bf-0b76a2f4a3f9",
+            "Value": {
+                "id": "3dc0bb19-5607-4ca4-9389-4f2d643f8d73",
+                "resourcePath": "views\\c61eabea-d028-4798-b1bf-0b76a2f4a3f9.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c702d710-3b66-4833-a648-986bd9c42c4d",
+            "Value": {
+                "id": "b104cccb-227d-479d-a9b8-f3cd7b1ea9b9",
+                "resourcePath": "objects\\obj_bala_fina\\obj_bala_fina.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "c70b8f8b-5283-4612-b62c-5cb65e99806b",
+            "Value": {
+                "id": "f1388f37-79e3-4228-b0e8-f3c100181daf",
+                "resourcePath": "sprites\\spr_icon_gun_triple\\spr_icon_gun_triple.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "c72eeab8-1305-4f2c-ab04-0d4ab7772935",
+            "Value": {
+                "id": "3d1e07f4-3f34-4524-8fa7-923334477f6f",
+                "resourcePath": "scripts\\npc_circular_attack\\npc_circular_attack.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c7c37321-8acb-48ab-9146-add4edaac0b7",
+            "Value": {
+                "id": "9dc7f3a4-6d5b-4a55-8a8e-49d2c8291686",
+                "resourcePath": "scripts\\@__view_set\\__view_set.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c801dec6-dec3-4642-b119-eb22952996b3",
+            "Value": {
+                "id": "4ed61199-204e-41e9-85db-64eea0f2c67b",
+                "resourcePath": "sounds\\snd_gameover\\snd_gameover.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "c8beaf8a-16c4-442c-beb9-1e2b957ecf27",
+            "Value": {
+                "id": "df8a2d3b-5b45-4a78-b36f-d2d5287735dd",
+                "resourcePath": "scripts\\attached_step_phy\\attached_step_phy.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c8e1f530-b27f-48ae-8567-07be413e07f8",
+            "Value": {
+                "id": "eb1a38ff-8e63-42f0-85cd-1edf707d199d",
+                "resourcePath": "scripts\\scr_boton\\scr_boton.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "c8e78ddd-1a57-44c8-84e2-d46f18ac1642",
+            "Value": {
+                "id": "5e082a45-8713-4261-826a-205242b221ef",
+                "resourcePath": "views\\c8e78ddd-1a57-44c8-84e2-d46f18ac1642.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "c9e563fe-134a-4d8b-a5a8-96ff46c621fc",
+            "Value": {
+                "id": "36adab0f-6e7a-447e-8223-97b161ec6427",
+                "resourcePath": "scripts\\_explosion\\_explosion.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ca0e1f06-7f47-467d-8e7a-bd98b9bdc836",
+            "Value": {
+                "id": "a3e45a78-1bb4-4f87-a7d2-d42b6c70d386",
+                "resourcePath": "views\\ca0e1f06-7f47-467d-8e7a-bd98b9bdc836.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "cbd236df-3970-468f-8fd3-972ed63d56ec",
+            "Value": {
+                "id": "6888e874-c803-4e7c-9ca8-b33f3b988085",
+                "resourcePath": "views\\cbd236df-3970-468f-8fd3-972ed63d56ec.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "cc03a8c3-7538-4001-95bd-a09d0f5d97ce",
+            "Value": {
+                "id": "88ba4075-717c-42ee-9d5d-97be491bf15a",
+                "resourcePath": "scripts\\transition\\transition.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "cc4a9712-6939-419f-a6e1-eb10a93066ae",
+            "Value": {
+                "id": "041bdf36-52cd-42de-8cc7-591959ae5acb",
+                "resourcePath": "objects\\obj_datos\\obj_datos.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "cc5fe062-1b55-4056-98f1-2488a44f437f",
+            "Value": {
+                "id": "972fb397-d656-4a24-b271-f7365503d0f0",
+                "resourcePath": "views\\cc5fe062-1b55-4056-98f1-2488a44f437f.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "cc65cdd1-292a-4219-bac3-f33d442f41dc",
+            "Value": {
+                "id": "d6fdd013-a3e2-404e-af5a-1b73c92c613d",
+                "resourcePath": "sprites\\spr_npc_boss\\spr_npc_boss.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "cc98d028-7bdd-4680-85f3-c87a7baa481e",
+            "Value": {
+                "id": "fea44a90-ca83-4ae5-b55e-6d3f71792b04",
+                "resourcePath": "options\\windows\\options_windows.yy",
+                "resourceType": "GMWindowsOptions"
+            }
+        },
+        {
+            "Key": "ccb44574-df2f-4458-bb1d-1db44d0af21b",
+            "Value": {
+                "id": "5ec6f640-4e36-41a3-afbf-2dcfbf6c283b",
+                "resourcePath": "objects\\obj_bala2\\obj_bala2.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "cd564c04-97d1-4c98-8dbb-54fc8ba1ea67",
+            "Value": {
+                "id": "03fe5758-17dd-4820-8a0c-52acb9449049",
+                "resourcePath": "scripts\\tutorial_finger\\tutorial_finger.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "cd81e39f-4a0a-45b3-ab6c-9980911dba3e",
+            "Value": {
+                "id": "acb5185e-11c8-4a56-a17d-41a6259e97f7",
+                "resourcePath": "objects\\obj_guia_colisiones_normales\\obj_guia_colisiones_normales.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "cdbe9cf4-c6c2-499d-b5e6-599c06577f83",
+            "Value": {
+                "id": "fa73835b-0eb6-4d5e-8717-ea30f3ddee37",
+                "resourcePath": "scripts\\@__init_global\\__init_global.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ce0e57b9-423c-4483-9135-424a5a6da69d",
+            "Value": {
+                "id": "4e2640f2-acbc-46fa-aab5-b73134cef8b0",
+                "resourcePath": "scripts\\npc_patrulla\\npc_patrulla.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ce306077-9676-431a-9d49-6cc3740aa32f",
+            "Value": {
+                "id": "e972df91-1769-4ca4-856e-c120430cd745",
+                "resourcePath": "sprites\\spr_referencia_nave\\spr_referencia_nave.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d05be155-0b0d-421c-b5df-efb7c209d618",
+            "Value": {
+                "id": "5e4e2e0b-0567-4540-be99-807465342f4e",
+                "resourcePath": "objects\\obj_explosion_piece\\obj_explosion_piece.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "d0f1cd30-63d3-4db9-9791-001356b0b171",
+            "Value": {
+                "id": "551ef255-3f6a-46ef-831d-985f8b561002",
+                "resourcePath": "objects\\obj_gui_vk\\obj_gui_vk.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "d160058b-8d3e-4510-bce1-47063d5657b2",
+            "Value": {
+                "id": "720fd3e8-3f79-4c65-bf5a-98324db2def6",
+                "resourcePath": "sprites\\spr_bala2\\spr_bala2.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d1a1aaab-e446-4771-bd4e-8beeee785def",
+            "Value": {
+                "id": "28460f50-ac0d-47bf-974b-2faf739f63c3",
+                "resourcePath": "views\\d1a1aaab-e446-4771-bd4e-8beeee785def.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "d2cfad32-2c29-4456-9aaa-7bb32b2b1367",
+            "Value": {
+                "id": "36e2c50d-4f94-4902-88a3-c2bd010380da",
+                "resourcePath": "fonts\\fnt_Gasalt\\fnt_Gasalt.yy",
+                "resourceType": "GMFont"
+            }
+        },
+        {
+            "Key": "d30feb5f-4686-4b90-911e-d9e04b4df9f5",
+            "Value": {
+                "id": "89208c4a-a519-48b0-a691-8ce3b381fac9",
+                "resourcePath": "sprites\\spr_gui\\spr_gui.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d330c166-4d45-46ee-a605-b3b2e25a4f46",
+            "Value": {
+                "id": "08def88e-774c-47b9-93e2-3ba160b3a081",
+                "resourcePath": "scripts\\approach_gradualmente\\approach_gradualmente.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "d35915c5-3407-4542-bb0b-3bf9f033fc97",
+            "Value": {
+                "id": "762d60a9-9ce1-4932-a8be-7cfbc6106728",
+                "resourcePath": "scripts\\attach_to_planet\\attach_to_planet.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "d3a3017a-403c-4328-b36e-6fba6c72d9ef",
+            "Value": {
+                "id": "0a34a87a-ea06-4ee3-b0f6-eb937468b4b4",
+                "resourcePath": "sprites\\spr_volcan\\spr_volcan.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d5fb71c2-222e-4792-82d3-9e63d31051d1",
+            "Value": {
+                "id": "975bc4a0-6093-4c04-bb5b-1183b44e8d6d",
+                "resourcePath": "scripts\\boton_create_DESUSO\\boton_create_DESUSO.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "d691a582-7503-4e6b-9033-d0895719a578",
+            "Value": {
+                "id": "52a41617-7827-4248-8024-98017ec80fff",
+                "resourcePath": "objects\\obj_control_intro\\obj_control_intro.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "d696e254-8173-4f80-b63e-8b7808ecebb6",
+            "Value": {
+                "id": "492e7775-48d8-4254-93e0-9e19a76651d9",
+                "resourcePath": "sprites\\spr_colonizacion\\spr_colonizacion.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d6d3c684-3178-4595-be84-92d4acf798a1",
+            "Value": {
+                "id": "c6680953-b027-4167-abbb-2b8fb91fd81b",
+                "resourcePath": "scripts\\@__init_view\\__init_view.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "d7dd0c6f-9432-48f3-8174-364daea2b0e5",
+            "Value": {
+                "id": "679e42d1-7cde-4a54-a2ee-489fc3d7b153",
+                "resourcePath": "objects\\obj_nivel_2\\obj_nivel_2.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "d908ccb9-828a-4f32-97c8-1f03e6095095",
+            "Value": {
+                "id": "7ec3fec7-ab89-45b2-a1d9-ee6857d22f4e",
+                "resourcePath": "sprites\\spr_gui_vk\\spr_gui_vk.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d9b72030-d266-4f01-a9ef-26570ef28e4c",
+            "Value": {
+                "id": "ef6de65c-511b-4266-bf15-fd0bd2c5a5d9",
+                "resourcePath": "sounds\\snd_accion_denegada\\snd_accion_denegada.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "dac39b85-8c73-492b-a869-815aa94e6c14",
+            "Value": {
+                "id": "6ae91c23-08bf-4676-8afb-a62966b7cb8a",
+                "resourcePath": "scripts\\disparo_origen_centro\\disparo_origen_centro.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "dcdd1824-5aa6-438b-85cc-2320d539754c",
+            "Value": {
+                "id": "5ee747ef-cad3-4c58-8b62-551b0f8aaf81",
+                "resourcePath": "views\\dcdd1824-5aa6-438b-85cc-2320d539754c.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "dce0be2b-b2c4-4ea7-9c8e-ed92c0e055a1",
+            "Value": {
+                "id": "c5611284-219d-4e2b-8f8c-5b6d11e66dcd",
+                "resourcePath": "views\\dce0be2b-b2c4-4ea7-9c8e-ed92c0e055a1.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "dd0e7ce4-3f1c-45c6-bfd9-1022815a52fa",
+            "Value": {
+                "id": "e3b17d0b-c33e-4617-b0be-1e4a51d41256",
+                "resourcePath": "objects\\obj_edificio\\obj_edificio.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "dd98990a-33b7-4062-baa5-8b60cbbcde89",
+            "Value": {
+                "id": "25187fbb-187d-49ae-bfc7-2fa5c83cd2ab",
+                "resourcePath": "views\\dd98990a-33b7-4062-baa5-8b60cbbcde89.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "ddcdd27c-fa8e-4ae7-a0e2-45c2028ccf21",
+            "Value": {
+                "id": "0c23dc85-6e67-4246-a814-eb1e99fe7706",
+                "resourcePath": "sprites\\spr_gui_boton\\spr_gui_boton.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "de09d5a0-060f-4785-8ba6-c158472cdd77",
+            "Value": {
+                "id": "d9e3cbbd-c7d3-4f3d-a54c-074a73cdc5ab",
+                "resourcePath": "objects\\obj_inicio\\obj_inicio.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "de0dc2b8-39d7-4abd-bb19-4d97d1238702",
+            "Value": {
+                "id": "3f63f8ad-9449-440b-8969-60cd7af75597",
+                "resourcePath": "sprites\\spr_caja\\spr_caja.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "de1bba06-f6e7-48ec-8d4e-3fe3f38dfabb",
+            "Value": {
+                "id": "7b455c52-9d59-41e6-8557-0852f4da9dd9",
+                "resourcePath": "scripts\\@draw_set_blend_mode\\draw_set_blend_mode.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "de589593-74f3-4094-93ce-819a190757cb",
+            "Value": {
+                "id": "10ba2c6f-3e44-454d-ba00-2808a553e5da",
+                "resourcePath": "sounds\\snd_bip\\snd_bip.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "ded980bf-33f4-434f-b69b-1534f8940d62",
+            "Value": {
+                "id": "d7faefa7-b2b1-4761-925d-62cd3e742d59",
+                "resourcePath": "scripts\\tab_derecha\\tab_derecha.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "df1194fe-ded7-4e6c-ab80-50c23a5ff36d",
+            "Value": {
+                "id": "e406b470-ab12-462a-86a4-39e61193d3a2",
+                "resourcePath": "scripts\\y_to_gui\\y_to_gui.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "dfe9b8ff-52be-454d-8f98-4a81fef98eae",
+            "Value": {
+                "id": "784bca50-20c1-407b-ab40-482459f59ed2",
+                "resourcePath": "views\\dfe9b8ff-52be-454d-8f98-4a81fef98eae.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "e041d639-669f-4dee-9576-58e71f75f739",
+            "Value": {
+                "id": "fcb49601-f221-4388-a828-82722be8e1ed",
+                "resourcePath": "sprites\\spr_edificio_npc\\spr_edificio_npc.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "e17c64dc-f414-45e5-b91e-90dfa1bfa115",
+            "Value": {
+                "id": "18d510f5-8c10-49f4-8835-3776a7b5d7e5",
+                "resourcePath": "views\\e17c64dc-f414-45e5-b91e-90dfa1bfa115.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "e265f2e5-7c5d-4fd9-b51e-cc6adea57de4",
+            "Value": {
+                "id": "8511c351-a9f4-48c9-91fb-0bdf8626c348",
+                "resourcePath": "scripts\\@__background_set\\__background_set.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "e3f61a12-f366-49c8-8a14-75f326e4fda3",
+            "Value": {
+                "id": "368c77e5-81fa-4a07-a6a2-1b25f3c9b052",
+                "resourcePath": "objects\\obj_sol\\obj_sol.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "e3f7eaf9-da73-4e50-aa83-b2bd796e3488",
+            "Value": {
+                "id": "41d6b5c4-ac20-495d-8082-e7f76493cb90",
+                "resourcePath": "scripts\\chispas\\chispas.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "e406aae5-6f9e-4b2c-b3de-d9a6239cbbf6",
+            "Value": {
+                "id": "7ff27178-0a4f-4997-99c8-3cb89f535295",
+                "resourcePath": "sprites\\spr_gui_boton_a\\spr_gui_boton_a.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "e41b20fd-79a4-468b-b5eb-b109df76707a",
+            "Value": {
+                "id": "ca7aafe6-3522-4fef-a87a-f535d0bfc55d",
+                "resourcePath": "scripts\\scr_arma_split\\scr_arma_split.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "e424d24d-49e2-4e27-abbe-d42de018480f",
+            "Value": {
+                "id": "a9568862-33d1-45d5-bc11-f087432eef62",
+                "resourcePath": "objects\\obj_draw_Fore5\\obj_draw_Fore5.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "e42bf5cc-3f46-4d67-a6d0-a4885a11ac3f",
+            "Value": {
+                "id": "55de8b4c-4076-4ffc-934f-6a8618eef7ad",
+                "resourcePath": "options\\android\\options_android.yy",
+                "resourceType": "GMAndroidOptions"
+            }
+        },
+        {
+            "Key": "e603c1d5-476f-4b1d-b6f3-4810a1a6d9e3",
+            "Value": {
+                "id": "4420b90c-c929-412f-a4ec-daf6d9d9ffd4",
+                "resourcePath": "sprites\\spr_control\\spr_control.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "e6763f82-9d1f-4617-a3c4-1345cba1b79c",
+            "Value": {
+                "id": "e1c2d181-191f-43be-9262-75f97354d2c6",
+                "resourcePath": "scripts\\destacar\\destacar.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "e725096c-ee2a-4c30-85dd-a808b9640ca8",
+            "Value": {
+                "id": "32c5b8f7-d25d-4d7a-bfbb-acff616d5007",
+                "resourcePath": "objects\\obj_bandera\\obj_bandera.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "e8934420-fb9d-48e7-bacb-e2830d39aeba",
+            "Value": {
+                "id": "67a3c078-ff2f-49e2-977b-f2674b387c2c",
+                "resourcePath": "objects\\obj_camera\\obj_camera.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "e8f65e8b-41c9-421f-a5b5-b46303e86cb4",
+            "Value": {
+                "id": "2fc5550c-ab53-4dc5-ba48-e32cb3f0778b",
+                "resourcePath": "objects\\obj_explosion\\obj_explosion.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "e917aca6-c23a-4514-9270-34d96aa9d847",
+            "Value": {
+                "id": "eba1b51f-9b3e-4584-9e3c-f1cd684efa31",
+                "resourcePath": "views\\e917aca6-c23a-4514-9270-34d96aa9d847.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "e9520b47-62c7-45d5-a60f-882980cfdd9e",
+            "Value": {
+                "id": "41757d3a-148f-432e-aba2-122c69ab9c20",
+                "resourcePath": "rooms\\rm_procedural\\rm_procedural.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "eaacb847-b98d-4834-9d41-37e451a6e7b4",
+            "Value": {
+                "id": "f157c7d7-6259-4df2-bf36-0f6516dfa3eb",
+                "resourcePath": "shaders\\sh_rojo\\sh_rojo.yy",
+                "resourceType": "GMShader"
+            }
+        },
+        {
+            "Key": "eb0d25ee-73ef-4650-a7db-89973416c9dd",
+            "Value": {
+                "id": "a9cbd37c-0775-4b5a-81ba-f5b5f4844fde",
+                "resourcePath": "objects\\obj_part_rocas\\obj_part_rocas.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "ec7647e5-6b4e-457e-b476-c6cb236caf95",
+            "Value": {
+                "id": "f119a043-56dc-4118-8f87-5d07f7b40af8",
+                "resourcePath": "scripts\\@__background_set_internal\\__background_set_internal.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "ecc3a19d-90ce-4822-9bfc-0db744dd4e5b",
+            "Value": {
+                "id": "1072c45d-eb98-4654-a2e6-371820f821b1",
+                "resourcePath": "views\\ecc3a19d-90ce-4822-9bfc-0db744dd4e5b.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "ecd8300d-5a33-47e2-aa70-19d2cf1b518e",
+            "Value": {
+                "id": "7480c370-72cc-4048-bb80-7254f2a5b6b1",
+                "resourcePath": "sprites\\spr_player_fly\\spr_player_fly.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "ee994953-1064-4251-8eb3-ab261a47e8bd",
+            "Value": {
+                "id": "2c46f8ed-e0be-403c-8b1a-d2b3f2b11b75",
+                "resourcePath": "scripts\\@action_next_room\\action_next_room.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "efcd623e-ece3-4929-95bd-766f502c8fb2",
+            "Value": {
+                "id": "37605e9e-2f5d-40fe-8bc3-e293fccc19a3",
+                "resourcePath": "rooms\\rm_cinematica_inicial\\rm_cinematica_inicial.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "f044b4a2-2da2-4afd-8128-51d3e067dae8",
+            "Value": {
+                "id": "779d0f04-0dde-4933-94f9-bbcd6a6382c4",
+                "resourcePath": "scripts\\scr_tinte_vida\\scr_tinte_vida.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "f0d85c52-083a-4d10-9925-ac667b59cda6",
+            "Value": {
+                "id": "811e699a-6a21-4653-bca1-5310c97557d2",
+                "resourcePath": "scripts\\@__init_background\\__init_background.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "f14bb578-bd01-4ec7-8d76-96f2b18972ce",
+            "Value": {
+                "id": "5d422897-27bb-4cd9-a422-62b2ab57200b",
+                "resourcePath": "scripts\\@__view_set_internal\\__view_set_internal.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "f2290f95-8090-430e-99af-a3ba8694b272",
+            "Value": {
+                "id": "84b4ad1e-e93a-4b66-91a6-b95361201c75",
+                "resourcePath": "objects\\obj_npc_peon\\obj_npc_peon.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "f2615460-8c02-4dcb-9342-eeeeed5be653",
+            "Value": {
+                "id": "97319d25-a614-405c-8559-2ca6123dd0df",
+                "resourcePath": "views\\f2615460-8c02-4dcb-9342-eeeeed5be653.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "f29443b0-3bd0-4b7c-be27-53fc2abc488b",
+            "Value": {
+                "id": "e0da70ea-4c9b-4674-ae9c-2e4f5daf8f95",
+                "resourcePath": "scripts\\hovering\\hovering.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "f2e31050-dcd4-4f9d-8a98-bd38871e5c4a",
+            "Value": {
+                "id": "e6b1e2f2-fc26-4adc-a40f-93d8d39dbf00",
+                "resourcePath": "extensions\\Advanced_circle_drawing\\Advanced_circle_drawing.yy",
+                "resourceType": "GMExtension"
+            }
+        },
+        {
+            "Key": "f46591aa-db6d-41a7-b8ea-ccc8b3e4ed19",
+            "Value": {
+                "id": "cae3e46b-f0f7-47de-a5fa-1ba086dccf6d",
+                "resourcePath": "objects\\obj_enem_antena\\obj_enem_antena.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "f4ebb417-2ad1-40c2-86ba-7ac3de886bed",
+            "Value": {
+                "id": "f9803ee8-d453-43ab-bb78-bbf733f8f925",
+                "resourcePath": "sprites\\spr_canion\\spr_canion.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "f596d235-01f1-4012-964b-16d208364b21",
+            "Value": {
+                "id": "0817bba3-e2c2-4b1d-9c00-d1e2b12728d8",
+                "resourcePath": "sprites\\spr_explosion_center\\spr_explosion_center.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "f5b65f89-5151-4d86-a4e6-936e66a22589",
+            "Value": {
+                "id": "4107d752-518d-4505-a2d9-faf754683414",
+                "resourcePath": "sprites\\sGun\\sGun.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "f5bbeb3a-de20-4a97-93f0-e0866d986fc9",
+            "Value": {
+                "id": "aefbe132-f677-4505-9ca6-38b0e162e737",
+                "resourcePath": "scripts\\hovering1\\hovering1.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "f75a7750-b9f5-4d06-a8ce-9d871848c33e",
+            "Value": {
+                "id": "9f202def-c24c-431b-9413-3129eba0cb6a",
+                "resourcePath": "rooms\\rm_nivel_2\\rm_nivel_2.yy",
+                "resourceType": "GMRoom"
+            }
+        },
+        {
+            "Key": "f7a8c0c5-f09c-4fc7-831f-d49f30da770d",
+            "Value": {
+                "id": "e09b343f-f060-40a4-a895-837263d2af52",
+                "resourcePath": "sounds\\snd_bip_seleccion\\snd_bip_seleccion.yy",
+                "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "f8ee4111-7a10-4cd9-996c-2c3b7bda4470",
+            "Value": {
+                "id": "41f378e7-f753-4bff-a637-4c1cd76ebe7e",
+                "resourcePath": "views\\f8ee4111-7a10-4cd9-996c-2c3b7bda4470.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "fb10da11-b9b9-45f4-955f-2233082bf29a",
+            "Value": {
+                "id": "713e40ae-77c6-427d-a802-8b663caa141a",
+                "resourcePath": "scripts\\scr_input\\scr_input.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "fba67611-534d-4bd8-bf92-0925c1a763b3",
+            "Value": {
+                "id": "de280171-e4c6-450e-ba6f-65b6df3d57f0",
+                "resourcePath": "objects\\obj_text\\obj_text.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "fdcaec88-bb5f-4d8b-b820-1e9a37e14623",
+            "Value": {
+                "id": "6f763436-098f-493a-910e-ef7fa5642c12",
+                "resourcePath": "objects\\obj_boton_colonizar\\obj_boton_colonizar.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "fe7e13fe-a6ac-428c-8f13-e4dc390908af",
+            "Value": {
+                "id": "44173882-2168-48f9-b51b-ab9b8f5c95c5",
+                "resourcePath": "objects\\obj_joystick\\obj_joystick.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "fed67745-9342-44d7-a48e-17fe371923e8",
+            "Value": {
+                "id": "bdc70cb6-d2ca-44f8-b611-3831bb86c92a",
+                "resourcePath": "scripts\\mod_max_speed\\mod_max_speed.yy",
+                "resourceType": "GMScript"
+            }
+        },
+        {
+            "Key": "fefeb522-fe17-423b-bafb-d31c30d5d3f8",
+            "Value": {
+                "id": "1ada74cc-3e9a-4a75-b850-1dcdcac2c5c0",
+                "resourcePath": "views\\fefeb522-fe17-423b-bafb-d31c30d5d3f8.yy",
+                "resourceType": "GMFolder"
+            }
+        }
+    ],
+    "script_order": [
+        "fb10da11-b9b9-45f4-955f-2233082bf29a",
+        "31dffcff-ed66-45fc-b2a1-b4730758a3d8",
+        "6b44222c-702a-4dfa-b4c9-59cf4aa35880",
+        "21f04136-3013-41c2-91ef-256b37f807ac",
+        "6471d63a-46dc-4c7d-9935-7ea73a7b9c1b",
+        "79e44a88-46e3-4fc0-aa1e-1546ff433224",
+        "b6a3371d-5116-44d9-b8d3-434e53679edd",
+        "a3a63940-c0c6-4621-a628-0ad3071beb89",
+        "3f9c0074-6eaa-426a-a824-05356d2ddf3e",
+        "f044b4a2-2da2-4afd-8128-51d3e067dae8",
+        "b4167c8d-66fa-4d8a-be1c-21edfacd1808",
+        "16497590-c1b9-4efa-bcc4-26e1ac6965c2",
+        "881e836a-7c7e-473f-9be2-bb26f464108f",
+        "e41b20fd-79a4-468b-b5eb-b109df76707a",
+        "c397b136-ff3e-4fea-acf9-39649c85221e",
+        "dac39b85-8c73-492b-a869-815aa94e6c14",
+        "7287fd7e-a56e-4d30-b751-4da8bdf19c24",
+        "0f81441e-1379-4b32-ac1d-7ad453b91051",
+        "9eeacb88-7c87-469d-bdaa-e06bba6ae54c",
+        "53f227da-e648-4d23-a86e-0a3590dc92a1",
+        "c72eeab8-1305-4f2c-ab04-0d4ab7772935",
+        "80a01cb2-f492-484b-9038-7001cbeffb1f",
+        "03645afd-d1df-495d-b572-32217e8dd036",
+        "ce0e57b9-423c-4483-9135-424a5a6da69d",
+        "0e9610f5-b2bb-4195-ad54-87132ecd7ffb",
+        "b0f57d3d-0812-4e27-8671-78a4bfc5cc37",
+        "29d7d77e-cca3-4dfe-9d75-44e1c6ccc5d6",
+        "4fefd2e6-06c1-4cb7-9f3e-459c9df45e47",
+        "5019f93b-b5d5-4b83-9f05-4b878fb205a3",
+        "56d89f95-d407-49a8-8190-adf436be309d",
+        "c16a8da4-4b17-4d23-b554-a9058864240e",
+        "9073d2a1-ca08-4852-8c8c-77c31c3a089e",
+        "211c1b6c-0375-4a2c-b4dd-f0b89ac44ed5",
+        "b6d81a18-c1bb-4f85-9b16-da3d4b1d947d",
+        "c8beaf8a-16c4-442c-beb9-1e2b957ecf27",
+        "96c37ea5-0a8a-488a-b1f5-8814e84c7f14",
+        "d35915c5-3407-4542-bb0b-3bf9f033fc97",
+        "779be287-9e05-4eda-b601-f77feb3b8464",
+        "5223e934-75d9-44f4-90b9-e5c810306a23",
+        "3c334e51-dde0-474e-bc84-a52be6a789cc",
+        "3a714aeb-817c-4acf-a552-d6c74ec4ce6c",
+        "a13ef8ed-bf6a-4821-a750-5711604a14e2",
+        "b2246358-a1f8-4f73-9fbf-78ade1c27f9b",
+        "7d89803c-865f-412c-a162-87b4d13f3c1c",
+        "d330c166-4d45-46ee-a605-b3b2e25a4f46",
+        "77f6f7f7-8d65-4945-a947-9a0e5f1166e1",
+        "b165c5fb-bf29-43aa-9509-019d38d007b1",
+        "1c54907a-8576-4b6d-88da-5ed58bdb746f",
+        "36313020-4526-451b-bbc5-97fad412d412",
+        "728db537-8525-4593-bacc-d8ad6449d064",
+        "f29443b0-3bd0-4b7c-be27-53fc2abc488b",
+        "f5bbeb3a-de20-4a97-93f0-e0866d986fc9",
+        "cc03a8c3-7538-4001-95bd-a09d0f5d97ce",
+        "65831aba-ca71-4b6b-990e-29fcf1c721ff",
+        "7797cf90-31ed-42df-b0c4-49017c75c159",
+        "445ffbff-c76c-4773-a9a1-1d6efd8186bc",
+        "03b6a3fb-e75d-48c3-b54f-452af509ce1c",
+        "be9373ed-365f-4ad3-95da-9173ac9cbefb",
+        "054848d2-37c8-4914-a51c-8a564dc258d2",
+        "e6763f82-9d1f-4617-a3c4-1345cba1b79c",
+        "23a29884-9dc2-40d4-b1b2-af60828c4fb7",
+        "c9e563fe-134a-4d8b-a5a8-96ff46c621fc",
+        "e3f7eaf9-da73-4e50-aa83-b2bd796e3488",
+        "0cfac94d-d08b-4e94-8708-bfc12601097a",
+        "c8e1f530-b27f-48ae-8567-07be413e07f8",
+        "abfd288e-d94a-4951-be32-284a87f99883",
+        "a2db6031-6f92-4f1d-ace6-3a6a3e81504a",
+        "03164af0-b13f-42c7-b260-226b0565b2b5",
+        "1e24adb4-8560-4014-b5b8-ee2777d5d3b8",
+        "6f4e8fa2-8b4f-4369-b151-25d6db5d160e",
+        "8e3d4d71-b7b1-49d2-bdc2-0ffc602b764f",
+        "ded980bf-33f4-434f-b69b-1534f8940d62",
+        "cd564c04-97d1-4c98-8dbb-54fc8ba1ea67",
+        "d5fb71c2-222e-4792-82d3-9e63d31051d1",
+        "89371b13-ed38-4cbf-a19b-7f92c8b388c7",
+        "2f985682-d873-474b-be2d-e2f3c419d7e1",
+        "ee994953-1064-4251-8eb3-ab261a47e8bd",
+        "61a7573f-a86d-40c7-a024-5e7fd2881ca0",
+        "744ecca7-6aa4-4684-b55c-bb51344da9aa",
+        "ba037fe7-53d8-47f1-a81c-37f17117d022",
+        "9ec990bf-7c1d-4393-b9d3-c8f5cbf06d21",
+        "e265f2e5-7c5d-4fd9-b51e-cc6adea57de4",
+        "4dfcce71-2c5d-4152-9d5b-73d86329516c",
+        "ec7647e5-6b4e-457e-b476-c6cb236caf95",
+        "f0d85c52-083a-4d10-9925-ac667b59cda6",
+        "de1bba06-f6e7-48ec-8d4e-3fe3f38dfabb",
+        "22e0f4b6-ab59-4792-bc72-741fd69b8cc6",
+        "821d2f28-89fc-42d6-b716-d8d2ae57bc53",
+        "9021d589-a3ce-4218-998e-cabe3ea71e2c",
+        "1682bbe2-bcb6-4ebc-9c3e-42cccedaebbd",
+        "c7c37321-8acb-48ab-9146-add4edaac0b7",
+        "f14bb578-bd01-4ec7-8d76-96f2b18972ce",
+        "d6d3c684-3178-4595-be84-92d4acf798a1",
+        "cdbe9cf4-c6c2-499d-b5e6-599c06577f83",
+        "a910974e-3c9f-4cca-9352-2096ca72ac8d",
+        "6d703f71-ae7a-4e26-908f-4d1378363e58",
+        "be1cf1aa-fc7a-47d3-aba7-6e6f8bd4802a",
+        "fed67745-9342-44d7-a48e-17fe371923e8",
+        "c30c2c88-d11d-4aab-9c2b-42c282c8f490",
+        "41e39854-d391-42ad-a3fe-c47c55190f44",
+        "c35ee6ed-ed86-49d5-81ca-78c7b972651f",
+        "b7fe24cf-2fea-4c82-9977-702715147fd5",
+        "df1194fe-ded7-4e6c-ab80-50c23a5ff36d",
+        "8f0b5456-fa22-4b5c-9f0d-900170d14603"
+    ],
+    "tutorial": ""
+}

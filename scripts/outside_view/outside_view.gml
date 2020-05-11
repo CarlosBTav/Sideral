@@ -5,5 +5,5 @@
 var dist = 0; //Distancia extra fuera del borde
 if(argument_count>0)dist = argument[0];
 
-if (collision_rectangle((x-obj_camera.view_w_half) - dist, (y-obj_camera.view_h_half) - dist,obj_camera.view_w + (dist*2), obj_camera.view_h + (dist*2), id,false,false))return true;
+if (collision_rectangle(global.cam_x - dist, global.cam_y - dist,global.cam_x + global.view_w +dist, global.cam_y + global.view_h +dist, id,false,false))return true;
 else return false;

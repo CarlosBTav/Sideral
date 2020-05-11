@@ -6,9 +6,9 @@
     "For3D": false,
     "HTile": false,
     "VTile": false,
-    "bbox_bottom": 43,
+    "bbox_bottom": 34,
     "bbox_left": 0,
-    "bbox_right": 15,
+    "bbox_right": 18,
     "bbox_top": 0,
     "bboxmode": 0,
     "colkind": 1,
@@ -34,13 +34,20 @@
                     "mvc": "1.0",
                     "FrameId": "c17b4fad-a74e-4279-a0ee-0b3d235c5152",
                     "LayerId": "7e36a8fa-dd2d-4a49-94c0-b16a913f020a"
+                },
+                {
+                    "id": "e593d258-84a5-4885-9d99-08cbfe19eb72",
+                    "modelName": "GMSpriteImage",
+                    "mvc": "1.0",
+                    "FrameId": "c17b4fad-a74e-4279-a0ee-0b3d235c5152",
+                    "LayerId": "e05f5534-0b3c-430b-9570-558d6a39a13f"
                 }
             ]
         }
     ],
     "gridX": 0,
     "gridY": 0,
-    "height": 44,
+    "height": 35,
     "layers": [
         {
             "id": "7e36a8fa-dd2d-4a49-94c0-b16a913f020a",
@@ -52,9 +59,20 @@
             "name": "default",
             "opacity": 100,
             "visible": true
+        },
+        {
+            "id": "e05f5534-0b3c-430b-9570-558d6a39a13f",
+            "modelName": "GMImageLayer",
+            "mvc": "1.0",
+            "SpriteId": "6009d17d-92bc-481f-8c3d-5a76442e15b7",
+            "blendMode": 0,
+            "isLocked": false,
+            "name": "Layer 1",
+            "opacity": 100,
+            "visible": true
         }
     ],
-    "origin": 0,
+    "origin": 4,
     "originLocked": false,
     "playbackSpeed": 1,
     "playbackSpeedType": 1,
@@ -64,7 +82,7 @@
     "swfPrecision": 2.525,
     "textureGroupId": "1225f6b0-ac20-43bd-a82e-be73fa0b6f4f",
     "type": 0,
-    "width": 16,
-    "xorig": 8,
-    "yorig": 22
+    "width": 19,
+    "xorig": 9,
+    "yorig": 17
 }

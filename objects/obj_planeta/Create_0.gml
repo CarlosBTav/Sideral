@@ -1,4 +1,6 @@
 /// @description Ponemos todo a 0 para que no de error mientras se transfieren las variables.
+//El planeta y sus propiedades se definen con los scripts de creación de planeta llamado desde obj_inicio o desde el codigo de creación de cada objeto en la room para los planetas que queremos definir/colocar manualmente
+
 masa =0;
 colonizado = false;
 enemigo = false;
@@ -14,16 +16,21 @@ terrenos_elevados = 0;
 tipo_planeta = planetas.normal;
 planeta_liquido = false;
 escudo = false;
+atacando = false;
+in_bg = false;
+mejoras=0; //Establece las mejoras que tiene el planeta y se declara en el menu tienda
 
-atacando = false
-
-offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+offsetDist = 640 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
 radioDist = 660 * image_xscale; // Para crear la fixture
-dist_atmosfera = radioDist+800*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del planeta
+dist_atmosfera = 1200*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del planeta
 angulo = -90; //para poner los objetos en "attached objects"
 
+//Shader para poner negro el planeta cuando esté al fondo(DESUSO)
+flash = -.5;
+flash_q = shader_get_uniform(sh_saturation, "Position");
 
-//**********************************partciulas lava************************************
+
+#region partciulas lava
 //Particle System
 part_sys_lava_sparkles = part_system_create();
 part_system_depth(part_sys_lava_sparkles,-11);
@@ -44,3 +51,4 @@ part_type_speed(part_lava_sparkles,1,1.5,0,1);
 
 part_emit_lava_sparkles = part_emitter_create(part_sys_lava_sparkles)
 part_emitter_region(part_sys_lava_sparkles,part_emit_lava_sparkles,x,x,y,y,ps_shape_ellipse,ps_distr_linear);
+#endregion

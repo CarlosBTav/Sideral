@@ -1,11 +1,24 @@
+//Update alfa
+image_alpha = lerp(image_alpha,image_alpha_to,0.1);
+
 if (global.control_mode != control_modes.botones){
 	var temp_joystick;
-	
+		
 	//Según el modo, elegir el centro(x,y) del joystick
 	#region Modo 1:(movil)
 	if (global.joystick_mode = 1){
 		for(temp_joystick=0; temp_joystick<4; temp_joystick++){
-			if(device_mouse_check_button(temp_joystick,mb_left) && device_mouse_x_to_gui(temp_joystick)< display_get_gui_width()/3 && activado=-1){
+			//Si se sale del circulo seguir al dedo.
+			if(activado=temp_joystick){
+				var xx=device_mouse_x_to_gui(temp_joystick)
+				var yy=device_mouse_y_to_gui(temp_joystick)
+				if(xx-x>joystick_ratio)x+=xx-x-joystick_ratio;
+				else if(xx-x<-joystick_ratio)x+=xx-x+joystick_ratio;
+				if(yy-y>joystick_ratio)y+=yy-y-joystick_ratio;
+				else if(yy-y<-joystick_ratio)y+=yy-y+joystick_ratio;
+			}
+			//Establecer x e y iniciales
+			else if(device_mouse_check_button(temp_joystick,mb_left) && device_mouse_x_to_gui(temp_joystick)< display_get_gui_width()/3 && activado=-1){
 				x = device_mouse_x_to_gui(temp_joystick);
 				y = device_mouse_y_to_gui(temp_joystick);
 				activado = temp_joystick; //indicamos que device_mouse es el que tiene el control
@@ -13,7 +26,7 @@ if (global.control_mode != control_modes.botones){
 	    }
 		if(activado = -1){ //Si ya es seguro que no se está pulsando (En la zona de movimiento) poner el joystick en su lugar por defecto
 			x = display_get_gui_width()/5;
-			y = display_get_gui_height()/1.3;	
+			y = display_get_gui_height()/1.3;
 		}
 	}
 	#endregion	
@@ -30,6 +43,7 @@ if (global.control_mode != control_modes.botones){
 	}
 	#endregion
 	
+	//Funcionar y mover
 	for(temp_joystick=0; temp_joystick<4; temp_joystick++){
 		if (activado = temp_joystick){
 			var temp_dir = point_direction(x,y,device_mouse_x_to_gui(temp_joystick),device_mouse_y_to_gui(temp_joystick));

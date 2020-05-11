@@ -1,5 +1,6 @@
 /// @description Variables
 //if (os_type != os_android) instance_destroy();
-display_set_gui_size(1280, 720);
-global.alpha_gui = 0.5;
-image_alpha = global.alpha_gui;
+
+image_alpha = 0.5;
+image_alpha_to = image_alpha;
+alfa_default=0.3;

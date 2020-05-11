@@ -1,4 +1,4 @@
-/// @description code for TRYING to deleting particles
+/// @description code to TRY deleting particles
 //part_particles_clear(part_emit_chispas)
 //part_type_destroy(part_chispas)
 //part_emitter_clear(part_sys_chispas,part_emit_chispas)

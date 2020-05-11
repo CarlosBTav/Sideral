@@ -1,33 +1,9 @@
 /// @description Trackeo de objetivos
 
-if(instance_exists(obj_nave)){
-	#region Objetivos por nivel	
-	if (room==rm_nivel_1){
-		if (obj_nave.impulsando and obj_menu_pausa.goal[0] = false){
-			obj_menu_pausa.goal[0] = true;
-		}
-		if(obj_nave.landed and obj_nave.attached.y < 8000 and obj_menu_pausa.goal[1] = false){
-			obj_menu_pausa.goal[1] = true;
-		}
-		else if(obj_nave.attached.y < 8000 and obj_nave.attached.colonizado == true and obj_menu_pausa.goal[2] = false){
-			obj_menu_pausa.goal[2] = true;
-		}
-	}
-	if (room== rm_nivel_2){
-		obj_menu_pausa.goal[0] = true;
-		obj_menu_pausa.goal[1] = true;
-		obj_menu_pausa.goal[2] = true;
-	}
-	#endregion
+if(instance_exists(obj_nave) and instance_exists(obj_menu_pausa)){
 	//Abrir portal
 	if (notif_done[0] and notif_done[1] and notif_done[2] and !obj_portal.active and !notif_active){ //*1
-		obj_portal.active=true;
-		global.hasControl = false;
-		with(obj_camera){
-			foco = obj_portal;
-			alarm[1] = room_speed * 4; //Aguantar la cámara unos segundos en el portal
-		}
-		screenshake(10,3);
+		abrir_portal();
 	}
 
 	//Notificaciones

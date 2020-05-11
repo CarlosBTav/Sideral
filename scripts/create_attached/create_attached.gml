@@ -1,8 +1,9 @@
 /// @description create_attached(obj,cantidad,scale);
+/// Crea un objeto no físico atado al planeta mediante una lista.
 /// @param obj
 /// @param cantidad
 /// @param scale
-var obj,cantidad,i,obj_attached,img,scale,orientation,pos_angular,at_scale;
+var obj,cantidad,i,obj_attached,img,scale,orientation,pos_angular;
 
 obj = argument[0];
 cantidad = argument[1];
@@ -10,7 +11,6 @@ if(argument_count > 2)scale = argument[2];
 else scale = 1;
 
 lista[obj] = ds_list_create();
-
 
 for (i=0; i < cantidad; i = i+1){
     obj_attached[i] = instance_create_depth(x,y,next_layer,obj);

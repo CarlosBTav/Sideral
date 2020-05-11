@@ -1,7 +1,7 @@
 {
     "id": "7e9d92bf-c840-43ac-b2d6-35d79bc78016",
     "modelName": "GMExtension",
-    "mvc": "1.0",
+    "mvc": "1.2",
     "name": "Draw_Trail_extensions",
     "IncludedResources": [
         "Sprites\\spr_zigzag",
@@ -33,6 +33,7 @@
     "copyToTargets": -1,
     "date": "2019-02-01 08:01:06",
     "description": "",
+    "exportToGame": true,
     "extensionName": "",
     "files": [
         
@@ -53,9 +54,12 @@
     "maccompilerflags": "",
     "maclinkerflags": "",
     "macsourcedir": "",
+    "options": null,
+    "optionsFile": "options.json",
     "packageID": "",
     "productID": "",
     "sourcedir": "",
+    "supportedTargets": -1,
     "tvosProps": false,
     "tvosSystemFrameworkEntries": [
         

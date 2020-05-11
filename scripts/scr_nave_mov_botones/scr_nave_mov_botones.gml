@@ -1,6 +1,6 @@
 /// @description scr_nave_mov
 
-scr_input();
+//scr_input();
 
 if (phy_angular_velocity > 250)giro = 20;
 else giro = 30;

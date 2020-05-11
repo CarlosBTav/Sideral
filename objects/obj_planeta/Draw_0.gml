@@ -1,7 +1,16 @@
-/// @description Dibujar circulo alrededor de planeta
+/// @description 
 draw_self();
 
-//Circulo de objetivo
+#region shader negro (profundidad)
+if(tipo_planeta = planetas.enemigo){
+	shader_set(sh_saturation);
+	shader_set_uniform_f(flash_q, flash);
+	draw_self();
+	shader_reset();
+}
+#endregion
+
+#region Circulo de objetivo
 if (instance_exists(obj_nave)){
     var nave = instance_nearest(x, y, obj_nave);
     if (distance_to_point(nave.x,nave.y) < 1300 * image_xscale and alpha > 0){
@@ -14,8 +23,9 @@ if (instance_exists(obj_nave)){
         }
     }
 }
+#endregion
 
-///attacheds step
+#region attacheds step
 //ATENCION! Si usamos VAR i en cualquier parte del codigo de este objecto la "i" no se pasará al script!!
 for (quant=0; quant<torretas; quant+=1){
     attached_step(obj_torreta,false,offsetDist+50*image_xscale)
@@ -38,6 +48,7 @@ for (quant=0; quant<arbustos_secos; quant+=1){
 for (quant=0; quant<enem_antenas; quant+=1){
     attached_step(obj_enem_antena);
 }
+#endregion
 
 #region draw terreno elevado
 var col,angle,xx,yy,i;
@@ -59,6 +70,7 @@ for(i=0;i<terrenos_elevados;i++){
 }
 #endregion
 
-//debug
+#region debug
 //draw_circle_colour(x,y,radioDist+1200,c_white,c_white,true);
 //draw_circle(x,y,radioDist+2000,true)
+#endregion

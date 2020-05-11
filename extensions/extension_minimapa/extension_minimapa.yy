@@ -1,7 +1,7 @@
 {
     "id": "13a8251a-69ab-46a0-b0ae-706c55022d6b",
     "modelName": "GMExtension",
-    "mvc": "1.0",
+    "mvc": "1.2",
     "name": "extension_minimapa",
     "IncludedResources": [
         "Scripts\\scr_minimap"
@@ -20,6 +20,7 @@
     "copyToTargets": -1,
     "date": "2019-02-01 08:01:06",
     "description": "",
+    "exportToGame": true,
     "extensionName": "",
     "files": [
         
@@ -40,9 +41,12 @@
     "maccompilerflags": "",
     "maclinkerflags": "",
     "macsourcedir": "",
+    "options": null,
+    "optionsFile": "options.json",
     "packageID": "",
     "productID": "",
     "sourcedir": "",
+    "supportedTargets": -1,
     "tvosProps": false,
     "tvosSystemFrameworkEntries": [
         

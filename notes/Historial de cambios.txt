@@ -101,7 +101,7 @@ Este es el historial de cambios:
 	-[Improve] Balas no físicas. Añadida velocidad de la nave a la velocidad de la bala. Añadidas colisiones no físicas.	
 	-[new]Añadido vida a las rocas.
 ·10/03:
-	-[New]Protocolo: Ahora los particles system se nombrarán con un "ps_" al principio,los particle type con un "pt_" y los emiter con "pe_"
+	-[CHANGED]Protocolo: Ahora los particles system se nombrarán con un "ps_" al principio,los particle type con un "pt_" y los emiter con "pe_"
 	-[new]Añadido efecto particulas rotura para las rocas.
 	-[improve]Ordenado de capas. Las nebulosas se generan en su capa y el objeto de background y foreground de los planetas se genera en +1 y -1 depth a la capa de los planetas.*Es importante por tanto que la separación entre capas sea al menos de unos pocos "depth" de distancia para este tipo de usos.
 ·11/03:
@@ -115,7 +115,7 @@ Este es el historial de cambios:
 	-[Change]Ahora la capa obj_draw_back tiene su propia layer y la capa de planetas está por encima de la nave.
 	-[Improved]Ahora los objetos attacheds se crean especificamente en una profundidad que es uno más que el planeta para asegurar que se crean detrás de este.
 	-[new]Nuevo objeto obj_desintegrar, que lo que hace es reproducirse cuando se rompe una roca para darle mejor sensación de que se desintegra.
-	-[Improved]Mejorado el sistema de en v rojecimiento de los asteroides cuando se acercan a planetas.Ahora también afecta al sol.
+	-[Improved]Mejorado el sistema de enrojecimiento de los asteroides cuando se acercan a planetas.Ahora también afecta al sol.
 	-[NEW!]Ahora el sistema de gravedad se puede aplicar a multiples instancias!
 	-[Fixed]Añadido seguimiento multitouch al objeto joystick para que funcione correctamente(Antes al presionar con varios dedos estropeaba el joystick)
 	-[Improved]Luna deja de orbitar cuando choca con rocas y además conserva su inercia.
@@ -135,4 +135,89 @@ Este es el historial de cambios:
 	-[changed]Elimandos botones no vk de la room para crearlos dinámicamente desde glados al inicio de la room (Los botones de un toque) o desde el scr_input (Los que hay que mantener pulsados)
 	-[Changed]Cambiado el check de la barra espaciadora(disparar) por una variable: b_shoot
 	-[Fixed]Al pasar de nivel la nave se resetea(Cosa que puede que cambie en el futuro) y reinicia el modo de control.Ahora el modo de control está en el inicio de glados solo y así no se resetea nunca mientras estemos en el juego.
+·20/05:
+	-[Improved]Acelerada la velocidad de skip de la intro cinemática
+	-[Improved]Mejorada la cámara Debug con control de velocidad y zoom más algunos arreglos.
+	-[NEW]Añadido modo lejania para los planetas enemigos: control profundidad + shader negro + bajada alfa de atmosfera + deacticate phy_active,gravedad + deactivar colisión balas..
+	-[NEW]Barra de escudo funcional.
+	-[Added]Ahora el escudo también para balas enemigas pero se gasta la hacerlo.
+	-[Fixed]Checkeo de nave en step portal solo si existe.
+	-[Changed]Cambiado un poco la apertura y cierre(nuevo) del portal.Mejorable.
+	-[Improved]Rebote y daño del rebote dependiente del ángulo de impacto
+	-[Improved]Aterrizaje de la nave en planeta solo con las físicas(Mejor rozamiento y rebote).Desactivado temporalmente el pocisionamiento forzado if landed.
+	-[Fixed]Adaptado IA de esquivar planetas para los npcs que ahora son no_phy y por ello tenia que ajustarse un poco el sistema ajustando que image_angle es el contrario a ph_rotation porque van en sentidos contrarios.
+	-[Added]Modo pausa que de momento solo afecta a la nave y que guarda su velocidad para luego retomarla.
+	-[New]Sistema para attachear un una plataforma física a un planeta y que lo siga con joints(Hacemos esto en vez de pocisionamiento por código porque eso hace que no haya fricción con la nave).
+	-[New]Script attach_to_planet attacheo de objetos(phy o no) a planetas mediante código.Para la otra versión ver linea anterior.
+	-[New]Nuevo objeto menú_tienda activado al posarse en plataformas.
+·31/05:	
+	-[Changed]Cambiado nombre NPC,empezando a añadir varios subtipos de enemigo con distintos scripts de ataque.
+	-[New]Creado padre_npc el cual servirá de base para el resto de enemigos.
+	-[Changed]Metidos los objetos balas en una carpeta nueva y empezando a trabajar en un sistema dinámico de balas.
+	-[Changed]Cambiado nombre variable attached de los NPCS/spawners de npc porque "attached" era poco descriptivo y se repetian variables.
+	-[Improved]Creado el script dif_angulo para calcular la diferencia de ángulo entre vectores y sustituir así el código repetido.
+	-[Improved]Creado y sustituido codigo con el scirpt corregir trayectoria de npc para esquivar planetas y vovler al planeta padre.
+·6/05:	
+	-[NEW]Añadido sistema de script de armas y arma de disparo dividido.
+	-[NEW]Añadida pausa de naves.
+	-[Improved]Añadido a camara debug: modo avanzado, movimiento con ratón y el marco de la vista principal.
+	-[Add]Añadido control de tiempo y decay de la bala npc.
+	-Empezado a crear room tutorial y preparar el objeto tutorial
+	-[Add]Añadida posibilidad de elegir si el texto está centrado o no.
+	-[Change]Variable global "typ" cambiada por "text_showing" (más específica y para no confundirla con "text_typing")
+	-[Add]Aádido control de textos en el tutorial:Si todavia no se ha completado lo completa y si lo ha completado pasa.
+	-[NEW]Añadido efecto glow via script (y objeto creado a raiz de este).Sirve para crear un "flash" sobre un objeto para que llame la atención.
+	
+*2020*
+·20/1:
+	-[Improved]Creada Room de inicialización.
+	-[A mejorar]Eliminar la necesidad del objeto inicializar para pasar de la room inicializacion.
+	-[Improved]Añadido script de gravedad para el objeto que es atraido. Se le aplica a la nave en vez de a todos los planetas(Menos costoso)
+	-[Changed]Ahora las particulas de roca son objetos para poder ser atraidos por los planetas y cuando chocan contra el planeta se destruyen y sueltan pequeñas particulas de humo. De momento no estoy usando las particulas que usaba antes.
+	-[New]Cuando en un mapa no hay objetivos se señala como tal en el menú en vez de petar.
+·21/1:
+	-[!]Cambiado relación de aspecto a keep aspect ratio
+	-[New]Añadido icono adaptativo para android
+	-[New]Añadidas barras negras a las cinemáticas y baja el global.alfagui desde glados en las cinemáticas.
+	-[Added]Añadido gravedad al agujero negro.
+·16/4:
+	-Cambiado primer nivel (Cámara empieza adelantada, planeta inicial no gira)
+	-[Add]Añadido control de offset de cámara con "cam_x/y_set"
+	-[Improved]Mejorado el control del alfa a cada objeto de la gui por separado y a parte un global.alpga_gui general.
+	-[add]Añadido script "debug()" para mensajes debug que incluyen el nombre del objeto que lo llama(Para saber de donde viene).
+	-[NEW]Objetos por niveles para controlar los eventos específicos de cada nivel(Más óptimo que poner mil excepciones en otros objetos)
+	-[Add]Primer nivel ahora empieza activando los controles poco a poco
+	-[Changed]Equilibrado nivel de oxígeno y combustible basándome en Last Horizon.
+	-[Improved]Nuevo método de pausa con el script pausa(). Se encarga de retomar todo como estaba(Hay que revisar el retomar la velocidad de la nave)
+	-[Patch]Los textos de la nave entraban en bucle. De momento los he comentado.
+	-[Improved]Las particulas de polvo salen en todos los planetas.
+	-Otros: Dibujo de escudo comentado(En datos), por ahora solo se activa estando en el planeta.
+	-[Add]Efecto destacar(llamado a traves del script y creado por el objeto efecto destacar.
+	-[Improved]Objeto cámara ahora puede usar como foco unas coordenadas sueltas,no solo objetos.
+	-[Added]Limitación de velocidad para la nave(Puede mejorarse con mejoras)
+	-[Improved]Los objetivos se validan desde los objetos de cada nivel
+	-Enemigos agresivos por defecto y no se mueven si no están cerca de cámara.
+	-[Improved]Las balas aplican empuje al dar y los disparos eligen el origen de su disparo con scripts(disparo_origen_..)
+	-[Improved]Recreado el efecto explosión con partículas.
+	-[Fixed]Script daño por rebote.
+·23/4:
+	-[Eliminado]Textos guias(Puesto que ya se ponen los textos guia desde el objeto que administra cada nivel.
+	-[Fixed]Las balas se eliminaban sola si "decay_spd" era 0
+	-[NEW]Menú de tienda para mejoras.
+	-[!]Creada base de datos de gear(Armas y escudos)en el objeto tienda
+	-[Fixed]Las flechas indicadoras eran más grandes cuanto más lejos estabas y debia ser al reves.
+	-[Changed]Ahora las variables de view_w/h y cam_x/y son globales para acceder más facilmente a ellas.
+	-[!]Eliminado sistema de materiales y scr_item_pickup.
+	-[Fixed/Improved]Nuevo script para objetos PHY attached que simplemente los crea y ejecuta su alarma 0 que debe ser la creación del fixture y crear un JOINT para "atarse" al planeta.De esta manera no necesitamos actualizar la pocision de los objetos físicos attached y encima funciona bien la simulación de físicas como el rozamiento.
+	-[FIXED]Añadido Randomize en el objeto de inicialización.Era importante!
+·05/5:
+	-[Add]La plataforma se contrae y desaparece cuando compramos algo.
+	-[Fixed]Añadido clamp zoom max=room_width
+	-PRESENTE BUG porque la tienda se crea varias veces en glados y hace que los valores del array no se declaren bien. Arreglado en el siguiente save.
+·11/5:
+	-[Fixed]La tienda se generaba una vez por room en glados.
+	-[Fixed]Particulas de roca que aparecian cuando no debian y optimizado que solo tengan gravedad cerca de planetas y exploten contra el sol.
+	-[Improved]Mejorado chispas de rocas al rojo vivo.
+	-[Changed]Screenshake potencial(Más natural) y cambiado para que no mueva la coord original de la cámara.
+	-[Added]Seguimiento del joystick al dedo cuando está en modo libre
 	

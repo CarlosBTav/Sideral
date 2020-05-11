@@ -16,68 +16,32 @@
     "edgeFiltering": false,
     "frames": [
         {
-            "id": "c0db38ee-e673-495d-98f5-ee6ab5eb6db0",
+            "id": "92d3d6d6-2be8-478f-afff-1e6d91c1cdd9",
             "modelName": "GMSpriteFrame",
             "mvc": "1.0",
             "SpriteId": "6caf08a7-873e-4c99-9da4-2999191e3278",
             "compositeImage": {
-                "id": "458e8696-c403-4671-aa7a-a15e55dbd089",
+                "id": "95ad6a83-84da-436e-8da0-ac902b8f36d9",
                 "modelName": "GMSpriteImage",
                 "mvc": "1.0",
-                "FrameId": "c0db38ee-e673-495d-98f5-ee6ab5eb6db0",
+                "FrameId": "92d3d6d6-2be8-478f-afff-1e6d91c1cdd9",
                 "LayerId": "00000000-0000-0000-0000-000000000000"
             },
             "images": [
                 {
-                    "id": "96904ab4-cd89-4f18-a7dd-ad029e2a8b65",
+                    "id": "b5e36061-4953-4b45-b41b-2c3fb30123f5",
                     "modelName": "GMSpriteImage",
                     "mvc": "1.0",
-                    "FrameId": "c0db38ee-e673-495d-98f5-ee6ab5eb6db0",
+                    "FrameId": "92d3d6d6-2be8-478f-afff-1e6d91c1cdd9",
                     "LayerId": "ea0b8c50-d540-4e65-ac6a-d293f512dfa1"
-                },
-                {
-                    "id": "bef605d4-db66-4742-a1b8-adb4502ab0c8",
-                    "modelName": "GMSpriteImage",
-                    "mvc": "1.0",
-                    "FrameId": "c0db38ee-e673-495d-98f5-ee6ab5eb6db0",
-                    "LayerId": "5c73010c-8a21-424a-a1e7-208053a1b9a1"
-                },
-                {
-                    "id": "ae3a6773-3058-456c-9a8c-68bb98989c05",
-                    "modelName": "GMSpriteImage",
-                    "mvc": "1.0",
-                    "FrameId": "c0db38ee-e673-495d-98f5-ee6ab5eb6db0",
-                    "LayerId": "c61a0b2e-353f-42e9-8491-053983d21260"
                 }
             ]
         }
     ],
     "gridX": 0,
     "gridY": 0,
-    "height": 800,
+    "height": 770,
     "layers": [
-        {
-            "id": "c61a0b2e-353f-42e9-8491-053983d21260",
-            "modelName": "GMImageLayer",
-            "mvc": "1.0",
-            "SpriteId": "6caf08a7-873e-4c99-9da4-2999191e3278",
-            "blendMode": 0,
-            "isLocked": false,
-            "name": "Layer 2",
-            "opacity": 100,
-            "visible": true
-        },
-        {
-            "id": "5c73010c-8a21-424a-a1e7-208053a1b9a1",
-            "modelName": "GMImageLayer",
-            "mvc": "1.0",
-            "SpriteId": "6caf08a7-873e-4c99-9da4-2999191e3278",
-            "blendMode": 0,
-            "isLocked": false,
-            "name": "Layer 1",
-            "opacity": 100,
-            "visible": true
-        },
         {
             "id": "ea0b8c50-d540-4e65-ac6a-d293f512dfa1",
             "modelName": "GMImageLayer",
@@ -100,7 +64,7 @@
     "swfPrecision": 2.525,
     "textureGroupId": "1225f6b0-ac20-43bd-a82e-be73fa0b6f4f",
     "type": 0,
-    "width": 800,
-    "xorig": 400,
-    "yorig": 400
+    "width": 770,
+    "xorig": 385,
+    "yorig": 385
 }

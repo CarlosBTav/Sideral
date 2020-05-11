@@ -39,12 +39,12 @@ col = make_colour_rgb (col_r,col_g,col_b);
 
 //Tipo de Planeta:
 if (tipo_planeta = planetas.enemigo){
-    instance_create (x,y,obj_npc_spawner);
+    spawner = instance_create (x,y,obj_npc_spawner);
     colonizado = true;
     col_r = 150
     col_g = 10
     col_b = 10
-    col = make_colour_rgb (col_r,col_g,col_b);    
+    col = make_colour_rgb (col_r,col_g,col_b);
 }
 else if (tipo_planeta = planetas.lava){
     col_r = 70

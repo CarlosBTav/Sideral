@@ -15,16 +15,6 @@
             "m_owner": "30b9eca3-e056-41da-b86c-18288c36e06c"
         },
         {
-            "id": "e589d3fa-afcd-403e-8d13-94ef0641cc3f",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "b7291a93-7354-4240-80df-4c2b8b1d336b",
-            "enumb": 0,
-            "eventtype": 4,
-            "m_owner": "30b9eca3-e056-41da-b86c-18288c36e06c"
-        },
-        {
             "id": "0e2a31bf-f2f9-4852-850e-35a0e658f531",
             "modelName": "GMEvent",
             "mvc": "1.0",
@@ -83,6 +73,26 @@
             "enumb": 40,
             "eventtype": 7,
             "m_owner": "30b9eca3-e056-41da-b86c-18288c36e06c"
+        },
+        {
+            "id": "5bace155-c35e-4a40-8036-b76a32d99f2d",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 17,
+            "eventtype": 9,
+            "m_owner": "30b9eca3-e056-41da-b86c-18288c36e06c"
+        },
+        {
+            "id": "52f9beb3-554c-43ee-86f8-c217aeb05ffb",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "b7291a93-7354-4240-80df-4c2b8b1d336b",
+            "enumb": 0,
+            "eventtype": 4,
+            "m_owner": "30b9eca3-e056-41da-b86c-18288c36e06c"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
@@ -95,7 +105,7 @@
     "physicsGroup": 0,
     "physicsKinematic": true,
     "physicsLinearDamping": 0,
-    "physicsObject": true,
+    "physicsObject": false,
     "physicsRestitution": 0.1,
     "physicsSensor": false,
     "physicsShape": 2,

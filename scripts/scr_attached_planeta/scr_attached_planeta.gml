@@ -27,6 +27,7 @@ switch (tipo_planeta){
         else edificios = irandom_range (3,5);
         torretas = 2;
         enem_antenas = 2;
+		create_attached_phy(obj_platform,1,2);
         break;
         
     case planetas.acuatico:
@@ -85,6 +86,7 @@ switch (tipo_planeta){
 #endregion 
 
 //Draw atmosfera,mar y montañas en objeto background
+if(!layer_exists(layer_get_id("bg_planetas")))layer_create(300,"bg_planetas");
 draw = instance_create_layer(x,y,"bg_planetas",obj_draw_Back5);
 draw.montes = montes;
 draw.attached = id;
@@ -151,6 +153,7 @@ if (planeta_liquido = true){
 }
 #endregion
 
+#region Attacheds físicos
 #region edificios
 for (i=0; i < edificios; i = i+1){
     edificio[i] = instance_create(x,y,obj_edificio);
@@ -221,6 +224,7 @@ for (i=0; i < volcanes; i = i+1){
         montef[i].image_index = 1;
     }
 }
+#endregion
 #endregion
 
 #region Resto de attacheds planeta

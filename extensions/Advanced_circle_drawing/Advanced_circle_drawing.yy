@@ -1,7 +1,7 @@
 {
     "id": "f2e31050-dcd4-4f9d-8a98-bd38871e5c4a",
     "modelName": "GMExtension",
-    "mvc": "1.0",
+    "mvc": "1.2",
     "name": "Advanced_circle_drawing",
     "IncludedResources": [
         "Scripts\\draw_circle_curve.gml",
@@ -22,6 +22,7 @@
     "copyToTargets": -1,
     "date": "2019-02-01 08:01:06",
     "description": "",
+    "exportToGame": true,
     "extensionName": "",
     "files": [
         
@@ -42,9 +43,12 @@
     "maccompilerflags": "",
     "maclinkerflags": "",
     "macsourcedir": "",
+    "options": null,
+    "optionsFile": "options.json",
     "packageID": "",
     "productID": "",
     "sourcedir": "",
+    "supportedTargets": -1,
     "tvosProps": false,
     "tvosSystemFrameworkEntries": [
         

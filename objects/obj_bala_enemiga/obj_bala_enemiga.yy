@@ -5,46 +5,6 @@
     "name": "obj_bala_enemiga",
     "eventList": [
         {
-            "id": "7f0b2ab1-061d-4c45-a108-6afe44e7fc41",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 7,
-            "eventtype": 7,
-            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
-        },
-        {
-            "id": "2b0559b0-d95d-4cc2-abde-857bba3745e8",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 40,
-            "eventtype": 7,
-            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
-        },
-        {
-            "id": "c06ba2a3-635a-45f9-b515-aa21785de255",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 0,
-            "eventtype": 3,
-            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
-        },
-        {
-            "id": "cd4d1f5b-74c8-45e0-97a9-575ba0da271b",
-            "modelName": "GMEvent",
-            "mvc": "1.0",
-            "IsDnD": false,
-            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
-            "enumb": 2,
-            "eventtype": 3,
-            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
-        },
-        {
             "id": "004a8041-9a6a-459a-aeca-97a5a02d793d",
             "modelName": "GMEvent",
             "mvc": "1.0",
@@ -53,11 +13,21 @@
             "enumb": 0,
             "eventtype": 0,
             "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
+        },
+        {
+            "id": "4d044017-0e66-4f60-8f7c-c94e0632536b",
+            "modelName": "GMEvent",
+            "mvc": "1.0",
+            "IsDnD": false,
+            "collisionObjectId": "00000000-0000-0000-0000-000000000000",
+            "enumb": 0,
+            "eventtype": 1,
+            "m_owner": "40a90f50-8397-4870-83c2-9a7e67ba6bc7"
         }
     ],
     "maskSpriteId": "00000000-0000-0000-0000-000000000000",
     "overriddenProperties": null,
-    "parentObjectId": "7f7bc625-b01f-4af4-8611-e7594ba566a6",
+    "parentObjectId": "4d4e8755-c3f0-4e38-aee2-d5f960ac51ff",
     "persistent": false,
     "physicsAngularDamping": 0.1,
     "physicsDensity": 1,
