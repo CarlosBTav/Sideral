@@ -5,7 +5,7 @@
     "name": "fnt_Gasalt",
     "AntiAlias": 1,
     "TTFName": "",
-    "ascenderOffset": 0,
+    "ascenderOffset": 1,
     "bold": false,
     "charset": 0,
     "first": 0,
@@ -15,14 +15,14 @@
         {
             "Key": 32,
             "Value": {
-                "id": "6987a787-fb84-4dee-bb8b-d4d340d55a6c",
+                "id": "ec555cb3-0363-4939-a8bd-57d2c80c2fed",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 32,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 4,
+                "shift": 9,
+                "w": 9,
                 "x": 2,
                 "y": 2
             }
@@ -30,1426 +30,2221 @@
         {
             "Key": 33,
             "Value": {
-                "id": "3ca4d35f-ba5c-4864-a048-7d574bb32be0",
+                "id": "5fc95868-47a4-4f51-92ef-b11692df6b52",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 33,
-                "h": 18,
-                "offset": 1,
+                "h": 36,
+                "offset": 0,
                 "shift": 4,
-                "w": 3,
-                "x": 165,
-                "y": 42
+                "w": 2,
+                "x": 398,
+                "y": 78
             }
         },
         {
             "Key": 34,
             "Value": {
-                "id": "620cd81e-96a4-48bc-81bc-ed74b230e5fd",
+                "id": "9322fa66-01b4-4fe9-90b4-3b7e16fcdfd1",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 34,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 6,
-                "w": 5,
-                "x": 158,
-                "y": 42
+                "shift": 7,
+                "w": 6,
+                "x": 402,
+                "y": 78
             }
         },
         {
             "Key": 35,
             "Value": {
-                "id": "06bf4f39-da16-4433-9616-e52418f70d22",
+                "id": "556a7afd-e4a2-4cef-9081-5b98008c251e",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 35,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 147,
-                "y": 42
+                "shift": 22,
+                "w": 20,
+                "x": 410,
+                "y": 78
             }
         },
         {
             "Key": 36,
             "Value": {
-                "id": "7caf3415-bd14-4d90-8e34-37f605b05544",
+                "id": "d03c7dc3-dbff-4692-9120-054ac4f272ea",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 36,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 136,
-                "y": 42
+                "shift": 15,
+                "w": 14,
+                "x": 432,
+                "y": 78
             }
         },
         {
             "Key": 37,
             "Value": {
-                "id": "fb4fccd9-7f51-417b-b52c-7b2e1a29081b",
+                "id": "bd46fa72-72b9-4026-992a-5b1356a492c8",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 37,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 14,
-                "w": 14,
-                "x": 120,
-                "y": 42
+                "shift": 19,
+                "w": 17,
+                "x": 448,
+                "y": 78
             }
         },
         {
             "Key": 38,
             "Value": {
-                "id": "b68aceaf-0a7b-4c1c-8c92-607c61ba70a3",
+                "id": "8e5ceaa6-daaf-4fa6-b9e6-3efd86eb488a",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 38,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 11,
-                "w": 11,
-                "x": 107,
-                "y": 42
+                "shift": 14,
+                "w": 12,
+                "x": 467,
+                "y": 78
             }
         },
         {
             "Key": 39,
             "Value": {
-                "id": "03a5393e-1d06-4ba8-977f-295c087fe0c9",
+                "id": "bcb6a2df-851e-473a-babd-61ac0d9fdec6",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 39,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 3,
-                "w": 3,
-                "x": 102,
-                "y": 42
+                "shift": 4,
+                "w": 2,
+                "x": 481,
+                "y": 78
             }
         },
         {
             "Key": 40,
             "Value": {
-                "id": "52473bdc-445f-467f-8899-1e8027ac9d40",
+                "id": "93a328ef-5651-447e-832c-c39f1a47e63c",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 40,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 5,
-                "w": 5,
-                "x": 95,
-                "y": 42
+                "shift": 8,
+                "w": 6,
+                "x": 485,
+                "y": 78
             }
         },
         {
             "Key": 41,
             "Value": {
-                "id": "89cca8c4-cbeb-48f0-9f5a-02f166f2af53",
+                "id": "b5acc1bf-3e10-4811-93a4-a4af4cb167c4",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 41,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 5,
-                "w": 5,
-                "x": 88,
-                "y": 42
+                "shift": 8,
+                "w": 6,
+                "x": 493,
+                "y": 78
             }
         },
         {
             "Key": 42,
             "Value": {
-                "id": "49a9d23d-3a89-40f2-828a-4a4681e59ec0",
+                "id": "3058a98b-47e3-46fa-98c7-8116f529d29f",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 42,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 6,
-                "w": 6,
-                "x": 170,
-                "y": 42
+                "shift": 11,
+                "w": 9,
+                "x": 2,
+                "y": 116
             }
         },
         {
             "Key": 43,
             "Value": {
-                "id": "2b439c30-336b-4ac5-bf41-d87b07bf65d4",
+                "id": "31c089ac-d322-4c6b-b6e0-55edf56b95f5",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 43,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
+                "shift": 11,
                 "w": 9,
-                "x": 77,
-                "y": 42
+                "x": 13,
+                "y": 116
             }
         },
         {
             "Key": 44,
             "Value": {
-                "id": "d536a5ae-7808-4616-b5fe-ff90b7f23246",
+                "id": "6cffe896-5524-410b-b1af-c89b432e1a04",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 44,
-                "h": 18,
-                "offset": 1,
+                "h": 36,
+                "offset": 0,
                 "shift": 4,
-                "w": 3,
-                "x": 61,
-                "y": 42
+                "w": 2,
+                "x": 24,
+                "y": 116
             }
         },
         {
             "Key": 45,
             "Value": {
-                "id": "689bd661-16ce-4d99-8fd5-4b00b660fe64",
+                "id": "4a09dcd4-46de-4f53-98ed-97eb8a2e6286",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 45,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 5,
-                "w": 5,
-                "x": 54,
-                "y": 42
+                "shift": 11,
+                "w": 9,
+                "x": 28,
+                "y": 116
             }
         },
         {
             "Key": 46,
             "Value": {
-                "id": "374e5602-1adb-4a76-a66b-b9bbcea89f2b",
+                "id": "eccb9e05-b4fa-4c8e-b06b-da5910392df0",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 46,
-                "h": 18,
-                "offset": 1,
+                "h": 36,
+                "offset": 0,
                 "shift": 4,
-                "w": 3,
-                "x": 49,
-                "y": 42
+                "w": 2,
+                "x": 39,
+                "y": 116
             }
         },
         {
             "Key": 47,
             "Value": {
-                "id": "c5953067-9cd7-434f-ae42-07c102107e10",
+                "id": "15b4500d-9e83-4a4a-a3e9-b26356927110",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 47,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 5,
-                "x": 42,
-                "y": 42
+                "shift": 10,
+                "w": 9,
+                "x": 43,
+                "y": 116
             }
         },
         {
             "Key": 48,
             "Value": {
-                "id": "7825be2f-9fca-45b6-af49-314a63daec8e",
+                "id": "e9208535-b7d0-42cc-b44b-b79c24750300",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 48,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 31,
-                "y": 42
+                "shift": 12,
+                "w": 10,
+                "x": 386,
+                "y": 78
             }
         },
         {
             "Key": 49,
             "Value": {
-                "id": "6fa03cf7-8f57-4738-bd09-0c7565f1087a",
+                "id": "7688a19d-e317-42dd-b213-1a6ed33d0f4f",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 49,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 5,
-                "x": 24,
-                "y": 42
+                "h": 36,
+                "offset": 0,
+                "shift": 13,
+                "w": 11,
+                "x": 373,
+                "y": 78
             }
         },
         {
             "Key": 50,
             "Value": {
-                "id": "da2bd80a-2928-4b5d-9808-84377140326e",
+                "id": "2c51d167-1535-43b0-b1f2-3fa0e0ef82c3",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 50,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 13,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 360,
+                "y": 78
             }
         },
         {
             "Key": 51,
             "Value": {
-                "id": "f54dba95-2664-435a-a6cc-24fbfaf40bdc",
+                "id": "cc8525f2-327c-494a-9870-2830176ca352",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 51,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 2,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 248,
+                "y": 78
             }
         },
         {
             "Key": 52,
             "Value": {
-                "id": "e12f6fc5-783d-4cd4-bfb4-a23fc771c20e",
+                "id": "65e50d18-4c12-46a8-87e4-cf5bffd5934c",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 52,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 240,
-                "y": 22
+                "shift": 14,
+                "w": 12,
+                "x": 169,
+                "y": 78
             }
         },
         {
             "Key": 53,
             "Value": {
-                "id": "9a983f95-a939-471e-b61f-08717e000833",
+                "id": "cc91ecbd-fe39-4194-a2a0-63745922d5ec",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 53,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 66,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 183,
+                "y": 78
             }
         },
         {
             "Key": 54,
             "Value": {
-                "id": "00d77d6c-2967-49f7-827b-e3997aa746e7",
+                "id": "02d69c30-4e05-42bc-9f87-62439e51c184",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 54,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 178,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 196,
+                "y": 78
             }
         },
         {
             "Key": 55,
             "Value": {
-                "id": "01277c84-f414-48ca-80bf-3e55041b2cf0",
+                "id": "b3dcaa71-f668-47a6-b72c-47e2fd927a13",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 55,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 189,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 209,
+                "y": 78
             }
         },
         {
             "Key": 56,
             "Value": {
-                "id": "534f19b6-1e26-47b7-8cbf-31f97f2be153",
+                "id": "95bdb351-ce7a-464b-bb06-7a8f47c97920",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 56,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 200,
-                "y": 42
+                "shift": 13,
+                "w": 11,
+                "x": 222,
+                "y": 78
             }
         },
         {
             "Key": 57,
             "Value": {
-                "id": "6074ba4b-c266-4783-b405-c1c46d8e9188",
+                "id": "ea3ae1fd-c3e7-4a56-9c34-dcbd16cda340",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 57,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 186,
-                "y": 62
+                "shift": 13,
+                "w": 11,
+                "x": 235,
+                "y": 78
             }
         },
         {
             "Key": 58,
             "Value": {
-                "id": "dc3a963f-fc49-42a2-9b02-fd99e67ee87f",
+                "id": "88ee32ca-dfcc-468f-9fd0-91ed77f82b21",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 58,
-                "h": 18,
-                "offset": 1,
+                "h": 36,
+                "offset": 0,
                 "shift": 4,
-                "w": 3,
-                "x": 181,
-                "y": 62
+                "w": 2,
+                "x": 261,
+                "y": 78
             }
         },
         {
             "Key": 59,
             "Value": {
-                "id": "1037c70e-f30a-4686-a900-add39bfc62ce",
+                "id": "4b4f9d0a-7fae-4b89-87bd-b9f2bf0cd84c",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 59,
-                "h": 18,
-                "offset": 1,
+                "h": 36,
+                "offset": 0,
                 "shift": 4,
-                "w": 3,
-                "x": 176,
-                "y": 62
+                "w": 2,
+                "x": 356,
+                "y": 78
             }
         },
         {
             "Key": 60,
             "Value": {
-                "id": "472330d2-dd50-4292-a60f-fd796f725622",
+                "id": "778094a1-e13d-417c-8945-2d4db4405e84",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 60,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 165,
-                "y": 62
+                "shift": 12,
+                "w": 10,
+                "x": 265,
+                "y": 78
             }
         },
         {
             "Key": 61,
             "Value": {
-                "id": "6d097154-f5c9-4af8-901e-0a034476f7e0",
+                "id": "88c645ba-9500-4f56-9787-1a8204e6d1d1",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 61,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
+                "shift": 11,
                 "w": 9,
-                "x": 154,
-                "y": 62
+                "x": 277,
+                "y": 78
             }
         },
         {
             "Key": 62,
             "Value": {
-                "id": "a34faf44-c209-4a48-a240-45e1a5f09912",
+                "id": "6a21ab19-1f7e-4b45-8076-63a46309215d",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 62,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 143,
-                "y": 62
+                "shift": 12,
+                "w": 10,
+                "x": 288,
+                "y": 78
             }
         },
         {
             "Key": 63,
             "Value": {
-                "id": "789ce7e7-d21f-45ab-92de-4b55d91050ce",
+                "id": "c5b2b09a-1d9e-49c0-9ec3-8bd5b2f4524c",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 63,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 132,
-                "y": 62
+                "shift": 13,
+                "w": 11,
+                "x": 300,
+                "y": 78
             }
         },
         {
             "Key": 64,
             "Value": {
-                "id": "f581fd91-12f7-450e-bfb3-33b58618c1cb",
+                "id": "05b04343-d48a-4ac6-a6cd-e55da715d4a0",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 64,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 16,
-                "w": 16,
-                "x": 114,
-                "y": 62
+                "shift": 26,
+                "w": 24,
+                "x": 313,
+                "y": 78
             }
         },
         {
             "Key": 65,
             "Value": {
-                "id": "3642d5cc-832e-4b74-9547-b8c2af022b6a",
+                "id": "1df1d471-5a57-47d9-b8e8-291fce7ee140",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 65,
-                "h": 18,
-                "offset": -1,
-                "shift": 11,
-                "w": 12,
-                "x": 100,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 339,
+                "y": 78
             }
         },
         {
             "Key": 66,
             "Value": {
-                "id": "1e53f228-167f-4fb6-aa1b-4d7c66661787",
+                "id": "4078d01b-1d84-46bf-b787-f1973cb3ee5d",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 66,
-                "h": 18,
-                "offset": 1,
-                "shift": 11,
-                "w": 9,
-                "x": 89,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 14,
+                "x": 54,
+                "y": 116
             }
         },
         {
             "Key": 67,
             "Value": {
-                "id": "0021fd70-523a-4af8-adc2-6f3b293ed9cd",
+                "id": "4e2060ae-5e2a-4114-b1d5-67de0a355253",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 67,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 12,
-                "w": 11,
-                "x": 76,
-                "y": 62
+                "shift": 18,
+                "w": 16,
+                "x": 70,
+                "y": 116
             }
         },
         {
             "Key": 68,
             "Value": {
-                "id": "d17e70df-57cd-47ab-af83-83f1b475774f",
+                "id": "1c10fd43-8123-4b09-8b8a-c25992f27566",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 68,
-                "h": 18,
-                "offset": 1,
-                "shift": 12,
-                "w": 10,
-                "x": 64,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 14,
+                "x": 88,
+                "y": 116
             }
         },
         {
             "Key": 69,
             "Value": {
-                "id": "b9f7edee-1507-4891-bbbf-713691a499be",
+                "id": "dc7499b5-439d-4a24-852c-a88f2ba2470c",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 69,
-                "h": 18,
-                "offset": 1,
-                "shift": 11,
-                "w": 9,
-                "x": 53,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 104,
+                "y": 116
             }
         },
         {
             "Key": 70,
             "Value": {
-                "id": "9f39dace-075c-44a2-ab60-a74b4d8e1698",
+                "id": "85a4ad1e-e323-4f42-a6e5-792d7fc2d1d5",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 70,
-                "h": 18,
-                "offset": 1,
-                "shift": 10,
-                "w": 9,
-                "x": 42,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 15,
+                "x": 399,
+                "y": 116
             }
         },
         {
             "Key": 71,
             "Value": {
-                "id": "88dca86a-ceb2-4790-9e8f-00d78f66cc02",
+                "id": "23be4019-5e69-44b6-97c4-20ba420d2261",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 71,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 12,
-                "w": 12,
-                "x": 28,
-                "y": 62
+                "shift": 19,
+                "w": 17,
+                "x": 416,
+                "y": 116
             }
         },
         {
             "Key": 72,
             "Value": {
-                "id": "bbe2cbad-0843-4be3-b270-123628bd2faf",
+                "id": "354da6d7-30b9-4b52-90e7-9f8c4fac5ed1",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 72,
-                "h": 18,
-                "offset": 1,
-                "shift": 12,
-                "w": 10,
-                "x": 16,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 435,
+                "y": 116
             }
         },
         {
             "Key": 73,
             "Value": {
-                "id": "c9a558c6-8c26-4c91-aacf-d782e411503e",
+                "id": "39d49650-e5f4-49e1-81f1-bb8411f4f060",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 73,
-                "h": 18,
-                "offset": 1,
-                "shift": 4,
-                "w": 3,
-                "x": 11,
-                "y": 62
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 452,
+                "y": 116
             }
         },
         {
             "Key": 74,
             "Value": {
-                "id": "c9b565a2-b235-4ccc-ae7d-91bc7a9afafc",
+                "id": "903bcd6b-cced-4113-adcd-ffc44451e5ed",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 74,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 7,
-                "x": 2,
-                "y": 62
+                "shift": 16,
+                "w": 15,
+                "x": 469,
+                "y": 116
             }
         },
         {
             "Key": 75,
             "Value": {
-                "id": "0a34bb58-5d8e-4595-99c9-e40c9e55e8ed",
+                "id": "5c7b9d7d-6b54-4316-ad7b-bfc4038f6d9e",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 75,
-                "h": 18,
-                "offset": 1,
-                "shift": 11,
-                "w": 10,
-                "x": 235,
-                "y": 42
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 486,
+                "y": 116
             }
         },
         {
             "Key": 76,
             "Value": {
-                "id": "2ab62226-ef44-4462-9ae4-3dfd4f940508",
+                "id": "be93a27d-ee4d-4657-a3c2-4bf184d60f9f",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 76,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 8,
-                "x": 225,
-                "y": 42
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 2,
+                "y": 154
             }
         },
         {
             "Key": 77,
             "Value": {
-                "id": "9031c053-76e4-4b0c-accc-62af16ed0cad",
+                "id": "81881e40-d72f-4fd6-8122-c8f0a7be0c11",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 77,
-                "h": 18,
-                "offset": 1,
-                "shift": 13,
-                "w": 12,
-                "x": 211,
-                "y": 42
+                "h": 36,
+                "offset": 0,
+                "shift": 20,
+                "w": 18,
+                "x": 19,
+                "y": 154
             }
         },
         {
             "Key": 78,
             "Value": {
-                "id": "5ee3d267-d898-4a9a-9f23-bdf8dd9c6f3e",
+                "id": "2371fd59-9503-49c9-85f4-722ec5c40422",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 78,
-                "h": 18,
-                "offset": 1,
-                "shift": 12,
-                "w": 10,
-                "x": 228,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 18,
+                "w": 16,
+                "x": 39,
+                "y": 154
             }
         },
         {
             "Key": 79,
             "Value": {
-                "id": "24c689fb-1897-48aa-bfb9-4cd5ed89256f",
+                "id": "73d82811-8d3f-4e4b-9749-469aeca9643b",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 79,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 12,
-                "w": 12,
-                "x": 214,
-                "y": 22
+                "shift": 19,
+                "w": 17,
+                "x": 57,
+                "y": 154
             }
         },
         {
             "Key": 80,
             "Value": {
-                "id": "f066c036-0911-424b-879f-a34c5091fe89",
+                "id": "a5848a26-0c6c-45b6-9e8b-8df3db3c5d18",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 80,
-                "h": 18,
-                "offset": 1,
-                "shift": 11,
-                "w": 9,
-                "x": 203,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 14,
+                "x": 76,
+                "y": 154
             }
         },
         {
             "Key": 81,
             "Value": {
-                "id": "cf60b7eb-284e-432a-81d4-0b1ed0436aa8",
+                "id": "7b29f277-5bd8-45fd-9f44-d322a6a40206",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 81,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 12,
-                "w": 12,
-                "x": 232,
-                "y": 2
+                "shift": 19,
+                "w": 17,
+                "x": 92,
+                "y": 154
             }
         },
         {
             "Key": 82,
             "Value": {
-                "id": "5f9eac08-8bf3-4b91-b4ec-6853a2107546",
+                "id": "f36d9915-14a0-42da-a1ed-7254f6a23107",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 82,
-                "h": 18,
-                "offset": 1,
-                "shift": 12,
-                "w": 11,
-                "x": 213,
-                "y": 2
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 14,
+                "x": 111,
+                "y": 154
             }
         },
         {
             "Key": 83,
             "Value": {
-                "id": "6cfabb74-bd4a-495f-9dd5-29aea7e4364f",
+                "id": "7e2bf4aa-6841-4759-a475-901c986e8853",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 83,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 11,
-                "w": 10,
-                "x": 201,
-                "y": 2
+                "shift": 16,
+                "w": 14,
+                "x": 127,
+                "y": 154
             }
         },
         {
             "Key": 84,
             "Value": {
-                "id": "276bd986-0b0e-4112-af25-a1eb00bef1d0",
+                "id": "54609499-34a8-4aaf-81b9-7c227d68a3a3",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 84,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 10,
-                "w": 10,
-                "x": 189,
-                "y": 2
+                "shift": 17,
+                "w": 15,
+                "x": 143,
+                "y": 154
             }
         },
         {
             "Key": 85,
             "Value": {
-                "id": "ace48587-0de5-434a-b00d-64f379183932",
+                "id": "ef1c75fe-8ea6-4bab-a6cf-f3d434b79e6e",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 85,
-                "h": 18,
-                "offset": 1,
-                "shift": 12,
-                "w": 10,
-                "x": 177,
-                "y": 2
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 382,
+                "y": 116
             }
         },
         {
             "Key": 86,
             "Value": {
-                "id": "046b5c89-9d49-4601-b7e1-9c206de50f81",
+                "id": "1f6a8439-b51b-4e2d-930f-e17567764e49",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 86,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 11,
-                "w": 11,
-                "x": 164,
-                "y": 2
+                "shift": 17,
+                "w": 15,
+                "x": 160,
+                "y": 154
             }
         },
         {
             "Key": 87,
             "Value": {
-                "id": "7803bf0f-e2c5-420f-be71-96c089ee1b1b",
+                "id": "66b601cf-8344-4202-9822-b161d0fdcb95",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 87,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 15,
-                "w": 15,
-                "x": 147,
-                "y": 2
+                "shift": 23,
+                "w": 21,
+                "x": 359,
+                "y": 116
             }
         },
         {
             "Key": 88,
             "Value": {
-                "id": "1f964c15-f893-4e4a-9954-28878f2f811d",
+                "id": "54cdf994-398b-49c4-bc23-49b003d025d5",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 88,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 11,
-                "w": 11,
-                "x": 134,
-                "y": 2
+                "shift": 19,
+                "w": 17,
+                "x": 336,
+                "y": 116
             }
         },
         {
             "Key": 89,
             "Value": {
-                "id": "7e449606-7bca-47b0-80f8-5c7c99b1d7f0",
+                "id": "888072c4-90a1-4091-a9c2-88399107c527",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 89,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 11,
-                "w": 11,
+                "shift": 19,
+                "w": 17,
                 "x": 121,
-                "y": 2
+                "y": 116
             }
         },
         {
             "Key": 90,
             "Value": {
-                "id": "02827066-871b-411c-bd19-a2495bbf9de3",
+                "id": "dde61193-bb4a-49fe-bdad-f522dda5c12e",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 90,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 10,
-                "w": 10,
-                "x": 109,
-                "y": 2
+                "shift": 19,
+                "w": 17,
+                "x": 140,
+                "y": 116
             }
         },
         {
             "Key": 91,
             "Value": {
-                "id": "0983853f-d075-4584-a2f6-0c34d07b3c93",
+                "id": "151cf306-b559-44fe-883b-59b11fe5c3aa",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 91,
-                "h": 18,
-                "offset": 1,
-                "shift": 4,
-                "w": 4,
-                "x": 226,
-                "y": 2
+                "h": 36,
+                "offset": 0,
+                "shift": 8,
+                "w": 6,
+                "x": 159,
+                "y": 116
             }
         },
         {
             "Key": 92,
             "Value": {
-                "id": "afd02860-1030-4d7a-8f1d-4fa0e40a2df7",
+                "id": "92e2541b-43fc-4559-943b-7f52f49a5388",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 92,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 5,
-                "x": 102,
-                "y": 2
+                "shift": 10,
+                "w": 9,
+                "x": 167,
+                "y": 116
             }
         },
         {
             "Key": 93,
             "Value": {
-                "id": "a769c513-2e95-4527-ad9e-2efd9dd1732a",
+                "id": "26f051f5-cb55-4189-b25d-95f9c1482a62",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 93,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 4,
-                "x": 89,
-                "y": 2
+                "shift": 8,
+                "w": 6,
+                "x": 178,
+                "y": 116
             }
         },
         {
             "Key": 94,
             "Value": {
-                "id": "59097cf0-0c65-4390-aa46-bbd4afecfc96",
+                "id": "3a7cc53c-49ae-422c-b89a-4968a94bf562",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 94,
-                "h": 18,
-                "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 79,
-                "y": 2
+                "h": 36,
+                "offset": 1,
+                "shift": 20,
+                "w": 18,
+                "x": 186,
+                "y": 116
             }
         },
         {
             "Key": 95,
             "Value": {
-                "id": "e0ed9f6e-03ee-411a-9ac2-6ac3a0699d7a",
+                "id": "46bd83ac-0805-4a10-a8ef-90b330968fe4",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 95,
-                "h": 18,
-                "offset": -1,
-                "shift": 9,
-                "w": 11,
-                "x": 66,
-                "y": 2
+                "h": 36,
+                "offset": 0,
+                "shift": 16,
+                "w": 14,
+                "x": 206,
+                "y": 116
             }
         },
         {
             "Key": 96,
             "Value": {
-                "id": "f375aeb4-ef15-4795-a4de-5edc9b1981e6",
+                "id": "f44fa62a-7f9f-416c-bf8e-74be922032f2",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 96,
-                "h": 18,
-                "offset": 0,
-                "shift": 5,
-                "w": 4,
-                "x": 60,
-                "y": 2
+                "h": 36,
+                "offset": 6,
+                "shift": 20,
+                "w": 8,
+                "x": 222,
+                "y": 116
             }
         },
         {
             "Key": 97,
             "Value": {
-                "id": "5d5de4e5-f766-4529-9c1d-46cb27473222",
+                "id": "4f90ecf8-dc64-43dc-8f2f-3f3942815d93",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 97,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 49,
-                "y": 2
+                "shift": 15,
+                "w": 14,
+                "x": 232,
+                "y": 116
             }
         },
         {
             "Key": 98,
             "Value": {
-                "id": "be620f6c-f414-4f3a-9bb7-e77892a4be29",
+                "id": "ddd45e92-4b3c-45d8-9b57-3f4fbebf3652",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 98,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 8,
-                "x": 39,
-                "y": 2
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 248,
+                "y": 116
             }
         },
         {
             "Key": 99,
             "Value": {
-                "id": "bb2b3290-5244-485c-b815-2ef9c8a8f75c",
+                "id": "06bb1d22-066a-48d4-a518-ffb5a9d75ba8",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 99,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 29,
-                "y": 2
+                "shift": 14,
+                "w": 13,
+                "x": 264,
+                "y": 116
             }
         },
         {
             "Key": 100,
             "Value": {
-                "id": "7053681b-9fde-431c-9051-add4000b02fb",
+                "id": "86bba00b-956a-48bf-9abb-8e65ed243133",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 100,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 8,
-                "x": 19,
-                "y": 2
+                "shift": 15,
+                "w": 14,
+                "x": 279,
+                "y": 116
             }
         },
         {
             "Key": 101,
             "Value": {
-                "id": "47272d67-39c1-4a93-9c24-8706bc097988",
+                "id": "7efd8e99-6e0a-42c8-b3de-30468244ada3",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 101,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 8,
-                "y": 2
+                "shift": 15,
+                "w": 14,
+                "x": 295,
+                "y": 116
             }
         },
         {
             "Key": 102,
             "Value": {
-                "id": "1dcc0ae6-68f9-4dd5-85f1-8087354dd7d3",
+                "id": "f2c0db24-eba3-40e2-8102-9090d65b4ea4",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 102,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 5,
-                "x": 95,
-                "y": 2
+                "shift": 8,
+                "w": 7,
+                "x": 311,
+                "y": 116
             }
         },
         {
             "Key": 103,
             "Value": {
-                "id": "17a7785d-3c93-47c6-ac87-32ae6948a71b",
+                "id": "f9c137d8-1039-4126-8c73-901638d258a0",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 103,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 8,
-                "x": 2,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 320,
+                "y": 116
             }
         },
         {
             "Key": 104,
             "Value": {
-                "id": "fc1ebc32-e31f-44f1-a324-5a8777828768",
+                "id": "8546c43a-62af-4137-821b-56e0aec60cd7",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 104,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 7,
-                "x": 97,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 153,
+                "y": 78
             }
         },
         {
             "Key": 105,
             "Value": {
-                "id": "c7c4ec7e-3209-4633-bcd6-8c9b2fe7198e",
+                "id": "c2be385d-54fe-413d-a801-989e846a5a36",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 105,
-                "h": 18,
-                "offset": 1,
-                "shift": 4,
+                "h": 36,
+                "offset": 0,
+                "shift": 3,
                 "w": 2,
-                "x": 12,
-                "y": 22
+                "x": 355,
+                "y": 116
             }
         },
         {
             "Key": 106,
             "Value": {
-                "id": "e5d4fb2a-1d17-4e92-90a2-dbce9df0ea35",
+                "id": "31af441a-77be-4c43-b01b-a028720aae37",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 106,
-                "h": 18,
-                "offset": -1,
-                "shift": 4,
-                "w": 4,
-                "x": 187,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 8,
+                "w": 7,
+                "x": 144,
+                "y": 78
             }
         },
         {
             "Key": 107,
             "Value": {
-                "id": "e3682b7b-720a-498f-989e-596185e9a2f9",
+                "id": "63e0bf4c-8486-457f-8bf3-8560aad9aabc",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 107,
-                "h": 18,
-                "offset": 1,
-                "shift": 8,
-                "w": 7,
-                "x": 178,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 318,
+                "y": 40
             }
         },
         {
             "Key": 108,
             "Value": {
-                "id": "99895d6f-d510-4440-a0b3-b61abf8f9f09",
+                "id": "41409cb3-4e15-4713-a1db-0d6a38eb698b",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 108,
-                "h": 18,
-                "offset": 1,
-                "shift": 4,
-                "w": 2,
-                "x": 174,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 8,
+                "w": 7,
+                "x": 281,
+                "y": 2
             }
         },
         {
             "Key": 109,
             "Value": {
-                "id": "70e7fe46-6795-4eae-a3f3-0d45c65be7b8",
+                "id": "8f90bb10-40ae-428e-bd20-a6283535f615",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 109,
-                "h": 18,
-                "offset": 1,
-                "shift": 13,
-                "w": 12,
-                "x": 160,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 26,
+                "w": 25,
+                "x": 290,
+                "y": 2
             }
         },
         {
             "Key": 110,
             "Value": {
-                "id": "573ce156-2816-42c8-b3cb-853933a54bf0",
+                "id": "54d3b6e0-3fce-409f-a1c6-545a73fd9f40",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 110,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 7,
-                "x": 151,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 317,
+                "y": 2
             }
         },
         {
             "Key": 111,
             "Value": {
-                "id": "81c09602-b387-4056-97b4-f941f15997c7",
+                "id": "8494c5d9-f994-4fd2-95b8-ba522def20a3",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 111,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 9,
-                "x": 140,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 333,
+                "y": 2
             }
         },
         {
             "Key": 112,
             "Value": {
-                "id": "7101431b-4f4d-4953-a616-3b61d16d7bc3",
+                "id": "3803f362-d065-4bcd-a556-471988d229f0",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 112,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 8,
-                "x": 130,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 349,
+                "y": 2
             }
         },
         {
             "Key": 113,
             "Value": {
-                "id": "ac80258e-e24c-4b6d-b565-c5c400b4ad04",
+                "id": "17c16909-49b5-4a3d-b150-6bee9c030dad",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 113,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 9,
-                "w": 8,
-                "x": 120,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 365,
+                "y": 2
             }
         },
         {
             "Key": 114,
             "Value": {
-                "id": "954b000e-965b-4143-afcd-073388277b71",
+                "id": "ffe7e4e2-f7e2-4454-9935-d816a5513a6f",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 114,
-                "h": 18,
-                "offset": 1,
-                "shift": 5,
-                "w": 5,
-                "x": 113,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 8,
+                "w": 7,
+                "x": 381,
+                "y": 2
             }
         },
         {
             "Key": 115,
             "Value": {
-                "id": "c8430f8f-cae7-49a9-893b-23d5c0859398",
+                "id": "5f1ac512-323d-40cc-9c2b-5bd4750223a4",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 115,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 193,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 390,
+                "y": 2
             }
         },
         {
             "Key": 116,
             "Value": {
-                "id": "805216bf-b275-47be-b470-43e563650614",
+                "id": "b8ac3de9-0757-4a70-bb7d-1218ccb0cd75",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 116,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 4,
-                "w": 5,
-                "x": 106,
-                "y": 22
+                "shift": 9,
+                "w": 7,
+                "x": 406,
+                "y": 2
             }
         },
         {
             "Key": 117,
             "Value": {
-                "id": "3fa3bf87-7f2c-4d29-a2db-75e016c54ad5",
+                "id": "d7286266-919a-4d6b-9055-f1d7b4e95b73",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 117,
-                "h": 18,
-                "offset": 1,
-                "shift": 9,
-                "w": 7,
-                "x": 88,
-                "y": 22
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 415,
+                "y": 2
             }
         },
         {
             "Key": 118,
             "Value": {
-                "id": "e956a250-d5f6-47c0-bbf7-e168fd7426fa",
+                "id": "07c4a626-142d-47de-b46d-ff9173633d3e",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 118,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 78,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 431,
+                "y": 2
             }
         },
         {
             "Key": 119,
             "Value": {
-                "id": "e614f336-d44f-42f8-bf1d-a7cdb1b0a4f1",
+                "id": "09781886-1756-4d03-aa07-0c0f0d487f38",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 119,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 12,
-                "w": 12,
-                "x": 64,
-                "y": 22
+                "shift": 20,
+                "w": 20,
+                "x": 447,
+                "y": 2
             }
         },
         {
             "Key": 120,
             "Value": {
-                "id": "450d6818-3e7d-4355-a49c-529532784216",
+                "id": "8a601d12-0bdd-4c12-8342-ff839f877c73",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 120,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 54,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 469,
+                "y": 2
             }
         },
         {
             "Key": 121,
             "Value": {
-                "id": "e489072e-f3af-46ef-87b8-d703b1673e2f",
+                "id": "8d181fd4-a970-4e22-b142-bae0eb66a55a",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 121,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 44,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 485,
+                "y": 2
             }
         },
         {
             "Key": 122,
             "Value": {
-                "id": "f55e5fa5-a30b-4421-9ed8-f973d1d29b8f",
+                "id": "b3632e0e-5935-4a13-9470-cf3626822c75",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 122,
-                "h": 18,
+                "h": 36,
                 "offset": 0,
-                "shift": 8,
-                "w": 8,
-                "x": 34,
-                "y": 22
+                "shift": 15,
+                "w": 14,
+                "x": 2,
+                "y": 40
             }
         },
         {
             "Key": 123,
             "Value": {
-                "id": "35f6ef95-0dee-45f3-9102-b5f396620cc4",
+                "id": "b98b5b0c-c346-427c-a34f-bedf8c7ef5d5",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 123,
-                "h": 18,
-                "offset": 0,
-                "shift": 5,
-                "w": 5,
-                "x": 27,
-                "y": 22
+                "h": 36,
+                "offset": 3,
+                "shift": 20,
+                "w": 14,
+                "x": 265,
+                "y": 2
             }
         },
         {
             "Key": 124,
             "Value": {
-                "id": "7312743a-b53e-4043-9493-5bd9d7e635b7",
+                "id": "45430609-f8e9-47ab-9625-58309ca7ee0a",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 124,
-                "h": 18,
-                "offset": 1,
-                "shift": 4,
-                "w": 2,
-                "x": 23,
-                "y": 22
+                "h": 36,
+                "offset": 8,
+                "shift": 20,
+                "w": 4,
+                "x": 259,
+                "y": 2
             }
         },
         {
             "Key": 125,
             "Value": {
-                "id": "77e611db-c308-4242-b8da-5ae4248694d8",
+                "id": "c1e3cf28-3404-442a-b059-59c1a5ae5e70",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 125,
-                "h": 18,
-                "offset": 0,
-                "shift": 5,
-                "w": 5,
-                "x": 16,
-                "y": 22
+                "h": 36,
+                "offset": 3,
+                "shift": 20,
+                "w": 14,
+                "x": 243,
+                "y": 2
             }
         },
         {
             "Key": 126,
             "Value": {
-                "id": "b617fb8d-2f1e-4e3f-8bdb-3710da61c5c2",
+                "id": "f24fb29a-fa7e-4613-8547-be7e1253c48f",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 126,
-                "h": 18,
+                "h": 36,
+                "offset": 2,
+                "shift": 20,
+                "w": 16,
+                "x": 89,
+                "y": 2
+            }
+        },
+        {
+            "Key": 160,
+            "Value": {
+                "id": "f90c3120-c8b0-4689-ac0e-25dfdb5addc3",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 160,
+                "h": 36,
                 "offset": 0,
+                "shift": 14,
+                "w": 0,
+                "x": 13,
+                "y": 2
+            }
+        },
+        {
+            "Key": 165,
+            "Value": {
+                "id": "165a9348-41c9-42ab-b1d7-fba93e70f990",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 165,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 15,
+                "y": 2
+            }
+        },
+        {
+            "Key": 171,
+            "Value": {
+                "id": "12e3998f-6c17-4eca-8ea4-f5b48008966d",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 171,
+                "h": 36,
+                "offset": 0,
+                "shift": 12,
+                "w": 10,
+                "x": 34,
+                "y": 2
+            }
+        },
+        {
+            "Key": 186,
+            "Value": {
+                "id": "4196ebc5-a846-492c-a488-9fdff099216c",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 186,
+                "h": 36,
+                "offset": 4,
+                "shift": 20,
+                "w": 12,
+                "x": 46,
+                "y": 2
+            }
+        },
+        {
+            "Key": 187,
+            "Value": {
+                "id": "10810da1-a1f3-4e24-82c3-9a1a0fc42425",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 187,
+                "h": 36,
+                "offset": 0,
+                "shift": 12,
+                "w": 10,
+                "x": 60,
+                "y": 2
+            }
+        },
+        {
+            "Key": 192,
+            "Value": {
+                "id": "00f8f837-27e3-48c8-8c34-5b4bd6dc3af7",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 192,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 72,
+                "y": 2
+            }
+        },
+        {
+            "Key": 193,
+            "Value": {
+                "id": "f8361601-47de-4954-a663-e7a8d1cbdf3e",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 193,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 107,
+                "y": 2
+            }
+        },
+        {
+            "Key": 194,
+            "Value": {
+                "id": "184e7733-a862-4ad6-88ca-1b63007e12f2",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 194,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 226,
+                "y": 2
+            }
+        },
+        {
+            "Key": 196,
+            "Value": {
+                "id": "6225243b-4019-4213-abbd-932f85b49030",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 196,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 124,
+                "y": 2
+            }
+        },
+        {
+            "Key": 197,
+            "Value": {
+                "id": "e998fdb2-0910-4162-95de-203ee072289f",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 197,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 141,
+                "y": 2
+            }
+        },
+        {
+            "Key": 200,
+            "Value": {
+                "id": "defe7f8e-0ca2-4c02-bec0-02c0b87a114e",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 200,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 158,
+                "y": 2
+            }
+        },
+        {
+            "Key": 201,
+            "Value": {
+                "id": "4bc83e1a-4585-486e-b455-b2b835bfd6cb",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 201,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 175,
+                "y": 2
+            }
+        },
+        {
+            "Key": 202,
+            "Value": {
+                "id": "82f60bdc-66a1-4eb5-ae4c-14caedbdb39e",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 202,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 192,
+                "y": 2
+            }
+        },
+        {
+            "Key": 203,
+            "Value": {
+                "id": "cbdfcca2-fb76-49d4-b3de-60917830fdc1",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 203,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 209,
+                "y": 2
+            }
+        },
+        {
+            "Key": 204,
+            "Value": {
+                "id": "fe681d20-1b9c-4b48-b6e1-a93cc286211a",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 204,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 18,
+                "y": 40
+            }
+        },
+        {
+            "Key": 205,
+            "Value": {
+                "id": "99afb288-6984-4a80-96f2-23d8cceb6ab9",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 205,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 35,
+                "y": 40
+            }
+        },
+        {
+            "Key": 206,
+            "Value": {
+                "id": "a0310735-1719-4391-bde8-6d1d25ab5101",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 206,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 52,
+                "y": 40
+            }
+        },
+        {
+            "Key": 207,
+            "Value": {
+                "id": "d00442f1-083e-46e1-8e26-0b37b9fa474c",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 207,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 69,
+                "y": 40
+            }
+        },
+        {
+            "Key": 210,
+            "Value": {
+                "id": "1e15a685-5714-406e-9ef3-d8344f187c8d",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 210,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 366,
+                "y": 40
+            }
+        },
+        {
+            "Key": 211,
+            "Value": {
+                "id": "fe1c0c3c-1b8e-4acc-a789-b2b641edd18d",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 211,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 385,
+                "y": 40
+            }
+        },
+        {
+            "Key": 212,
+            "Value": {
+                "id": "fdb598e1-1353-439a-87df-c8bcb0d65810",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 212,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 404,
+                "y": 40
+            }
+        },
+        {
+            "Key": 214,
+            "Value": {
+                "id": "6f632d4b-e5e4-4282-808d-0c112ec35d18",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 214,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 423,
+                "y": 40
+            }
+        },
+        {
+            "Key": 215,
+            "Value": {
+                "id": "ad095af0-1f8d-4e34-bbad-6c873e03897c",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 215,
+                "h": 36,
+                "offset": 0,
+                "shift": 10,
+                "w": 8,
+                "x": 442,
+                "y": 40
+            }
+        },
+        {
+            "Key": 216,
+            "Value": {
+                "id": "adcad4e4-62ca-4a7b-9e1a-9d323224c752",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 216,
+                "h": 36,
+                "offset": 0,
+                "shift": 19,
+                "w": 17,
+                "x": 452,
+                "y": 40
+            }
+        },
+        {
+            "Key": 217,
+            "Value": {
+                "id": "8b5127e2-a39a-479d-8ed7-f58f2d3f30ce",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 217,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 471,
+                "y": 40
+            }
+        },
+        {
+            "Key": 218,
+            "Value": {
+                "id": "5ea9e316-1c24-43de-b817-61124f83fe8c",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 218,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 488,
+                "y": 40
+            }
+        },
+        {
+            "Key": 219,
+            "Value": {
+                "id": "5cbe8469-9ee9-4307-b228-57254419a57e",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 219,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 2,
+                "y": 78
+            }
+        },
+        {
+            "Key": 220,
+            "Value": {
+                "id": "0a61bbcb-ef27-4837-a4a9-942b5136e73f",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 220,
+                "h": 36,
+                "offset": 0,
+                "shift": 17,
+                "w": 15,
+                "x": 19,
+                "y": 78
+            }
+        },
+        {
+            "Key": 223,
+            "Value": {
+                "id": "043d743e-8f8d-4b39-b62e-4107419558b9",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 223,
+                "h": 36,
+                "offset": 0,
+                "shift": 12,
+                "w": 11,
+                "x": 36,
+                "y": 78
+            }
+        },
+        {
+            "Key": 224,
+            "Value": {
+                "id": "d2e1a9eb-5f84-4555-9cb7-30bbbf9158c1",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 224,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 49,
+                "y": 78
+            }
+        },
+        {
+            "Key": 225,
+            "Value": {
+                "id": "0bc088a3-8237-4e2f-aa3b-c8ffac7eb8c1",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 225,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 65,
+                "y": 78
+            }
+        },
+        {
+            "Key": 226,
+            "Value": {
+                "id": "73e619cc-3285-42b5-86df-d45e0163f241",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 226,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 81,
+                "y": 78
+            }
+        },
+        {
+            "Key": 228,
+            "Value": {
+                "id": "c9effa49-311d-4ad7-a93e-19e5360b531c",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 228,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 97,
+                "y": 78
+            }
+        },
+        {
+            "Key": 229,
+            "Value": {
+                "id": "6399a9b5-daf2-4419-a86a-e9ea44b6e695",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 229,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 350,
+                "y": 40
+            }
+        },
+        {
+            "Key": 231,
+            "Value": {
+                "id": "1744054a-d0b0-4fbd-829f-eb0a4149d0b7",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 231,
+                "h": 36,
+                "offset": 0,
+                "shift": 14,
+                "w": 13,
+                "x": 113,
+                "y": 78
+            }
+        },
+        {
+            "Key": 232,
+            "Value": {
+                "id": "1f27a1ae-9f5d-4c05-9841-96281c14cd10",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 232,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 334,
+                "y": 40
+            }
+        },
+        {
+            "Key": 233,
+            "Value": {
+                "id": "ce308d7b-63ac-4725-a311-fc0903d6f8ab",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 233,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 302,
+                "y": 40
+            }
+        },
+        {
+            "Key": 234,
+            "Value": {
+                "id": "96f6e836-4c6e-4a15-855b-ead7ab081004",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 234,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 86,
+                "y": 40
+            }
+        },
+        {
+            "Key": 235,
+            "Value": {
+                "id": "5bab0cdf-a701-40fe-8eac-5a77c7ae473a",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 235,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 102,
+                "y": 40
+            }
+        },
+        {
+            "Key": 236,
+            "Value": {
+                "id": "343a16ff-4687-4d86-b05e-581b0f574b74",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 236,
+                "h": 36,
+                "offset": 2,
                 "shift": 9,
-                "w": 9,
-                "x": 197,
-                "y": 62
+                "w": 6,
+                "x": 118,
+                "y": 40
+            }
+        },
+        {
+            "Key": 237,
+            "Value": {
+                "id": "5d8a2ed0-bfef-4d52-bcd7-64405d9bdacc",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 237,
+                "h": 36,
+                "offset": 2,
+                "shift": 9,
+                "w": 6,
+                "x": 126,
+                "y": 40
+            }
+        },
+        {
+            "Key": 238,
+            "Value": {
+                "id": "4509b4b8-6117-486c-a289-406498394476",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 238,
+                "h": 36,
+                "offset": 0,
+                "shift": 11,
+                "w": 12,
+                "x": 134,
+                "y": 40
+            }
+        },
+        {
+            "Key": 239,
+            "Value": {
+                "id": "a02fede1-69ec-4296-8fcf-dd0fa68decb5",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 239,
+                "h": 36,
+                "offset": 1,
+                "shift": 9,
+                "w": 8,
+                "x": 148,
+                "y": 40
+            }
+        },
+        {
+            "Key": 241,
+            "Value": {
+                "id": "57721727-4b12-4bb4-9247-5321af2b01a3",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 241,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 158,
+                "y": 40
+            }
+        },
+        {
+            "Key": 242,
+            "Value": {
+                "id": "a802d5d4-41c7-4ab3-a2d0-f4ec5e0124e5",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 242,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 174,
+                "y": 40
+            }
+        },
+        {
+            "Key": 243,
+            "Value": {
+                "id": "6a296ea7-516f-45d9-96be-2afee0f2dd5a",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 243,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 190,
+                "y": 40
+            }
+        },
+        {
+            "Key": 244,
+            "Value": {
+                "id": "8993ba4a-ddcf-4a8b-b1f9-4e60e729bb47",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 244,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 206,
+                "y": 40
+            }
+        },
+        {
+            "Key": 246,
+            "Value": {
+                "id": "497ca07e-a7da-46cf-8bda-1be3150d61e1",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 246,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 222,
+                "y": 40
+            }
+        },
+        {
+            "Key": 248,
+            "Value": {
+                "id": "61acacfc-58a4-4572-ac8b-b3287a644353",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 248,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 238,
+                "y": 40
+            }
+        },
+        {
+            "Key": 249,
+            "Value": {
+                "id": "98335029-a58f-4082-94d4-4d73a0819d00",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 249,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 254,
+                "y": 40
+            }
+        },
+        {
+            "Key": 250,
+            "Value": {
+                "id": "82f13720-f8f8-4429-8094-0f5e60937afd",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 250,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 270,
+                "y": 40
+            }
+        },
+        {
+            "Key": 251,
+            "Value": {
+                "id": "1139655c-354c-4c10-a4cb-56d9b4690a7f",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 251,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 286,
+                "y": 40
+            }
+        },
+        {
+            "Key": 252,
+            "Value": {
+                "id": "17fa7d2d-b7e9-4e71-8981-a0d21863d810",
+                "modelName": "GMGlyph",
+                "mvc": "1.0",
+                "character": 252,
+                "h": 36,
+                "offset": 0,
+                "shift": 15,
+                "w": 14,
+                "x": 128,
+                "y": 78
             }
         },
         {
             "Key": 9647,
             "Value": {
-                "id": "586a6cba-e3d5-4424-8f07-442e3d429e23",
+                "id": "b8a39ec7-2d37-44a4-88d9-df53c0fc9029",
                 "modelName": "GMGlyph",
                 "mvc": "1.0",
                 "character": 9647,
-                "h": 18,
-                "offset": 3,
-                "shift": 16,
-                "w": 10,
-                "x": 208,
-                "y": 62
+                "h": 36,
+                "offset": 6,
+                "shift": 32,
+                "w": 20,
+                "x": 177,
+                "y": 154
             }
         }
     ],
@@ -1458,574 +2253,7 @@
     "interpreter": 0,
     "italic": false,
     "kerningPairs": [
-        {
-            "id": "95336273-85e5-43a2-9afa-678d326652f8",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 32,
-            "second": 65
-        },
-        {
-            "id": "2d4f2aec-ec16-4a67-a13a-9b7bf8f0c10b",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 32,
-            "second": 902
-        },
-        {
-            "id": "b1d2625a-5ec9-450f-8846-b38b612c9030",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 32,
-            "second": 913
-        },
-        {
-            "id": "1861c04e-5d1f-414a-b52c-d4d0e5d0ada6",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 32,
-            "second": 916
-        },
-        {
-            "id": "4f69abe6-10fd-4c32-9dc6-9bd886755569",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 32,
-            "second": 923
-        },
-        {
-            "id": "995f20c0-8228-401c-b428-2d79a8b48150",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 49,
-            "second": 49
-        },
-        {
-            "id": "82e6778d-0847-48e8-b97f-066e2d088f3f",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 32
-        },
-        {
-            "id": "168e18e2-5361-4c8b-a6d0-2419670b1cbf",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 84
-        },
-        {
-            "id": "7a90d268-0199-4ed8-8861-3de208899357",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 86
-        },
-        {
-            "id": "6df6d1ef-a845-4d05-af34-c3d0c0d133dd",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 89
-        },
-        {
-            "id": "5fb17250-7671-4b59-9ddb-233ff2b200de",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 160
-        },
-        {
-            "id": "2efe1dfe-9c38-44c9-81e2-d38234d23ae5",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 65,
-            "second": 8217
-        },
-        {
-            "id": "091b39bb-ccb4-49de-983a-f84824f4401e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 70,
-            "second": 44
-        },
-        {
-            "id": "4ecfbc8e-25fb-4b23-be6a-247a4d068b4f",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 70,
-            "second": 46
-        },
-        {
-            "id": "1c639bc8-2d34-477f-90b2-6c4ecdf14089",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 70,
-            "second": 65
-        },
-        {
-            "id": "69aa34ac-bd90-43f2-9620-4426349c687a",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 76,
-            "second": 84
-        },
-        {
-            "id": "cc0dce39-859d-4c1d-8400-8463d95b0de6",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 76,
-            "second": 86
-        },
-        {
-            "id": "babf010a-2fa7-4373-b1af-b6e487a92391",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 76,
-            "second": 87
-        },
-        {
-            "id": "472ab9f1-8bfc-409d-adc8-86d94f20a7b9",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 76,
-            "second": 89
-        },
-        {
-            "id": "d3c4898e-c27e-4053-bbc2-c993b0749a47",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 76,
-            "second": 8217
-        },
-        {
-            "id": "9866a96c-b65c-4443-96ae-af9270db4649",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 80,
-            "second": 44
-        },
-        {
-            "id": "a405288a-4bf3-4a3f-a815-5fdb3cbfe9eb",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 80,
-            "second": 46
-        },
-        {
-            "id": "19975c15-3a53-4798-91a9-2910fd2db06d",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 80,
-            "second": 65
-        },
-        {
-            "id": "7f696761-d9aa-4270-8801-4546a62ea9c2",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 44
-        },
-        {
-            "id": "89f3b113-fc75-4b58-b108-8f169a3bfaf5",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 45
-        },
-        {
-            "id": "e7034b2e-6fd8-490f-9514-5674e8756328",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 46
-        },
-        {
-            "id": "598aed34-73f7-4bc8-9e01-b0770f3b1440",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 58
-        },
-        {
-            "id": "7b505eac-eba0-46bb-bf1e-f9ca69e186b5",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 59
-        },
-        {
-            "id": "e4cc2296-bbdc-41ca-bcc2-460c20c09877",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 65
-        },
-        {
-            "id": "909e07fb-5aff-4b60-865c-4d408637871b",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 97
-        },
-        {
-            "id": "81db9935-9f3d-404d-8726-e3f202ac1745",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 99
-        },
-        {
-            "id": "21ab0520-9b33-492e-9ead-65b551a8b596",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 101
-        },
-        {
-            "id": "6d852788-ec6a-44d9-b2e4-62d267de654e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 111
-        },
-        {
-            "id": "259e0650-7e5f-4244-8c5a-28a49a200945",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 115
-        },
-        {
-            "id": "e035aa4e-d484-46be-9875-e577b8aef800",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 119
-        },
-        {
-            "id": "64e4131f-d254-493e-a08a-eccb46a41a7c",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 121
-        },
-        {
-            "id": "8b1dd209-86bc-43eb-813e-561dd35c7c31",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 173
-        },
-        {
-            "id": "de89d5f1-db19-456c-90fa-7a4112ba50e9",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 84,
-            "second": 894
-        },
-        {
-            "id": "50f1ed0c-e2d6-4753-b6d3-2c8645882979",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 44
-        },
-        {
-            "id": "17757de8-ba27-4515-b48b-09517d9f0264",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 45
-        },
-        {
-            "id": "8288a558-57b8-4428-ad00-1e49508fa4b8",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 46
-        },
-        {
-            "id": "abb5d2a7-4f36-4d47-b768-16e349202a2e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 65
-        },
-        {
-            "id": "99d8d580-d09c-409c-9d4c-ec6e7a49a346",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 97
-        },
-        {
-            "id": "1781f5ef-783a-4433-af1c-0d6293317104",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 101
-        },
-        {
-            "id": "f634f13d-a481-4fe9-a2bb-bd883625288e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 111
-        },
-        {
-            "id": "11d436f6-bb27-4075-9061-e46c6e21b50d",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 86,
-            "second": 173
-        },
-        {
-            "id": "45f7852f-9922-48c1-9674-2e5675d29de7",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 87,
-            "second": 44
-        },
-        {
-            "id": "479225ef-b72e-400e-bbaa-365b76c2d7da",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 87,
-            "second": 46
-        },
-        {
-            "id": "9c79b812-403b-466b-ab0b-3aeb57a247d7",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 44
-        },
-        {
-            "id": "4771142a-733b-414f-8e47-86f9bb0e27c9",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 45
-        },
-        {
-            "id": "97587992-1195-48e1-a111-9ec5fb9389ae",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 46
-        },
-        {
-            "id": "38ad482e-2eb6-4b4d-9bd7-e6e213f9438f",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 58
-        },
-        {
-            "id": "cfb83c1b-6600-4d72-aeac-3ca03f0e29e7",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 59
-        },
-        {
-            "id": "b76ece11-5565-41e0-a965-f37c009e2881",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 65
-        },
-        {
-            "id": "1bf994f5-ad3b-4d6d-b924-63f18d77df1e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 97
-        },
-        {
-            "id": "66a37a94-b6e1-4ce6-b7ba-6705e1a07d8e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 101
-        },
-        {
-            "id": "83a8429b-fd90-499d-b952-deaadcd3fae5",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 111
-        },
-        {
-            "id": "cda2e9b9-8ac8-4e5a-a6c1-001244bd9ef7",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 112
-        },
-        {
-            "id": "d1bbeeb2-b804-4d14-810a-db3725c58b0a",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 113
-        },
-        {
-            "id": "23a30ed2-46ec-420b-a644-e7d431bafc2c",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 117
-        },
-        {
-            "id": "f3cbd0ba-1a33-434e-b7f4-e66864318033",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 118
-        },
-        {
-            "id": "15d06ddb-1a63-46ce-8e5c-7e8d12303938",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 173
-        },
-        {
-            "id": "35f61f38-c179-41dd-9ae9-640f11f53fd5",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 89,
-            "second": 894
-        },
-        {
-            "id": "e05e61e3-11b8-466b-96d2-e3ca0542f2c2",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 114,
-            "second": 44
-        },
-        {
-            "id": "bfdc4a08-267a-4cb4-98eb-b8547646e54b",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 114,
-            "second": 46
-        },
-        {
-            "id": "fad25b37-186a-44e8-a741-30a6a876ad88",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 118,
-            "second": 44
-        },
-        {
-            "id": "367ca69e-fa69-4d2a-bdd0-c62a5f44f133",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 118,
-            "second": 46
-        },
-        {
-            "id": "0600e35b-cad5-47ca-83ee-355c6bbb5125",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 119,
-            "second": 44
-        },
-        {
-            "id": "eaeb9fff-cfc6-4ff4-96d2-a29255796bfd",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 119,
-            "second": 46
-        },
-        {
-            "id": "b1dfd442-06a6-4a48-a6d3-2947dc3b796e",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 121,
-            "second": 44
-        },
-        {
-            "id": "4fcc0861-2033-4888-93ba-569979473c95",
-            "modelName": "GMKerningPair",
-            "mvc": "1.0",
-            "amount": -1,
-            "first": 121,
-            "second": 46
-        }
+        
     ],
     "last": 0,
     "maintainGms1Font": false,
@@ -2033,15 +2261,15 @@
     "ranges": [
         {
             "x": 32,
-            "y": 127
+            "y": 255
         },
         {
             "x": 9647,
             "y": 9647
         }
     ],
-    "sampleText": "Carbono 0-º1",
-    "size": 18,
-    "styleName": "Regular",
+    "sampleText": "Carbono 0-º1 ódasd có",
+    "size": 25,
+    "styleName": "Black",
     "textureGroupId": "1225f6b0-ac20-43bd-a82e-be73fa0b6f4f"
 }

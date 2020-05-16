@@ -24,6 +24,7 @@ offsetDist = 640 * image_xscale;  //radio para poner cosas (Un poco dentro del p
 radioDist = 660 * image_xscale; // Para crear la fixture
 dist_atmosfera = 1200*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del planeta
 angulo = -90; //para poner los objetos en "attached objects"
+radio_water=radioDist+38;
 
 //Shader para poner negro el planeta cuando esté al fondo(DESUSO)
 flash = -.5;

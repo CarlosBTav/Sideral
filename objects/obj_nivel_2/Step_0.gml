@@ -19,7 +19,7 @@ if(global.nave_exists){
 	if(combate_cerrado(0,4300) and !bool_mostrado_enemigos){
 		bool_mostrado_enemigos = true;
 		
-		scr_text("¡Combate final!",4)
+		scr_text("Combate final!",4)
 		
 		#region crear 
 		instance_create(obj_camera.x+global.view_w/4,global.cam_y+500,obj_npc_peon)

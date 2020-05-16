@@ -295,6 +295,14 @@
             }
         },
         {
+            "Key": "12099744-a257-430a-8912-171b2b4829b1",
+            "Value": {
+                "id": "72ff7cea-0137-4103-86ce-32716a6ebe03",
+                "resourcePath": "shaders\\sh_water\\sh_water.yy",
+                "resourceType": "GMShader"
+            }
+        },
+        {
             "Key": "13a8251a-69ab-46a0-b0ae-706c55022d6b",
             "Value": {
                 "id": "81027a01-576a-40f6-9b5d-7c4373a105e4",
@@ -324,6 +332,14 @@
                 "id": "279428a1-d11a-461b-9fad-89e7a16b5b59",
                 "resourcePath": "views\\14c5dc04-30a4-4dd0-9a4d-b38ef6bd87ca.yy",
                 "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "152e7867-5933-43a4-811c-f193fa71bac7",
+            "Value": {
+                "id": "99a849f1-34a3-41c8-aa38-68c9dceee936",
+                "resourcePath": "scripts\\over_water\\over_water.yy",
+                "resourceType": "GMScript"
             }
         },
         {
@@ -404,6 +420,14 @@
                 "id": "4000dfd2-2801-4cc2-bc20-7cdaceaf8331",
                 "resourcePath": "objects\\obj_gui_flecha\\obj_gui_flecha.yy",
                 "resourceType": "GMObject"
+            }
+        },
+        {
+            "Key": "1b5ee5e4-b201-48ce-8649-945fb609657c",
+            "Value": {
+                "id": "1f6e381d-65e7-4d6f-add8-b8c59b4f9042",
+                "resourcePath": "scripts\\draw_circle_width_scripts\\draw_circle_width_scripts.yy",
+                "resourceType": "GMScript"
             }
         },
         {
@@ -543,6 +567,14 @@
             }
         },
         {
+            "Key": "273aa09a-4a58-47e0-9a4a-e6ef3d89c453",
+            "Value": {
+                "id": "42e01cc0-1911-4492-bcc1-4d3c6bfd81b1",
+                "resourcePath": "sprites\\spr_water_side_distortion\\spr_water_side_distortion.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
             "Key": "2740dcb5-9e4c-47e2-a8c1-9b7bbd7eb59d",
             "Value": {
                 "id": "86281d95-1e61-419d-a88f-f4ca78188f67",
@@ -636,6 +668,14 @@
                 "id": "808e1a7d-2c84-4150-96e0-959af6c9b856",
                 "resourcePath": "sounds\\snd_explosion_fuerte\\snd_explosion_fuerte.yy",
                 "resourceType": "GMSound"
+            }
+        },
+        {
+            "Key": "2cf06b16-678b-4884-8ab0-2dc0a752743c",
+            "Value": {
+                "id": "7f93e8c0-018f-4e78-bb4d-5a425aa345ab",
+                "resourcePath": "extensions\\Draw_Circle_Width\\Draw_Circle_Width.yy",
+                "resourceType": "GMExtension"
             }
         },
         {
@@ -1543,6 +1583,14 @@
             }
         },
         {
+            "Key": "7802cb17-b810-4ecc-86ad-adcb08698bd7",
+            "Value": {
+                "id": "75e51367-d0f9-47cc-be3b-824541bc6aac",
+                "resourcePath": "views\\7802cb17-b810-4ecc-86ad-adcb08698bd7.yy",
+                "resourceType": "GMFolder"
+            }
+        },
+        {
             "Key": "78d0e795-54fb-4a5c-a172-f65b340a728a",
             "Value": {
                 "id": "17882275-9791-40d9-b9d9-55d430e19c40",
@@ -2103,6 +2151,14 @@
             }
         },
         {
+            "Key": "ad94c7a2-7e61-4acc-9a2f-77b62328d5eb",
+            "Value": {
+                "id": "e8103763-050f-4ec9-b508-7343032c6d34",
+                "resourcePath": "objects\\obj_salpicadura\\obj_salpicadura.yy",
+                "resourceType": "GMObject"
+            }
+        },
+        {
             "Key": "af02be03-5122-45b3-a7ca-cbbabd640c4c",
             "Value": {
                 "id": "b1b590e6-04c2-43cd-9678-936947d10da7",
@@ -2244,6 +2300,14 @@
                 "id": "ca6fb171-f440-45e3-b360-db2eed0e052e",
                 "resourcePath": "views\\b954ef55-2fe0-476f-93f9-ca69ca18b5e5.yy",
                 "resourceType": "GMFolder"
+            }
+        },
+        {
+            "Key": "b979edab-4b71-4955-97f6-e3c927e0b4f8",
+            "Value": {
+                "id": "e78b9a1e-3527-4dda-984d-6be3cbd7d4d8",
+                "resourcePath": "scripts\\input_boton_circular\\input_boton_circular.yy",
+                "resourceType": "GMScript"
             }
         },
         {
@@ -2676,6 +2740,14 @@
                 "id": "0a34a87a-ea06-4ee3-b0f6-eb937468b4b4",
                 "resourcePath": "sprites\\spr_volcan\\spr_volcan.yy",
                 "resourceType": "GMSprite"
+            }
+        },
+        {
+            "Key": "d47a4072-3948-478f-8e52-1ad4748558ae",
+            "Value": {
+                "id": "28889cfe-6159-49d6-9508-1225860e78ed",
+                "resourcePath": "scripts\\salpicadura\\salpicadura.yy",
+                "resourceType": "GMScript"
             }
         },
         {
@@ -3143,6 +3215,14 @@
             }
         },
         {
+            "Key": "fabcf0e5-3b3d-4a34-8850-17008303011c",
+            "Value": {
+                "id": "3001b021-b22a-4f3c-b73e-fe49790bc595",
+                "resourcePath": "sprites\\spr_gui_boton_tienda\\spr_gui_boton_tienda.yy",
+                "resourceType": "GMSprite"
+            }
+        },
+        {
             "Key": "fb10da11-b9b9-45f4-955f-2233082bf29a",
             "Value": {
                 "id": "713e40ae-77c6-427d-a802-8b663caa141a",
@@ -3193,6 +3273,7 @@
     ],
     "script_order": [
         "fb10da11-b9b9-45f4-955f-2233082bf29a",
+        "b979edab-4b71-4955-97f6-e3c927e0b4f8",
         "31dffcff-ed66-45fc-b2a1-b4730758a3d8",
         "6b44222c-702a-4dfa-b4c9-59cf4aa35880",
         "21f04136-3013-41c2-91ef-256b37f807ac",
@@ -3232,6 +3313,7 @@
         "779be287-9e05-4eda-b601-f77feb3b8464",
         "5223e934-75d9-44f4-90b9-e5c810306a23",
         "3c334e51-dde0-474e-bc84-a52be6a789cc",
+        "152e7867-5933-43a4-811c-f193fa71bac7",
         "3a714aeb-817c-4acf-a552-d6c74ec4ce6c",
         "a13ef8ed-bf6a-4821-a750-5711604a14e2",
         "b2246358-a1f8-4f73-9fbf-78ade1c27f9b",
@@ -3255,6 +3337,7 @@
         "23a29884-9dc2-40d4-b1b2-af60828c4fb7",
         "c9e563fe-134a-4d8b-a5a8-96ff46c621fc",
         "e3f7eaf9-da73-4e50-aa83-b2bd796e3488",
+        "d47a4072-3948-478f-8e52-1ad4748558ae",
         "0cfac94d-d08b-4e94-8708-bfc12601097a",
         "c8e1f530-b27f-48ae-8567-07be413e07f8",
         "abfd288e-d94a-4951-be32-284a87f99883",
@@ -3295,7 +3378,8 @@
         "c35ee6ed-ed86-49d5-81ca-78c7b972651f",
         "b7fe24cf-2fea-4c82-9977-702715147fd5",
         "df1194fe-ded7-4e6c-ab80-50c23a5ff36d",
-        "8f0b5456-fa22-4b5c-9f0d-900170d14603"
+        "8f0b5456-fa22-4b5c-9f0d-900170d14603",
+        "1b5ee5e4-b201-48ce-8649-945fb609657c"
     ],
     "tutorial": ""
 }

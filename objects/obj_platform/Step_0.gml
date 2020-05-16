@@ -1,4 +1,5 @@
 /// @description 
+
 if(planeta_padre.in_bg){
 	phy_active=false;
 	depth = approach(depth,805,20); //Atrás de las nebulosas

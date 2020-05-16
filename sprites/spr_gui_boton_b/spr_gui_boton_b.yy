@@ -6,9 +6,9 @@
     "For3D": false,
     "HTile": false,
     "VTile": false,
-    "bbox_bottom": 78,
+    "bbox_bottom": 99,
     "bbox_left": 0,
-    "bbox_right": 78,
+    "bbox_right": 99,
     "bbox_top": 0,
     "bboxmode": 0,
     "colkind": 1,
@@ -16,34 +16,34 @@
     "edgeFiltering": false,
     "frames": [
         {
-            "id": "8388de54-9c47-4464-97ce-f132556adafa",
+            "id": "8cfe6d52-aa55-443b-a92c-85bee51dcaba",
             "modelName": "GMSpriteFrame",
             "mvc": "1.0",
             "SpriteId": "4fd11cd6-4180-4fc9-91f6-467313ac1ce5",
             "compositeImage": {
-                "id": "a8b18491-826e-4089-b5ea-36989a254128",
+                "id": "608fd787-751e-44c6-be7a-f07f8ba4c992",
                 "modelName": "GMSpriteImage",
                 "mvc": "1.0",
-                "FrameId": "8388de54-9c47-4464-97ce-f132556adafa",
+                "FrameId": "8cfe6d52-aa55-443b-a92c-85bee51dcaba",
                 "LayerId": "00000000-0000-0000-0000-000000000000"
             },
             "images": [
                 {
-                    "id": "56cbbd79-1432-46d0-a303-81f2da664995",
+                    "id": "ea41ef6a-29cc-4987-8769-98c5a3e2e94e",
                     "modelName": "GMSpriteImage",
                     "mvc": "1.0",
-                    "FrameId": "8388de54-9c47-4464-97ce-f132556adafa",
-                    "LayerId": "2eb91072-a510-4558-96b1-f57bf3246ff3"
+                    "FrameId": "8cfe6d52-aa55-443b-a92c-85bee51dcaba",
+                    "LayerId": "381440be-4090-4b21-ad94-6d525d3c23ce"
                 }
             ]
         }
     ],
     "gridX": 0,
     "gridY": 0,
-    "height": 80,
+    "height": 100,
     "layers": [
         {
-            "id": "2eb91072-a510-4558-96b1-f57bf3246ff3",
+            "id": "381440be-4090-4b21-ad94-6d525d3c23ce",
             "modelName": "GMImageLayer",
             "mvc": "1.0",
             "SpriteId": "4fd11cd6-4180-4fc9-91f6-467313ac1ce5",
@@ -64,7 +64,7 @@
     "swfPrecision": 2.525,
     "textureGroupId": "1225f6b0-ac20-43bd-a82e-be73fa0b6f4f",
     "type": 0,
-    "width": 80,
-    "xorig": 40,
-    "yorig": 40
+    "width": 100,
+    "xorig": 50,
+    "yorig": 50
 }

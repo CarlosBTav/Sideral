@@ -91,7 +91,7 @@ if(phy_active == true){
 
 scr_indicador_planeta(); //indicador planetas
 
-///Invisible si fuera de vista (Hacer en cámara)
+///Invisible si fuera de vista (Cambiar a cámara)
 //Solo se dibujan los planetas dentro de la vista + margen seguridad.
 d = 1000;
 if (collision_rectangle(__view_get( e__VW.XView, 0 )-d, __view_get( e__VW.YView, 0 )-d, __view_get( e__VW.XView, 0 ) + __view_get( e__VW.WView, 0 )+d, __view_get( e__VW.YView, 0 ) + __view_get( e__VW.HView, 0 ) +d,id,false,false))visible = true;
@@ -101,8 +101,10 @@ else visible = false;
 #region particles sparkles lava
 if(tipo_planeta=planetas.lava){
     repeat(3){
-    var angle = random(360);
-    var xx,yy;
+    do{
+		var angle = random(360);
+	}until(over_water(angle,0,id));
+	var xx,yy;
     
     xx = x+lengthdir_x(radioDist+35,angle);
     yy = y+lengthdir_y(radioDist+35,angle);

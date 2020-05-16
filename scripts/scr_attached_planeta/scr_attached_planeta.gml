@@ -34,19 +34,19 @@ switch (tipo_planeta){
 		planeta_liquido = true;
         liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
-        liquido.alpha = 0.85;
+        liquido.alpha = 0.95;
         liquido.attached = id;
         col1 = c_black
         col2 = make_colour_rgb(110,110,255);
         montes = 3*image_xscale;
-        arbustos_secos = 6;
+        arbustos_secos = 7;
         break;
    
     case planetas.lava:
 		planeta_liquido = true;
         liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
-        liquido.alpha = 0.95;
+        liquido.alpha = 1;
         liquido.attached = id;
         col1 = c_black
         col2 = make_colour_rgb(255,89,10);
@@ -57,13 +57,12 @@ switch (tipo_planeta){
 		planeta_liquido = true;
         liquido =instance_create_depth(x,y,next_layer,obj_draw_Fore5);
         liquido.image_xscale = image_xscale;
-        liquido.alpha = 0.85;
+        liquido.alpha = 0.98;
         liquido.attached = id;
         col1 = c_black
         col2 = make_colour_rgb(168,190,120);
         
         arboles_secos = irandom_range(2,5)*image_xscale;
-        //arbustos_secos = irandom_range (4,7)*image_xscale;
         arbustos_secos = 8;
         break;
     

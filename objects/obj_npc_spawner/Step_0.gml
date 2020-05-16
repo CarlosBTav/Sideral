@@ -1,12 +1,4 @@
-/// @description Escudo planetario enemigo
-if (instance_exists(obj_nave) and escudo = true){
-    if (point_distance(obj_nave.x,obj_nave.y,x,y)>700 * image_xscale + 2000 and point_distance(obj_nave.x,obj_nave.y,x,y)<700 * image_xscale + 2500){
-        var dir = point_direction(obj_nave.x,obj_nave.y,x,y);
-        var xf = lengthdir_x(50,dir)
-        var yf = lengthdir_y(50,dir)
-        with(obj_nave)physics_apply_impulse(x,y,xf,yf);
-    }
-}
+/// @description Spanear NPCs
 
 ///spawnear naves
 if (can_spawn =true and naves < navesmax and hangar > 0) {
@@ -46,9 +38,7 @@ if (naves = 0 and hangar = 0 and diplomacia != diplomacias.alianza){
 if (atacando = true){
     diplomacia = diplomacias.guerra
     contando = false;
-    escudo = true;
 }
-else escudo = false;
 
 if (diplomacia = diplomacias.guerra and atacando = false and contando = false ){
     contando = true;

@@ -21,8 +21,11 @@ else {
     col_b = attached.col_b;
 }
 
+radio_water=attached.radioDist+38;
+srf_water = surface_create(radio_water*2,radio_water*2);
+srf_water_buffer = surface_create(radio_water*2+20,radio_water*2+20);
+srf_water_final = surface_create(radio_water*2+20,radio_water*2+20);
 
-///activado = true
 activado = true; 
 /*
 Tenemos que usar una alarma porque los datos de las variables no le llegan al

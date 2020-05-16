@@ -10,7 +10,8 @@
         "e6763f82-9d1f-4617-a3c4-1345cba1b79c",
         "23a29884-9dc2-40d4-b1b2-af60828c4fb7",
         "c9e563fe-134a-4d8b-a5a8-96ff46c621fc",
-        "e3f7eaf9-da73-4e50-aa83-b2bd796e3488"
+        "e3f7eaf9-da73-4e50-aa83-b2bd796e3488",
+        "d47a4072-3948-478f-8e52-1ad4748558ae"
     ],
     "filterType": "GMScript",
     "folderName": "effects",

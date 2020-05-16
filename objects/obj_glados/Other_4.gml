@@ -37,16 +37,16 @@ if(new_room){
 		var bs_disparo = instance_create(890,650,obj_gui_boton_b);
 		bs_disparo.image_xscale = 1.4;
 		bs_disparo.image_yscale = 1.4;
-	
+	/*
 		var bs_colonizar = instance_create(1100,410,obj_boton_colonizar);
 		bs_colonizar.image_xscale = 1.35;
 		bs_colonizar.image_yscale = 1.35;
-		
+		/*
 		var b_colonizar = instance_create(1100,410,obj_gui_boton);
 		b_colonizar.boton = botones.colonizar;
 		b_colonizar.image_xscale = 1.35;
 		b_colonizar.image_yscale = 1.35;
-	
+	*/
 		var bs_menu = instance_create(1200,39,obj_boton_menu);
 		bs_menu.image_xscale = 1.5;
 		bs_menu.image_yscale = 1.2;

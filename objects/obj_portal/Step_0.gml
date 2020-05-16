@@ -15,7 +15,7 @@ if (active){
 		estado = portal_estados.closing;
 		
 		//Pasar de nivel
-		if(room_next(room)!=rm_pause)transition(trans_mode.next);
+		if(room_next(room)!=rm_pause)transition(trans_mode.next); //Si es la última habitación repítela(Si es la procedural será distinta)
 		else transition(trans_mode.restart);
 	
 		obj_camera.foco = other;

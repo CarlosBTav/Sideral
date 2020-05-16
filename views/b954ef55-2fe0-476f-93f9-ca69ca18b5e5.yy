@@ -12,7 +12,8 @@
         "d35915c5-3407-4542-bb0b-3bf9f033fc97",
         "779be287-9e05-4eda-b601-f77feb3b8464",
         "5223e934-75d9-44f4-90b9-e5c810306a23",
-        "3c334e51-dde0-474e-bc84-a52be6a789cc"
+        "3c334e51-dde0-474e-bc84-a52be6a789cc",
+        "152e7867-5933-43a4-811c-f193fa71bac7"
     ],
     "filterType": "GMScript",
     "folderName": "planeta",

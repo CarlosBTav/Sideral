@@ -57,6 +57,7 @@ col = make_color_rgb(col_r,col_g,col_b)
 draw_set_color(col);
 
 for(i=0;i<terrenos_elevados;i++){
+	draw_set_alpha(1)
     draw_circle_curve(x,y,radioDist+20,100,(pos_angle[i]+image_angle),land_size[i],60);
     xx = x + lengthdir_x(altura_elevado,pos_angle[i]+image_angle);
     yy = y + lengthdir_y(altura_elevado,pos_angle[i]+image_angle);

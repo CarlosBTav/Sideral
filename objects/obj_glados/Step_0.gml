@@ -1,4 +1,6 @@
 /// @description Botones
+
+
 #region botones 1 toque *2
 //botones
 if (mouse_check_button_pressed(mb_left) == true){		//**Averiguar sobre quien estamos al momento de pulsar

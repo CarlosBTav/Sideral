@@ -18,12 +18,14 @@ for (i=0; i < cantidad; i = i+1){
     with(obj_attached[i]){
         img=irandom(5);
         orientation = choose (1,-1);
-        pos_angular = random(360);             //no funciona =?=? no transmite nada al objeto
-        image_index = img;
+        do{
+			pos_angular = random(360);             //no funciona =?=? no transmite nada al objeto, pero lo definimos aquí para pasarlo luego fuera del with
+		}until(!over_water(pos_angular,0,other));
+		image_index = img;
         image_xscale = scale;              //sin embargo esto si se transmite
         image_yscale = scale;
         image_speed = 0;
         attached = other.id;
     }
-    obj_attached[i].pos_angular = random(360); //si funciona
+    obj_attached[i].pos_angular = pos_angular; //si funciona
 }

@@ -11,10 +11,13 @@ draw_circle_colour(x,y,(665+liq_offset)*attached.image_xscale,make_colour_rgb(25
 draw_set_alpha(1);
 draw_set_blend_mode(bm_normal);
 
-if (attached.planeta_liquido = true)draw_circle_colour (x,y,attached.radioDist+38,attached.col1,attached.col2,false); //Dibujamos el mar de fondo y por arriba el semitransparente para evitar que se vea el fondo de estrellas y no sea del todo transparente el agua
+//Draw agua
+if (attached.planeta_liquido){
+	draw_circle_colour(x,y,attached.radio_water,attached.col1,attached.col2,false); //Dibujamos el mar de fondo y por arriba el semitransparente para evitar que se vea el fondo de estrellas y no sea del todo transparente el agua
+}
 
 
-//Draw montes background
+#region Draw montes background
 if (montes != 0 and activado = true){
     for (i=0; i < montes;i+=1){
         draw_in_planet(spr_mountains,monte_img[i],pos_angular[i],scale[i])
@@ -28,3 +31,4 @@ if (montes != 0 and activado = true){
         draw_set_blend_mode(bm_normal);
     }
 }
+#endregion

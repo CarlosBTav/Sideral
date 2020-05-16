@@ -14,7 +14,6 @@ if(room=rm_tienda){
 	draw_text_transformed(view_wport[0]/2+15+dinero_offset,90,global.dinero,.95,.95,0);
 
 	#region Botones
-	debug(id);
 	shop_obj(gui_width/5,gui_height/2,100,100,0);
 	
 	shop_obj(gui_width/2.5,gui_height/2,100,100,1)
@@ -47,8 +46,7 @@ if(room=rm_tienda){
 
 
 else if(instance_exists(obj_nave) and obj_nave.landed>1){
-	var boton = scr_boton(gui_width/2,650,gui_width/5,80);
-	if (boton){
+	if (input_boton_circular(obj_gui_boton_b)){
 		if(room!=rm_tienda){
 			planeta = instance_nearest(obj_nave.phy_position_x,obj_nave.phy_position_y,obj_planeta);
 			plataforma = obj_nave.landed;
@@ -56,8 +54,4 @@ else if(instance_exists(obj_nave) and obj_nave.landed>1){
 			room_goto_menu(rm_tienda);
 		}
 	}
-		
-	draw_set_color(c_white);
-	draw_set_halign(fa_center)
-	draw_text(gui_width/2,650,"Mejorar");
 }

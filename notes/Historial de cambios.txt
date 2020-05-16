@@ -220,4 +220,8 @@ Este es el historial de cambios:
 	-[Improved]Mejorado chispas de rocas al rojo vivo.
 	-[Changed]Screenshake potencial(Más natural) y cambiado para que no mueva la coord original de la cámara.
 	-[Added]Seguimiento del joystick al dedo cuando está en modo libre
+	-[Added]Shader de linea de agua.
+	-[Fixed]Añadido script "over water" y arreglado los attacheds de planetas que aparecian sobre agua.
+	-[Added]Particulas de salpicadura de líquido
+	-[Improved]Separados scripts de inputs en botones para poder llamar al script desde otros lados y mejorar la modularidad.
 	

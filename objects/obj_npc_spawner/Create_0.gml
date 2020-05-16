@@ -16,7 +16,6 @@ enum diplomacias{
 
 diplomacia = diplomacias.neutral;
 atacando = false;
-escudo = false;
 
 contando = false; //ver diplomacia en steps
 

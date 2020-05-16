@@ -24,8 +24,11 @@ if (room == rm_menu){
 	        with (planeta){
 	            image_xscale = random_range(0.4,0.4);
 	            image_yscale = image_xscale;
-	            offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
+	            //Actualizamos las variables
+				offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
 	            radioDist = 660 * image_xscale; // Para crear la fixture 
+				dist_atmosfera = 1200*image_xscale; //Para los asteroides que se ponen rojos y para saber en general cuando estamos dentro del rango del planeta
+				radio_water=radioDist+38;
 				//Comprobar que no colisiona con otros planetas
 				if (collision_circle(xx,yy,offsetDist*3,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true) or (yy<room_height/1.4 and yy > 0)){
 					instance_destroy();
@@ -50,6 +53,8 @@ else if(room = rm_procedural){
 	            image_yscale = image_xscale;
 	            offsetDist = 630 * image_xscale;  //radio para poner cosas (Un poco dentro del planeta)
 	            radioDist = 660 * image_xscale; // Para crear la fixture
+				radio_water=radioDist+38;
+				
 				//Comprobar que no colisiona con otros planetas
 				if (collision_circle(xx,yy,offsetDist*2,obj_planeta,false,true) or collision_circle(xx,yy,offsetDist*2,obj_sol,false,true)){
 					instance_destroy();
@@ -72,12 +77,8 @@ else if(room = rm_procedural){
 	    scr_planeta_fixture();
 	    scr_propiedades_planeta(planetas.normal);
 	    scr_attached_planeta();
-	}
-	var platform = instance_create_depth(planeta.x,planeta.y-planeta.radioDist,-10000,obj_platform)
-	with (platform){
-		image_xscale = 3;
-		image_yscale = 2.5;
-		planeta_padre = planeta;
+		
+		create_attached_phy(obj_platform,1,2);
 	}
 
 	//planeta Final

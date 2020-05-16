@@ -124,40 +124,25 @@ if (instance_exists(obj_planeta)){
 	}
 	else  phy_linear_damping = 0; //elimina fricción atmósfera si está lejos del planeta
 	
-	if(instance_exists(obj_boton_colonizar)){
-		if (attached.colonizado = false and distance_to_object(attached) < 1 and !attached.planeta_liquido and !attached.planeta_lava){
-		    obj_boton_colonizar.image_alpha = 1
-		}
-		else {
-		    obj_boton_colonizar.image_alpha = 0
-		}
-	}
-
-	//Comprobar si estamos SOBRE LÍQUIDO
 	var distance = distance_to_point(attached.x,attached.y)
-    var point_dir = point_direction(attached.x,attached.y,x,y);
-	
-	if (attached.planeta_liquido == true){
-	    //comprobar si está encima de suelo firme
-	    over_water = true; //suponemos que está over_water y luego si hay tierra abajo lo cambiamos a falso.
-	    for (var i = 0;i < attached.terrenos_elevados;i++){
-	        if (cycle(point_dir-attached.image_angle) > attached.pos_angle[i] and cycle(point_dir-attached.image_angle) < attached.pos_angle[i]+attached.land_size[i])over_water = false;
-	    }
-        
+	//Comprobar si estamos SOBRE LÍQUIDO
+	if (attached.planeta_liquido and over_water(x,y,attached)){
 	    //Si está sobre agua ver si está dentro del agua,y si es así sufrir daño
-	    if (over_water = true and distance < attached.radioDist+28){
-	        phy_linear_damping = 1;
-	        if(activado){
-	            alarm[5] = 5;
-	            activado = false;
-	        }
+		if(distance < attached.radioDist+28){
+		    phy_linear_damping = 1;
+			salpicadura(id);
+		    if(activado){
+		        alarm[5] = 5;
+		        activado = false;
+		    }
 	    }
 	    else phy_linear_damping = 0;
 	}
 	
 	#region Particulas humo y polvo
 	//Polvo levantandose
-	if(point_dir<attached.radioDist+1000){
+	var point_dist = point_distance(attached.x,attached.y,x,y);
+	if(point_dist<attached.radioDist+1000 and point_dist>attached.radio_water+25){
 	    //spawn coordenadas
 	    var r = collision_line_circle_point();
 	    if (r[0] = true){ //Si hay colisión entre el vector y el planeta generamos las particulas allí

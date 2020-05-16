@@ -1,7 +1,9 @@
 /// @description Ajustes variables (Alfa a 0,..)
 
-obj_gui_boton_b.image_alpha_to = 0;
-obj_gui_boton_b.image_alpha = 0;
+if(instance_exists(obj_gui_boton_b)){
+	obj_gui_boton_b.image_alpha_to = 0;
+	obj_gui_boton_b.image_alpha = 0;
+}
 
 instance_destroy(obj_boton_colonizar);
 

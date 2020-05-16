@@ -1,9 +1,15 @@
 /// @description particles rotura
 //part_emitter_region(ps_roca_rotura,pe_roca_rotura,bbox_left, bbox_right,bbox_top, bbox_bottom,ps_shape_ellipse, ps_distr_gaussian);
 
+//Salpicar al morir en agua
+if(phy_active){ //A veces no da tiempo a que sean phy
+	x=phy_position_x;
+	y=phy_position_y;
+	if(over_water(x,y,instance_nearest(x,y,obj_planeta)))salpicadura(id);
+}
+else if(over_water(x,y,instance_nearest(x,y,obj_planeta)))salpicadura(id);
 
 #region desintegracion
-
 //Crear efecto desintegración(Más grande para rocas grandes)
 if(object_get_name(object_index) = "obj_roca_grande"){
 	repeat(irandom(3))instance_create(x,y,obj_roca); //Crear rocas más chicas

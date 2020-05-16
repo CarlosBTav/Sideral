@@ -149,7 +149,6 @@ pe_water_splash = part_emitter_create(ps_water_splash);
 ///variables inicio
 stick_planeta = false;
 angulo_nuevo = true;
-over_water = false;
 fading_por_asfixia = false;
 cooldown_damage = 0;
 

@@ -1,6 +1,6 @@
 /// @description scr_text("Text",speed,x,y,duration);
 /// @param "Text"
-/// @param duration-sec
+/// @param duration-sec?
 /// @param speed?
 /// @param x?
 /// @param y?
@@ -11,6 +11,7 @@
 debug("crea txt") //Para saber que objeto crea el txt.
 
 #region Parámetros
+if (argument_count> 1)var tiempo= argument[1];else var tiempo = 2;
 if (argument_count> 2)var v_spd = argument[2];else var v_spd = 45;
 if (argument_count> 3)var xx = argument[3];else var xx = 1280/2;
 if (argument_count> 4)var yy = argument[4];else var yy = 50;
@@ -41,7 +42,7 @@ with (txt)
     boxwidth = text_width + (padding*2);
     boxheight = text_height + (padding*2);
 	
-	alarm[0] = room_speed * argument[1];//duracion con antes de fade out
+	alarm[0] = room_speed * tiempo;//duracion con antes de fade out
 	
 	if(v_textbox)textbox = true;
 };
