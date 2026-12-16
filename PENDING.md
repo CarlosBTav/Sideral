@@ -11,5 +11,4 @@ Seguir [el plan de validación y publicación](VALIDACION.md). Aplazado por Carl
 
 ## Revisión local · 15/12/2026
 
-- [ ] Revisar e integrar las modificaciones locales de pausa, fin de partida y objetivos junto con `tools/` y las guías. El código local aún no está en origin/main.
 - [ ] Definir el texto y la condición del primer objetivo provisional en `objects/obj_glados/Create_0.gml`. Ver [otros pendientes](VALIDACION.md#otros-pendientes).
