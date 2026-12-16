@@ -90,19 +90,11 @@ if (room = rm_pause){
 	draw_set_colour(c_white);
 	
 	//Establecer la lista de objetivos
-	var rm;
+	var rm = obj_glados.objetivos_actuales;
 	var txt_hgt = 0.5;
 	
 	#region objetivos
-	//Comprobar objetivos según la room
-	switch (global.room_playing){
-		case rm_nivel_1: rm = obj_glados.rm1;break;
-		case rm_nivel_2: rm = obj_glados.rm2;break;
-		case rm_procedural: rm = obj_glados.rmp;break;
-		default: rm = 0;break; //En caso de no estar en una room con objetivos.
-	}
-
-	if(rm!=0){
+	if(rm != -1){
 		for(var i=0;i<3;i++){
 			//Update tachado de objetivos. *1
 			if(x_pause = 0 and goal[i]==true){ 
@@ -121,7 +113,7 @@ if (room = rm_pause){
 			}
 		}
 	}
-	else draw_text_transformed(x_pause + room_width*0.66,room_height/hgt[i],"Sin objetivos",1,1,0); //En el caso de estar en room sin objetivos
+	else draw_text_transformed(x_pause + room_width*0.66,room_height/hgt[1],"Sin objetivos",1,1,0);
 	#endregion
 
 	///recuadro

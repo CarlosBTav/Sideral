@@ -1,5 +1,7 @@
 /// @description room_transition
-if (room_next(room) != 5){ //No avanzar de room más allá de los niveles
+// El atajo solo puede entrar en niveles, nunca en la pausa o la tienda.
+var destino = room_next(room);
+if (destino == rm_nivel_1 or destino == rm_nivel_2 or destino == rm_procedural){
     with (obj_nave){
         //destruir emisores
         part_emitter_destroy_all(ps_humo)
@@ -10,15 +12,8 @@ if (room_next(room) != 5){ //No avanzar de room más allá de los niveles
         part_particles_clear (ps_humo)
     }
     
+    // Room Start rearma la alarma que vacía y rellena las listas persistentes.
+    new_room = true;
     room_goto_next();
-    with (obj_menu_pausa){
-        if (activado = 1){
-            ds_list_destroy(global.lista_planetas) 
-            ds_list_destroy(global.lista_soles)
-            ds_list_destroy(global.lista_lunas)
-        }
-        activado = 0;
-        alarm [0] = room_speed//Activar la room y crear listas
-    }
 }
 

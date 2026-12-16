@@ -7,10 +7,10 @@ if(instance_exists(obj_nave) and instance_exists(obj_menu_pausa)){
 	}
 
 	//Notificaciones
-	if (!notif_active){
+	if (!notif_active and objetivos_actuales != -1){
 		for(var i = 0;i<3;i++){
 			if(obj_menu_pausa.goal[i] and !notif_done[i]){
-				notificacion(ds_list_find_value(rm1,i));
+				notificacion(ds_list_find_value(objetivos_actuales,i));
 				notif_done[i] = true;
 				break;
 			}

@@ -55,6 +55,8 @@ Inspirado en *Last Horizon*, pero con un enfoque más arcade: combate, niveles c
 1. Abre [`Sideral pre-alfa(GM2) - 20-05-16.yyp`](<Sideral pre-alfa(GM2) - 20-05-16.yyp>) con **GameMaker Studio 2**.
 2. Para compilar en Android, configura el SDK de Android y el módulo de exportación de GameMaker.
 
+Consulta la [validación de recursos y las pruebas pendientes](VALIDACION.md) antes de convertir el proyecto. La copia histórica contiene seis referencias GML sin archivo.
+
 ## Licencia
 
 © 2017–2020 Carlos Távora. Todos los derechos reservados.

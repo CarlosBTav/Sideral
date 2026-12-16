@@ -67,6 +67,4 @@ hgt[1] = 2;
 hgt[2] = 1.72;
 #endregion
 
-//Para mover el fondo
-bg_layer1 = layer_get_id("bg_stars_1");
-bg_layer2 = layer_get_id("bg_stars_2");
+// obj_glados obtiene las capas del fondo al entrar en rm_pause.

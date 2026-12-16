@@ -42,7 +42,7 @@ if (mouse_check_button_released(mb_left) == true){
 			case botones.pause:
 				#region pause
 				debug("pulsado pausa")
-					if(obj_menu_pausa.activado == true and global.hasControl == true){ //*1
+					if(!global.gameover and instance_exists(obj_nave) and obj_menu_pausa.activado and global.hasControl){ //*1
 						audio_play_sound(snd_bip,1,0);
 						
 						with(obj_menu_pausa){

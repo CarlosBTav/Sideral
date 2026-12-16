@@ -3,6 +3,13 @@
 if(new_room){
 	debug("new room")
 	global.room_playing = room;
+	// La pausa y las notificaciones deben consultar los mismos objetivos.
+	switch (room){
+		case rm_nivel_1: objetivos_actuales = rm1; break;
+		case rm_nivel_2: objetivos_actuales = rm2; break;
+		case rm_procedural: objetivos_actuales = rmp; break;
+		default: objetivos_actuales = -1; break;
+	}
 	
 	//Declaraciones
 	global.alpha_gui_to =1;
@@ -84,6 +91,14 @@ if(new_room){
 }
 
 new_room = false; //Para ejecutar este evento solo una vez por room
+
+// El menú persiste desde inicializar, donde aún no existen estas capas.
+if (room == rm_pause){
+	with (obj_menu_pausa){
+		bg_layer1 = layer_get_id("bg_stars_1");
+		bg_layer2 = layer_get_id("bg_stars_2");
+	}
+}
 
 if (global.control_mode == control_modes.joystick and room!= rm_menu and room!= rm_pause and !instance_exists(obj_joystick))instance_create_layer(x,y,"control_layer",obj_joystick);
 
